@@ -68,7 +68,8 @@
     const p2=['← / →  move · ↑  jump','↓  hold block · Num0  dash','Num1  Light · Num2  Heavy','Num3  Special · Enter  Super','Num5  Throw · Num7  EX'];
     p1.forEach((s,i)=>label(a,s,163,355+i*43,26));
     p2.forEach((s,i)=>label(a,s,685,355+i*43,26));
-    label(a,'Esc: pause · A/D + L: Special 2 · Double-tap A/D: dash',640,611,27,C.ink,'center');
+    label(a,'Esc: pause · A/D + L: Special 2 · Double-tap A/D: dash',640,603,22,C.ink,'center');
+    label(a,'Neutral Special 1; direction + Special 2. EX costs 1 bar.',640,632,20,C.ink,'center');
   }
   function touchHelp(a) {
     const {ctx}=a;
@@ -82,8 +83,8 @@
     a.text('→',48,0,28,C.cream,'center',1000,C.ink,2);
     ctx.restore();
     label(a,'LEFT JOYSTICK',283,525,27,C.ink,'center');
-    const rows=['Landscape: rotate your phone.','Left stick: move; push up to jump.','Right buttons: Light / Heavy / Special.','Hold Block; Dash to close the gap.','SUPER appears when all 3 bars are full.'];
-    rows.forEach((s,i)=>label(a,s,425,325+i*45,27));
+    const rows=['Landscape: rotate your phone.','Left stick: move; push up to jump.','Light / Heavy / Throw / Jump / Special / EX / Super.','Hold Block; Dash to close the gap.','Super needs 3 bars. Stick direction selects Special 2.'];
+    rows.forEach((s,i)=>label(a,s,425,325+i*45,23));
     label(a,'Local 2P: use a keyboard if the screen is too narrow.',640,611,27,C.ink,'center');
   }
   function movesHelp(a,id) {
@@ -94,14 +95,15 @@
     label(a,name,168,314,31,color);
     label(a,isTitan?'1100 HP · GRAPPLER':'950 HP · RUSHDOWN',1108,314,27,C.ink,'right');
     const rows=isTitan?
-      [['J','Wajan Slap','4 dmg'],['K','Wajan Slam','12 dmg'],['L','Taco Toss','8 dmg'],['A/D + L','Salsa Suplex · grab','16 dmg'],['U · 3 BAR','EL GRANDE FEAST','3 hits · 30 dmg']]:
-      [['J','Noodle Whip','3 dmg'],['K','Chopstick Strike','8 dmg'],['L','Spicy Dash','10 dmg'],['A/D + L','Noodle Lasso','pull target'],['U · 3 BAR','INFERNO RAMEN','12 hits · 28 dmg']];
+      [['J','Wajan Slap','32 dmg'],['K','Wajan Slam','96 dmg'],['L','Taco Toss','64 dmg'],['A/D + L','Salsa Suplex · grab','128 dmg'],['U · 3 BAR','EL GRANDE FEAST','3 hits · 240 dmg']]:
+      [['J','Noodle Whip','24 dmg'],['K','Chopstick Strike','64 dmg'],['L','Spicy Dash','80 dmg'],['A/D + L','Noodle Lasso','pull target'],['U · 3 BAR','INFERNO RAMEN','12 hits · 224 dmg']];
     rows.forEach(([key,title,damage],i)=>{
       const y=357+i*43;
       if(i%2===0) a.roundRect(156,y-18,968,36,7,'#ecd1a4',null,0);
       label(a,key,172,y,26,color);label(a,title,405,y,28);label(a,damage,1105,y,26,C.ink,'right');
     });
-    label(a,'J × 3: auto-combo · HP <30%: Critical Art · EX costs 1 bar',640,611,20,C.ink,'center');
+    label(a,isTitan?'Titan: Light ×3 → Heavy → Taco Toss → Super':'Ronin: Light ×3 → Lasso → Inferno Ramen',640,605,23,C.ink,'center');
+    label(a,'J × 3: auto-combo · HP <30%: Critical Art · EX costs 1 bar',640,634,18,C.ink,'center');
   }
   function howto(a) {
     heading(a,'HOW TO PLAY','Win two rounds. Mix attacks, blocks, throws and meter.');

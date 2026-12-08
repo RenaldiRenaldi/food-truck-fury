@@ -1,0 +1,162 @@
+[
+  {
+    build: 'before',
+    id: 'titan',
+    kind: 'light',
+    hitsToKO: 238,
+    baseDamage: 4,
+    hp: 950
+  },
+  {
+    build: 'before',
+    id: 'titan',
+    kind: 'heavy',
+    hitsToKO: 80,
+    baseDamage: 12,
+    hp: 950
+  },
+  {
+    build: 'before',
+    id: 'ronin',
+    kind: 'light',
+    hitsToKO: 367,
+    baseDamage: 3,
+    hp: 1100
+  },
+  {
+    build: 'before',
+    id: 'ronin',
+    kind: 'heavy',
+    hitsToKO: 138,
+    baseDamage: 8,
+    hp: 1100
+  },
+  {
+    build: 'before',
+    id: 'titan',
+    difficulty: 'easy',
+    winner: 0,
+    timer: 5.800000000002111,
+    simulationSeconds: 54.2,
+    wallEstimateSeconds: 83.83333333333104,
+    contacts: 63,
+    remainingHp: [ 978.733333333335, 0 ],
+    aiDamage: 121.26666666666495
+  },
+  {
+    build: 'before',
+    id: 'ronin',
+    difficulty: 'easy',
+    winner: 0,
+    timer: 0,
+    simulationSeconds: 60.016666666666666,
+    wallEstimateSeconds: 85.06666666666422,
+    contacts: 39,
+    remainingHp: [ 754, 827 ],
+    aiDamage: 196
+  },
+  {
+    build: 'before',
+    id: 'titan',
+    difficulty: 'normal',
+    winner: 0,
+    timer: 0,
+    simulationSeconds: 60.016666666666666,
+    wallEstimateSeconds: 103.98333333333088,
+    contacts: 61,
+    remainingHp: [ 901.2666666666677, 15.600000000000271 ],
+    aiDamage: 198.73333333333233
+  },
+  {
+    build: 'before',
+    id: 'ronin',
+    difficulty: 'normal',
+    winner: 1,
+    timer: 0,
+    simulationSeconds: 60.016666666666666,
+    wallEstimateSeconds: 86.61666666666417,
+    contacts: 30,
+    remainingHp: [ 479.20000000000005, 890 ],
+    aiDamage: 470.79999999999995
+  },
+  {
+    build: 'after',
+    id: 'titan',
+    kind: 'light',
+    hitsToKO: 30,
+    baseDamage: 4,
+    hp: 950
+  },
+  {
+    build: 'after',
+    id: 'titan',
+    kind: 'heavy',
+    hitsToKO: 10,
+    baseDamage: 12,
+    hp: 950
+  },
+  {
+    build: 'after',
+    id: 'ronin',
+    kind: 'light',
+    hitsToKO: 46,
+    baseDamage: 3,
+    hp: 1100
+  },
+  {
+    build: 'after',
+    id: 'ronin',
+    kind: 'heavy',
+    hitsToKO: 18,
+    baseDamage: 8,
+    hp: 1100
+  },
+  {
+    build: 'after',
+    id: 'titan',
+    difficulty: 'easy',
+    winner: 0,
+    timer: 52.98333333333373,
+    simulationSeconds: 7.016666666666667,
+    wallEstimateSeconds: 9.41666666666669,
+    contacts: 8,
+    remainingHp: [ 1044, 0 ],
+    aiDamage: 56
+  },
+  {
+    build: 'after',
+    id: 'ronin',
+    difficulty: 'easy',
+    winner: 0,
+    timer: 35.300000000001404,
+    simulationSeconds: 24.7,
+    wallEstimateSeconds: 34.89999999999953,
+    contacts: 20,
+    remainingHp: [ 662, 0 ],
+    aiDamage: 288
+  },
+  {
+    build: 'after',
+    id: 'titan',
+    difficulty: 'normal',
+    winner: 0,
+    timer: 51.90000000000046,
+    simulationSeconds: 8.1,
+    wallEstimateSeconds: 11.04166666666674,
+    contacts: 8,
+    remainingHp: [ 903.2, 0 ],
+    aiDamage: 196.79999999999995
+  },
+  {
+    build: 'after',
+    id: 'ronin',
+    difficulty: 'normal',
+    winner: 1,
+    timer: 42.150000000001015,
+    simulationSeconds: 17.85,
+    wallEstimateSeconds: 25.799999999999876,
+    contacts: 9,
+    remainingHp: [ 0, 596 ],
+    aiDamage: 950
+  }
+]

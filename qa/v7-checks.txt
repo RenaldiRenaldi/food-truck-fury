@@ -1,0 +1,273 @@
+V7 QA 2026-12-08T13:55:01.057Z
+
+=== input-check: PASS ===
+[
+  'titan light key connects',
+  'titan heavy key connects',
+  'titan taco key connects',
+  'titan throw key connects',
+  'ronin light key connects',
+  'ronin heavy key connects',
+  'ronin spicy key connects',
+  'titan directed special',
+  'ronin directed special',
+  'P2 release during pause does not stick',
+  'jump land dash sounds through keys',
+  'P2 numpad attack connects',
+  'perfect score and independent fastest clear'
+]
+
+
+=== v7-gameplay: PASS ===
+{"controls":[{"action":"light","player":1,"key":"j","frameDelta":2,"roundtripMs":31},{"action":"light","player":2,"key":"Numpad1","frameDelta":0,"roundtripMs":6},{"action":"heavy","player":1,"key":"k","frameDelta":0,"roundtripMs":7},{"action":"heavy","player":2,"key":"Numpad2","frameDelta":1,"roundtripMs":20},{"action":"throw","player":1,"key":"h","frameDelta":1,"roundtripMs":9},{"action":"throw","player":2,"key":"Numpad5","frameDelta":1,"roundtripMs":15},{"action":"special","player":1,"key":"l","frameDelta":1,"roundtripMs":10},{"action":"special","player":2,"key":"Numpad3","frameDelta":1,"roundtripMs":9},{"action":"ex","player":1,"key":"Shift+l","frameDelta":3,"roundtripMs":157},{"action":"ex","player":2,"key":"Numpad7","frameDelta":2,"roundtripMs":75},{"action":"super","player":1,"key":"u","frameDelta":2,"roundtripMs":109},{"action":"super","player":2,"key":"Enter","frameDelta":2,"roundtripMs":213},{"action":"dash","player":1,"key":"Space","frameDelta":2,"roundtripMs":88},{"action":"dash","player":2,"key":"Numpad0","frameDelta":2,"roundtripMs":51},{"action":"jump","player":1,"key":"w","frameDelta":2,"roundtripMs":46},{"action":"jump","player":2,"key":"ArrowUp","frameDelta":0,"roundtripMs":6},{"action":"block","player":1,"key":"s","frameDelta":0,"roundtripMs":6},{"action":"block","player":2,"key":"ArrowDown","frameDelta":1,"roundtripMs":7},{"action":"special2","player":1,"passed":true},{"action":"special2","player":2,"passed":true},{"action":"light","touch":true,"rect":{"x":580.65625,"y":202,"width":56,"height":56},"realTap":true,"cancel":true},{"action":"heavy","touch":true,"rect":{"x":642.65625,"y":202,"width":56,"height":56},"realTap":true,"cancel":true},{"action":"throw","touch":true,"rect":{"x":580.65625,"y":264,"width":56,"height":56},"realTap":true,"cancel":true},{"action":"jump","touch":true,"rect":{"x":642.65625,"y":264,"width":56,"height":56},"realTap":true,"cancel":true},{"action":"special","touch":true,"rect":{"x":704.65625,"y":202,"width":56,"height":56},"realTap":true,"cancel":true},{"action":"ex","touch":true,"rect":{"x":704.65625,"y":264,"width":56,"height":56},"realTap":true,"cancel":true},{"action":"super","touch":true,"rect":{"x":704.65625,"y":326,"width":56,"height":56},"realTap":true,"cancel":true},{"action":"dash","touch":true,"rect":{"x":642.65625,"y":326,"width":56,"height":56},"realTap":true,"cancel":true},{"action":"block","touch":true,"rect":{"x":580.65625,"y":326,"width":56,"height":56},"realTap":true,"cancel":true}],"combos":[{"id":"titan","route":["j","j","j","k","l"],"hits":[{"count":1,"meter":0.35,"stun":0.38333333333333336,"hp":918},{"count":2,"meter":0.78,"stun":0.3666666666666667,"hp":886},{"count":3,"meter":1.29,"stun":0.38333333333333336,"hp":854},{"count":4,"meter":1.88,"stun":0.6333333333333332,"hp":758},{"count":5,"meter":2.55,"stun":0.5666666666666667,"hp":700.4}],"meterGain":2.55,"finalCombo":8,"remainingHp":484.4,"pitchVariants":[3,4,5,6,7]},{"id":"ronin","route":["j","j","j","directed"],"hits":[{"count":1,"meter":0.35,"stun":0.38333333333333336,"hp":1076},{"count":2,"meter":0.78,"stun":0.38333333333333336,"hp":1052},{"count":3,"meter":1.29,"stun":0.38333333333333336,"hp":1028},{"count":4,"meter":1.88,"stun":0.5499999999999999,"hp":972}],"meterGain":1.88,"finalCombo":16,"remainingHp":770.4000000000005,"pitchVariants":[9,10,11,12,12,12,12]}],"errors":[],"multiTouch":true}
+
+
+=== browser-check: PASS ===
+PASS cold local boot to ready "779ms"
+PASS real menu path and timer 59.38333333333337
+PASS real movement changes fighter position 39.255000000001814
+PASS pause freezes timer ""
+PASS real Taco Toss contact + training no rewards 886
+PASS Titan ultimate finishes through real U ""
+PASS Ronin ultimate hits and finishes 890.9333333333334
+PASS round reward + no double payment 20
+PASS real Next Round keyboard resets round and timer 2
+PASS best of three match win +50 90
+PASS loss only pays +10, CPU wins give player no round rewards 100
+PASS timer expiry resolves winner ""
+PASS block and unblockable throw {"blocked":950,"thrown":902}
+PASS EX spends one bar ""
+PASS purchase with gameplay rewards deducts 500 and equips {"owned":["titan-gold"],"equipped":{"titan":"titan-gold","ronin":"base"}}
+PASS storage survives reload ""
+PASS requested arena screenshots ["shots/arena-1024.png","shots/arena-512.png"]
+PASS emulated touch light press and portrait rotation overlay ""
+PASS zero page errors ""
+
+
+=== mode-check: PASS ===
+[
+  'arcade mode tile',
+  'vs mode tile',
+  'local mode tile',
+  'training mode tile',
+  'Easy starts',
+  'Normal starts',
+  'idle dummy starts',
+  'crouch dummy starts',
+  'jump dummy starts',
+  'block dummy starts'
+]
+
+
+=== menu-storage: PASS ===
+[
+  'volume/mute/quality/calm persist',
+  'both500-coin skins purchase/base/re-equip/persist',
+  'howto content and back',
+  'records content and back',
+  'modes content and back',
+  'file:// offline boot and fight',
+  '390/512/1024 resize without horizontal overflow'
+]
+
+
+=== review-check: PASS ===
+menu shop shop
+menu characters select
+menu modes modes
+menu settings settings
+settings saved {"language":"en","music":0.8,"sfx":0.9,"muted":true,"quality":"low","calm":false}
+settings reload {"language":"en","music":0.8,"sfx":0.9,"muted":true,"quality":"low","calm":false}
+menu howto howto
+menu records records
+local-start {
+  screen: 'fight',
+  mode: 'local',
+  timer: 59.71666666666668,
+  round: 1,
+  wins: [ 0, 0 ],
+  fighters: [
+    {
+      id: 'titan',
+      x: 385,
+      hp: 1100,
+      maxHp: 1100,
+      meter: 0,
+      blocking: false,
+      y: 0,
+      stun: 0,
+      action: 'idle',
+      ageF: 0,
+      confirmed: false,
+      chain: 0
+    },
+    {
+      id: 'ronin',
+      x: 895,
+      hp: 950,
+      maxHp: 950,
+      meter: 0,
+      blocking: false,
+      y: 0,
+      stun: 0,
+      action: 'idle',
+      ageF: 0,
+      confirmed: false,
+      chain: 0
+    }
+  ],
+  combo: [ 0, 0 ],
+  comboTimer: [ 0, 0 ],
+  frameNumber: 85,
+  coins: 0,
+  coinsEarned: 0,
+  muted: true,
+  audioReady: true,
+  audioRefused: 0,
+  soundEvents: [
+    { at: 0.04, cue: 'festival-step', index: 0 },
+    { at: 0.14135135135135135, cue: 'festival-step', index: 1 },
+    { at: 0.24270270270270272, cue: 'festival-step', index: 2 },
+    { at: 0.3440540540540541, cue: 'festival-step', index: 3 },
+    { at: 0.44540540540540546, cue: 'festival-step', index: 4 },
+    { at: 0.5467567567567568, cue: 'festival-step', index: 5 },
+    { at: 0.6481081081081081, cue: 'festival-step', index: 6 },
+    { at: 0.7494594594594595, cue: 'festival-step', index: 7 },
+    { at: 0.8508108108108108, cue: 'festival-step', index: 8 },
+    { at: 0.9521621621621621, cue: 'festival-step', index: 9 },
+    { at: 1.0535135135135134, cue: 'festival-step', index: 10 },
+    { at: 1.1548648648648647, cue: 'festival-step', index: 11 },
+    { at: 1.256216216216216, cue: 'festival-step', index: 12 },
+    { at: 1.3575675675675674, cue: 'festival-step', index: 13 },
+    { at: 1.4589189189189187, cue: 'festival-step', index: 14 }
+  ],
+  lastBanner: 'FIGHT',
+  particles: 0,
+  currentSuper: null,
+  simTime: 1.483333333333333,
+  controls: { keyboard: true, touch: false }
+}
+block held true
+block released false
+local-moved {
+  screen: 'fight',
+  mode: 'local',
+  timer: 58.700000000000074,
+  round: 1,
+  wins: [ 0, 0 ],
+  fighters: [
+    {
+      id: 'titan',
+      x: 385,
+      hp: 1100,
+      maxHp: 1100,
+      meter: 0,
+      blocking: false,
+      y: 0,
+      stun: 0,
+      action: 'idle',
+      ageF: 0,
+      confirmed: false,
+      chain: 0
+    },
+    {
+      id: 'ronin',
+      x: 685.840000000002,
+      hp: 950,
+      maxHp: 950,
+      meter: 0,
+      blocking: false,
+      y: 0,
+      stun: 0,
+      action: 'idle',
+      ageF: 0,
+      confirmed: false,
+      chain: 0
+    }
+  ],
+  combo: [ 0, 0 ],
+  comboTimer: [ 0, 0 ],
+  frameNumber: 146,
+  coins: 0,
+  coinsEarned: 0,
+  muted: true,
+  audioReady: true,
+  audioRefused: 0,
+  soundEvents: [
+    { at: 0.04, cue: 'festival-step', index: 0 },
+    { at: 0.14135135135135135, cue: 'festival-step', index: 1 },
+    { at: 0.24270270270270272, cue: 'festival-step', index: 2 },
+    { at: 0.3440540540540541, cue: 'festival-step', index: 3 },
+    { at: 0.44540540540540546, cue: 'festival-step', index: 4 },
+    { at: 0.5467567567567568, cue: 'festival-step', index: 5 },
+    { at: 0.6481081081081081, cue: 'festival-step', index: 6 },
+    { at: 0.7494594594594595, cue: 'festival-step', index: 7 },
+    { at: 0.8508108108108108, cue: 'festival-step', index: 8 },
+    { at: 0.9521621621621621, cue: 'festival-step', index: 9 },
+    { at: 1.0535135135135134, cue: 'festival-step', index: 10 },
+    { at: 1.1548648648648647, cue: 'festival-step', index: 11 },
+    { at: 1.256216216216216, cue: 'festival-step', index: 12 },
+    { at: 1.3575675675675674, cue: 'festival-step', index: 13 },
+    { at: 1.4589189189189187, cue: 'festival-step', index: 14 },
+    { at: 1.56027027027027, cue: 'festival-step', index: 15 },
+    { at: 1.6616216216216213, cue: 'festival-step', index: 0 },
+    { at: 1.7629729729729726, cue: 'festival-step', index: 1 },
+    { at: 1.864324324324324, cue: 'festival-step', index: 2 },
+    { at: 1.9656756756756752, cue: 'festival-step', index: 3 },
+    { at: 2.067027027027027, cue: 'festival-step', index: 4 },
+    { at: 2.168378378378378, cue: 'festival-step', index: 5 },
+    { at: 2.2697297297297294, cue: 'festival-step', index: 6 },
+    { at: 2.3710810810810807, cue: 'festival-step', index: 7 },
+    { at: 2.472432432432432, cue: 'festival-step', index: 8 }
+  ],
+  lastBanner: 'FIGHT',
+  particles: 0,
+  currentSuper: null,
+  simTime: 2.499999999999996,
+  controls: { keyboard: true, touch: false }
+}
+errors []
+
+
+=== local-touch: PASS ===
+
+
+=== v6-ui-check: PASS ===
+{"languages":["en","id","es","pt","ja","zh"],"settingsSelection":true,"localeStorageSelection":true,"titleMutePointer":true,"titleMuteKeyboard":true,"titleMuteTouch":true,"mutePersistsReload":true,"arenaMutePointer":true,"errors":[]}
+
+
+=== audio-performance: PASS ===
+1080p {
+  frames: 542,
+  seconds: 10.009199999999813,
+  medianMs: 16.699999999999818,
+  p95Ms: 33.30000000000018
+}
+audio signal checks pass 26 cues
+
+
+=== v4-crowd-audio: PASS ===
+Measured {"menu":{"steps":76,"maxGap":0.10135135135135176,"bpm":148},"signals":{"arenaMix":0.013412598318205978,"muted":0,"duck":0,"restored":0.15876580173010085,"levels":{"crowd-cheer":{"rms":0.0007779520729309303,"peak":0.005115801934152842},"crowd-clap":{"rms":0.00016804443501363027,"peak":0.003799028927460313},"heavy":{"rms":0.006128101684377276,"peak":0.09616399556398392},"super-titan":{"rms":0.011259659241665351,"peak":0.1232544556260109},"ko":{"rms":0.00649533125113065,"peak":0.04831727594137192}}}}
+PASS 148 BPM menu full phrase, arena music, actual Super cheer, round clap, mute, Punish duck, crowd below mix/heavy {"menu":{"steps":76,"maxGap":0.10135135135135176,"bpm":148},"signals":{"arenaMix":0.013412598318205978,"muted":0,"duck":0,"restored":0.15876580173010085,"levels":{"crowd-cheer":{"rms":0.0007779520729309303,"peak":0.005115801934152842},"crowd-clap":{"rms":0.00016804443501363027,"peak":0.003799028927460313},"heavy":{"rms":0.006128101684377276,"peak":0.09616399556398392},"super-titan":{"rms":0.011259659241665351,"peak":0.1232544556260109},"ko":{"rms":0.00649533125113065,"peak":0.04831727594137192}}}}
+
+
+=== v4-audio-diagnostic: PASS ===
+1080p {
+  frames: 189,
+  seconds: 10.1213,
+  medianMs: 50,
+  p95Ms: 100.10000000000036
+}
+DIAGNOSTIC: FPS gate reported separately; continue audio measurement
+audio signal checks pass 26 cues
+
+
+=== played-matches: PASS ===
+{"active":true,"round":1,"wins":[1,0],"hp":[1044,0],"coins":30}
+{"active":false,"round":1,"wins":[0,1],"hp":[0,950],"coins":0}
+{"active":true,"round":2,"wins":[2,0],"hp":[677.6666666666666,0],"coins":100}
+{"active":false,"round":2,"wins":[0,2],"hp":[0,950],"coins":10}
+
+
+=== V7 RECOVERY CHECKPOINT ===
+The earlier complete run of all 17 scripts in qa/v7-suite.cjs returned failed: []. The VM/server restarted during a later replay; that replay's tail stopped at local-match after the web server disappeared. Recovery checks were run directly and passed: local-match (2 round win + rematch, 0 page errors), v7-edge-cases (all mapped keyboard actions dispatch within 1.7 ms, escape window, result/rematch/pause routes, original locales preserved), v7-gameplay (all 9 touch actions, two-finger joystick+Light, Titan and Ronin linked routes), input-check, v6-ui-check, quality/motion tier and contact probe, v7 captures, and v7 performance (all 6 requested-size samples median >=59.9 FPS). v7-performance-results.json includes the noisy 512px p95 sample at 50ms; this is disclosed in PERF-GAMEPLAY-V7.md. Final syntax check: game.js, menu-extras.js, i18n.js, strings.js all pass. Page errors: 0 in final standalone Local 2P run.

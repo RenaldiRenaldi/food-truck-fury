@@ -1,5 +1,16 @@
 /* Single UI catalog: en, id, es, pt, ja, zh. {n} slots preserve names and numbers. */
 window.FTFStrings = {
+  "THROW": ["THROW", "LEMPAR", "AGARRE", "AGARRÃO", "投げ", "投掷"],
+  "EX": ["EX", "EX", "EX", "EX", "EX", "EX"],
+  "Throw": ["Throw", "Lempar", "Agarre", "Agarrão", "投げ", "投掷"],
+  "EX Special": ["EX Special", "Special EX", "Especial EX", "Especial EX", "EX必殺技", "EX特殊技"],
+  "Neutral Special 1; direction + Special 2. EX costs 1 bar.": ["Neutral Special 1; direction + Special 2. EX costs 1 bar.", "Netral: Special 1; arah + Special: Special 2. EX: 1 bar.", "Neutral: Especial 1; dirección: Especial 2. EX: 1 barra.", "Neutro: Especial 1; direção: Especial 2. EX: 1 barra.", "方向なし：必殺1。方向＋必殺：必殺2。EX：1ゲージ。", "无方向：特殊1；方向＋特殊：特殊2。EX消耗1格。"],
+  "Light / Heavy / Throw / Jump / Special / EX / Super.": ["Light / Heavy / Throw / Jump / Special / EX / Super.", "Light / Heavy / Lempar / Lompat / Special / EX / Super.", "Ligero / Fuerte / Agarre / Salto / Especial / EX / Súper.", "Leve / Forte / Agarrão / Salto / Especial / EX / Super.", "弱／強／投げ／ジャンプ／必殺／EX／スーパー。", "轻击／重击／投掷／跳跃／特殊／EX／超级。"],
+  "Super needs 3 bars. Stick direction selects Special 2.": ["Super needs 3 bars. Stick direction selects Special 2.", "Super perlu 3 bar. Arah joystick memilih Special 2.", "Súper: 3 barras. Dirección del stick: Especial 2.", "Super: 3 barras. Direção do stick: Especial 2.", "スーパー：3ゲージ。スティック方向で必殺2。", "超级需3格。摇杆方向选择特殊2。"],
+  "Titan: Light ×3 → Heavy → Taco Toss → Super": ["Titan: Light ×3 → Heavy → Taco Toss → Super", "Titan: Light ×3 → Heavy → Taco Toss → Super", "Titan: Ligero ×3 → Fuerte → Taco Toss → Súper", "Titan: Leve ×3 → Forte → Taco Toss → Super", "Titan：弱×3 → 強 → Taco Toss → スーパー", "Titan：轻击×3 → 重击 → Taco Toss → 超级"],
+  "Ronin: Light ×3 → Lasso → Inferno Ramen": ["Ronin: Light ×3 → Lasso → Inferno Ramen", "Ronin: Light ×3 → Lasso → Inferno Ramen", "Ronin: Ligero ×3 → Lasso → Inferno Ramen", "Ronin: Leve ×3 → Lasso → Inferno Ramen", "Ronin：弱×3 → Lasso → Inferno Ramen", "Ronin：轻击×3 → Lasso → Inferno Ramen"],
+  "{0} dmg": ["{0} dmg", "{0} dmg", "{0} daño", "{0} dano", "{0}ダメージ", "{0}伤害"],
+  "{0} hits · {1} dmg": ["{0} hits · {1} dmg", "{0} hit · {1} dmg", "{0} golpes · {1} daño", "{0} golpes · {1} dano", "{0}ヒット・{1}ダメージ", "{0}击・{1}伤害"],
   "FIGHT": [
     "FIGHT",
     "BERTARUNG",

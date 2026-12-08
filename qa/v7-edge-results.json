@@ -1,0 +1,142 @@
+{
+  "inputLatency": [
+    {
+      "name": "startAttack",
+      "ms": 1.7000000001862645,
+      "frame": 5
+    },
+    {
+      "name": "startAttack",
+      "ms": 0,
+      "frame": 8
+    },
+    {
+      "name": "startAttack",
+      "ms": 0.10000000055879354,
+      "frame": 11
+    },
+    {
+      "name": "startAttack",
+      "ms": 0,
+      "frame": 11
+    },
+    {
+      "name": "dash",
+      "ms": 0.20000000018626451,
+      "frame": 12
+    },
+    {
+      "name": "jump",
+      "ms": 0.10000000055879354,
+      "frame": 15
+    },
+    {
+      "name": "startSuper",
+      "ms": 0.20000000018626451,
+      "frame": 18
+    },
+    {
+      "name": "startAttack",
+      "ms": 0.10000000055879354,
+      "frame": 21
+    },
+    {
+      "name": "startAttack",
+      "ms": 0.10000000055879354,
+      "frame": 24
+    },
+    {
+      "name": "startAttack",
+      "ms": 0,
+      "frame": 27
+    },
+    {
+      "name": "startAttack",
+      "ms": 0.10000000055879354,
+      "frame": 30
+    },
+    {
+      "name": "dash",
+      "ms": 0.10000000055879354,
+      "frame": 33
+    },
+    {
+      "name": "startAttack",
+      "ms": 0.10000000055879354,
+      "frame": 36
+    },
+    {
+      "name": "startSuper",
+      "ms": 0.10000000055879354,
+      "frame": 39
+    },
+    {
+      "name": "jump",
+      "ms": 0.09999999962747097,
+      "frame": 42
+    }
+  ],
+  "escape": {
+    "combo": 6,
+    "stun": 0,
+    "protected": true,
+    "escapeDuration": 0.6
+  },
+  "modes": [
+    {
+      "mode": "arcade",
+      "winner": 0,
+      "rematch": true,
+      "pause": true,
+      "kind": "controlled KO through resolveHit, real Enter/Escape"
+    },
+    {
+      "mode": "arcade",
+      "winner": 1,
+      "rematch": true,
+      "pause": true,
+      "kind": "controlled KO through resolveHit, real Enter/Escape"
+    },
+    {
+      "mode": "vs",
+      "winner": 0,
+      "rematch": true,
+      "pause": true,
+      "kind": "controlled KO through resolveHit, real Enter/Escape"
+    },
+    {
+      "mode": "vs",
+      "winner": 1,
+      "rematch": true,
+      "pause": true,
+      "kind": "controlled KO through resolveHit, real Enter/Escape"
+    },
+    {
+      "mode": "local",
+      "winner": 0,
+      "rematch": true,
+      "pause": true,
+      "kind": "controlled KO through resolveHit, real Enter/Escape"
+    },
+    {
+      "mode": "local",
+      "winner": 1,
+      "rematch": true,
+      "pause": true,
+      "kind": "controlled KO through resolveHit, real Enter/Escape"
+    }
+  ],
+  "originalTranslationsPreserved": true,
+  "newTranslations": [
+    "THROW",
+    "EX",
+    "Throw",
+    "EX Special",
+    "Neutral Special 1; direction + Special 2. EX costs 1 bar.",
+    "Light / Heavy / Throw / Jump / Special / EX / Super.",
+    "Super needs 3 bars. Stick direction selects Special 2.",
+    "Titan: Light ×3 → Heavy → Taco Toss → Super",
+    "Ronin: Light ×3 → Lasso → Inferno Ramen"
+  ],
+  "errors": []
+}
