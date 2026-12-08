@@ -42,3 +42,7 @@ Video diverifikasi ffprobe: H.264, 1024×576, 60/1 fps, 720 frame, 12,000 detik.
 Review independen akhir pada capture yang sudah dikoreksi: pill tidak lagi menutupi wajah/HP pada 390/512/1024; win/lose terlihat tanpa modal dan throw terbedakan dari launcher. Tidak ditemukan sendi mustahil pada still yang dibuka. Low tetap bent-leg crouching sweep, bukan kaki lurus penuh. Reviewer tidak mengesahkan seluruh frame antara atau gerak/audio HP fisik.
 
 Smoke tambahan pada kode served tanpa intercept/fixture: cold load → T → Enter → Enter → gerak D → jab J, empat viewport 1024×576, 512×288, 390×219, dan sentuh844×390 PASS, 0 page error; bukti `shots/live-*-v9.png` dan `qa/v9-live-results.json`.
+
+## Preview Pages terverifikasi
+
+Implementasi commit `67e562aae5e00c949e2046dc7cf1b4c577ee84a3` sudah didorong ke `origin/main`; build GitHub Pages berstatus **built**, tanpa error. Pada 2026-12-08 17:41:18 UTC, `index.html` dan `game.js` publik sama-sama HTTP **200**. SHA-256 `game.js` remote cocok byte-for-byte dengan lokal: `73fe8f4152310b42c3dc6b5664cc1d0df0913f4c51a879eae7ffa19ae0afc65f`. Bukti mesin: `qa/v9-pages-results.json`. Commit laporan berikutnya hanya menambahkan receipt ini; kode game tetap sama. Tidak ada tindakan deploy/submit OpenGame.

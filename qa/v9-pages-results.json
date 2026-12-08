@@ -1,0 +1,28 @@
+{
+  "checked_utc": "2026-12-08T17:41:18.587749+00:00",
+  "url": "https://renaldirenaldi.github.io/food-truck-fury/",
+  "implementation_commit": "67e562aae5e00c949e2046dc7cf1b4c577ee84a3",
+  "pages_build": {
+    "status": "built",
+    "commit": "67e562aae5e00c949e2046dc7cf1b4c577ee84a3",
+    "error": {
+      "message": null
+    }
+  },
+  "responses": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 2326,
+      "sha256": "690c40fd522cddfbf69dbbdddb7be8bd9424f962656fe611b3ad84e080fd17b3"
+    },
+    {
+      "path": "game.js",
+      "status": 200,
+      "bytes": 138279,
+      "sha256": "73fe8f4152310b42c3dc6b5664cc1d0df0913f4c51a879eae7ffa19ae0afc65f"
+    }
+  ],
+  "local_game_sha256": "73fe8f4152310b42c3dc6b5664cc1d0df0913f4c51a879eae7ffa19ae0afc65f",
+  "game_matches": true
+}
