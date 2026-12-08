@@ -57,9 +57,9 @@ body { display: grid; place-items: center; }
 @keyframes rotate-phone {0%,15%,100%{transform:rotate(0deg)}50%,75%{transform:rotate(90deg)}}
 @media (prefers-reduced-motion:reduce){.rotate-phone{animation:none;transform:rotate(90deg)}}
 @media (pointer:coarse) and (orientation:landscape) {
- #game-shell:not(.local-touch) {width:100vw;height:100vh;aspect-ratio:auto;}
- #game-shell:not(.local-touch) #game {width:calc(100% - 190px);height:auto;top:50%;transform:translateY(-50%);}
- #game-shell:not(.local-touch) #touch-actions {right:6px;bottom:50%;transform:translateY(50%);gap:6px;}
- #game-shell:not(.local-touch) #stick {width:74px;height:74px;left:8px;bottom:6px;opacity:.75;}
- #game-shell:not(.local-touch) #stick span {width:30px;height:30px;left:19px;top:19px;}
+ #game-shell.touch-fight:not(.local-touch) {width:100vw;height:100vh;aspect-ratio:auto;}
+ #game-shell.touch-fight:not(.local-touch) #game {width:calc(100% - 190px);height:auto;top:50%;transform:translateY(-50%);}
+ #game-shell.touch-fight:not(.local-touch) #touch-actions {right:6px;bottom:50%;transform:translateY(50%);gap:6px;}
+ #game-shell.touch-fight:not(.local-touch) #stick {width:74px;height:74px;left:8px;bottom:6px;opacity:.75;}
+ #game-shell.touch-fight:not(.local-touch) #stick span {width:30px;height:30px;left:19px;top:19px;}
 }
