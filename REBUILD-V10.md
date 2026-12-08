@@ -40,3 +40,7 @@ This is a real rig and renderer rebuild, not a proportion-only pass. It addresse
 ## Final artifacts
 
 The final test artifacts and captures are source-hash aligned at `0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8`. This report intentionally records the unmet visual bar and the 1024 p95 limitation. No OpenGame deploy/submit was performed. Commit and clean-tree confirmation are recorded in the coordinator handoff.
+
+## Preview Pages terverifikasi (koordinator)
+
+Implementasi commit `0315d8e` sudah didorong ke `origin/main`. Pada 2026-12-09 ~05:08 WIB, `index.html` dan `game.js` publik sama-sama HTTP **200**. SHA-256 `game.js` remote cocok byte-for-byte dengan lokal: `0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8`. Bukti mesin: `qa/v10-pages-results.json`. Commit ini hanya menambahkan receipt; kode game tetap sama. Tidak ada deploy/submit OpenGame. CATATAN JUJUR: gerbang visual §7-8 belum lolos penuh (lihat verdict di atas) — pass perbaikan v10-fix diluncurkan setelah deploy ini.

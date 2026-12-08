@@ -1,0 +1,11 @@
+{
+  "commit": "0315d8e38fa502e26a473ce307e009819ab9166a",
+  "verified_at_wib": "2026-12-09 ~05:08",
+  "index_http": 200,
+  "game_js_http": 200,
+  "game_js_sha256_local": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+  "game_js_sha256_remote": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+  "match": true,
+  "pages_url": "https://renaldirenaldi.github.io/food-truck-fury/",
+  "note": "Visual gate not fully passed (see REBUILD-V10.md honest verdict); v10-fix pass launched after this deploy. No OpenGame deploy/submit."
+}
