@@ -1,0 +1,309 @@
+Visual v3 suite raw logs. Initial browser-check failed during concurrent capture; isolated rerun and final run pass. audio-performance-final failed at 33.4ms median; isolated final-rerun passes at 16.8ms median. Other suite commands exited 0. Full matches ran before final drawing refinements; final browser/input/menu/audio suites ran after them.
+
+LOG audio-performance-final-rerun.log
+1080p {
+  frames: 323,
+  seconds: 10.026600000000558,
+  medianMs: 16.80000000000109,
+  p95Ms: 66.70000000000073
+}
+audio signal checks pass 26 cues
+
+LOG audio-performance-final.log
+1080p {
+  frames: 241,
+  seconds: 10.020999999999907,
+  medianMs: 33.399999999999636,
+  p95Ms: 83.39999999999964
+}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(1000/perf.medianMs>=45)
+
+    at /home/hatch/workspace/opengame/food-truck-fury/game/qa/audio-performance.cjs:4:453 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+LOG audio-performance.log
+1080p {
+  frames: 365,
+  seconds: 10.010800000000094,
+  medianMs: 16.700000000000728,
+  p95Ms: 50
+}
+audio signal checks pass 26 cues
+
+LOG browser-check-final.log
+PASS cold local boot to ready "377ms"
+PASS real menu path and timer 59.550000000000026
+PASS real movement changes fighter position 53.08833333333496
+PASS pause freezes timer ""
+PASS real Taco Toss contact + training no rewards 942
+PASS Titan ultimate finishes through real U ""
+PASS Ronin ultimate hits and finishes 1073.8666666666677
+PASS round reward + no double payment 20
+PASS real Next Round keyboard resets round and timer 2
+PASS best of three match win +50 90
+PASS loss only pays +10, CPU wins give player no round rewards 100
+PASS timer expiry resolves winner ""
+PASS block and unblockable throw {"blocked":950,"thrown":944}
+PASS EX spends one bar ""
+PASS purchase with gameplay rewards deducts 500 and equips {"owned":["titan-gold"],"equipped":{"titan":"titan-gold","ronin":"base"}}
+PASS storage survives reload ""
+PASS requested arena screenshots ["shots/arena-1024.png","shots/arena-512.png"]
+PASS emulated touch light press and portrait rotation overlay ""
+PASS zero page errors ""
+
+LOG browser-check-rerun.log
+PASS cold local boot to ready "535ms"
+PASS real menu path and timer 59.35000000000004
+PASS real movement changes fighter position 30.54000000000201
+PASS pause freezes timer ""
+PASS real Taco Toss contact + training no rewards 942
+PASS Titan ultimate finishes through real U ""
+PASS Ronin ultimate hits and finishes 1073.8666666666677
+PASS round reward + no double payment 20
+PASS real Next Round keyboard resets round and timer 2
+PASS best of three match win +50 90
+PASS loss only pays +10, CPU wins give player no round rewards 100
+PASS timer expiry resolves winner ""
+PASS block and unblockable throw {"blocked":950,"thrown":944}
+PASS EX spends one bar ""
+PASS purchase with gameplay rewards deducts 500 and equips {"owned":["titan-gold"],"equipped":{"titan":"titan-gold","ronin":"base"}}
+PASS storage survives reload ""
+PASS requested arena screenshots ["shots/arena-1024.png","shots/arena-512.png"]
+PASS emulated touch light press and portrait rotation overlay ""
+PASS zero page errors ""
+
+LOG browser-check.log
+PASS cold local boot to ready "1360ms"
+PASS real menu path and timer 59.81666666666668
+PASS real movement changes fighter position 66.40000000000015
+PASS pause freezes timer ""
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(s.fighters[1].hp<950)
+
+    at /home/hatch/workspace/opengame/food-truck-fury/game/qa/browser-check.cjs:24:46 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+LOG input-check-final.log
+[
+  'titan light key connects',
+  'titan heavy key connects',
+  'titan taco key connects',
+  'titan throw key connects',
+  'ronin light key connects',
+  'ronin heavy key connects',
+  'ronin spicy key connects',
+  'titan directed special',
+  'ronin directed special',
+  'P2 release during pause does not stick',
+  'jump land dash sounds through keys',
+  'P2 numpad attack connects',
+  'perfect score and independent fastest clear'
+]
+
+LOG input-check.log
+[
+  'titan light key connects',
+  'titan heavy key connects',
+  'titan taco key connects',
+  'titan throw key connects',
+  'ronin light key connects',
+  'ronin heavy key connects',
+  'ronin spicy key connects',
+  'titan directed special',
+  'ronin directed special',
+  'P2 release during pause does not stick',
+  'jump land dash sounds through keys',
+  'P2 numpad attack connects',
+  'perfect score and independent fastest clear'
+]
+
+LOG local-match.log
+local match started
+round completed {"screen":"roundResult","mode":"local","timer":0,"round":1,"wins":[1,0],"fighters":[{"id":"titan","x":385,"hp":1100,"maxHp":1100,"meter":0,"blocking":false,"action":"idle"},{"id":"ronin","x":895,"hp":950,"maxHp":950,"meter":0,"blocking":false,"action":"idle"}],"coins":0,"coinsEarned":0,"muted":false,"audioReady":true,"audioRefused":0,"lastBanner":"PERFECT!","particles":0,"currentSuper":null,"simTime":61.54999999999779,"controls":{"keyboard":true,"touch":false}}
+next round input
+round completed {"screen":"roundResult","mode":"local","timer":0,"round":2,"wins":[2,0],"fighters":[{"id":"titan","x":385,"hp":1100,"maxHp":1100,"meter":0,"blocking":false,"action":"idle"},{"id":"ronin","x":895,"hp":950,"maxHp":950,"meter":0,"blocking":false,"action":"idle"}],"coins":0,"coinsEarned":0,"muted":false,"audioReady":true,"audioRefused":0,"lastBanner":"FIRST WIN!","particles":0,"currentSuper":null,"simTime":122.88333333332764,"controls":{"keyboard":true,"touch":false}}
+rematch {"screen":"fight","mode":"local","timer":60,"round":1,"wins":[0,0],"fighters":[{"id":"titan","x":385,"hp":1100,"maxHp":1100,"meter":0,"blocking":false,"action":"idle"},{"id":"ronin","x":895,"hp":950,"maxHp":950,"meter":0,"blocking":false,"action":"idle"}],"coins":0,"coinsEarned":0,"muted":false,"audioReady":true,"audioRefused":0,"lastBanner":"ROUND 1","particles":0,"currentSuper":null,"simTime":123.86666666666092,"controls":{"keyboard":true,"touch":false}}
+errors []
+
+LOG local-touch.log
+
+LOG menu-storage-final.log
+[
+  'volume/mute/quality/calm persist',
+  'both500-coin skins purchase/base/re-equip/persist',
+  'howto content and back',
+  'records content and back',
+  'modes content and back',
+  'file:// offline boot and fight',
+  '390/512/1024 resize without horizontal overflow'
+]
+
+LOG menu-storage.log
+[
+  'volume/mute/quality/calm persist',
+  'both500-coin skins purchase/base/re-equip/persist',
+  'howto content and back',
+  'records content and back',
+  'modes content and back',
+  'file:// offline boot and fight',
+  '390/512/1024 resize without horizontal overflow'
+]
+
+LOG mode-check.log
+[
+  'arcade mode tile',
+  'vs mode tile',
+  'local mode tile',
+  'training mode tile',
+  'Easy starts',
+  'Normal starts',
+  'idle dummy starts',
+  'crouch dummy starts',
+  'jump dummy starts',
+  'block dummy starts'
+]
+
+LOG played-matches.log
+{"active":false,"round":1,"wins":[0,1],"hp":[813.966666666666,950],"coins":0}
+{"active":true,"round":1,"wins":[1,0],"hp":[971.6000000000017,249.20000000000005],"coins":30}
+{"active":false,"round":2,"wins":[0,2],"hp":[867.4333333333327,950],"coins":10}
+{"active":true,"round":2,"wins":[2,0],"hp":[965.600000000001,328.4000000000001],"coins":100}
+
+LOG review-check.log
+menu shop shop
+menu characters select
+menu modes modes
+menu settings settings
+settings saved {"music":0.8,"sfx":0.9,"muted":true,"quality":"low","calm":false}
+settings reload {"music":0.8,"sfx":0.9,"muted":true,"quality":"low","calm":false}
+menu howto howto
+menu records records
+local-start {
+  screen: 'fight',
+  mode: 'local',
+  timer: 59.91666666666667,
+  round: 1,
+  wins: [ 0, 0 ],
+  fighters: [
+    {
+      id: 'titan',
+      x: 385,
+      hp: 1100,
+      maxHp: 1100,
+      meter: 0,
+      blocking: false,
+      action: 'idle'
+    },
+    {
+      id: 'ronin',
+      x: 895,
+      hp: 950,
+      maxHp: 950,
+      meter: 0,
+      blocking: false,
+      action: 'idle'
+    }
+  ],
+  coins: 0,
+  coinsEarned: 0,
+  muted: true,
+  audioReady: true,
+  audioRefused: 0,
+  soundEvents: [
+    { at: 0.39151927437641726, cue: 'festival-step', index: 0 },
+    { at: 0.49287062572776863, cue: 'festival-step', index: 1 },
+    { at: 0.59422197707912, cue: 'festival-step', index: 2 },
+    { at: 0.6955733284304713, cue: 'festival-step', index: 3 },
+    { at: 0.7969246797818226, cue: 'festival-step', index: 4 },
+    { at: 0.8982760311331739, cue: 'festival-step', index: 5 },
+    { at: 0.9996273824845252, cue: 'festival-step', index: 6 },
+    { at: 1.1009787338358765, cue: 'festival-step', index: 7 },
+    { at: 1.2023300851872278, cue: 'festival-step', index: 8 },
+    { at: 1.3036814365385792, cue: 'festival-step', index: 9 },
+    { at: 1.4050327878899305, cue: 'festival-step', index: 10 }
+  ],
+  lastBanner: 'FIGHT!',
+  particles: 0,
+  currentSuper: null,
+  simTime: 1.2000000000000006,
+  controls: { keyboard: true, touch: false }
+}
+block held true
+block released false
+local-moved {
+  screen: 'fight',
+  mode: 'local',
+  timer: 58.76666666666674,
+  round: 1,
+  wins: [ 0, 0 ],
+  fighters: [
+    {
+      id: 'titan',
+      x: 385,
+      hp: 1100,
+      maxHp: 1100,
+      meter: 0,
+      blocking: false,
+      action: 'idle'
+    },
+    {
+      id: 'ronin',
+      x: 697.4600000000019,
+      hp: 950,
+      maxHp: 950,
+      meter: 0,
+      blocking: false,
+      action: 'idle'
+    }
+  ],
+  coins: 0,
+  coinsEarned: 0,
+  muted: true,
+  audioReady: true,
+  audioRefused: 0,
+  soundEvents: [
+    { at: 0.39151927437641726, cue: 'festival-step', index: 0 },
+    { at: 0.49287062572776863, cue: 'festival-step', index: 1 },
+    { at: 0.59422197707912, cue: 'festival-step', index: 2 },
+    { at: 0.6955733284304713, cue: 'festival-step', index: 3 },
+    { at: 0.7969246797818226, cue: 'festival-step', index: 4 },
+    { at: 0.8982760311331739, cue: 'festival-step', index: 5 },
+    { at: 0.9996273824845252, cue: 'festival-step', index: 6 },
+    { at: 1.1009787338358765, cue: 'festival-step', index: 7 },
+    { at: 1.2023300851872278, cue: 'festival-step', index: 8 },
+    { at: 1.3036814365385792, cue: 'festival-step', index: 9 },
+    { at: 1.4050327878899305, cue: 'festival-step', index: 10 },
+    { at: 1.5063841392412818, cue: 'festival-step', index: 11 },
+    { at: 1.607735490592633, cue: 'festival-step', index: 12 },
+    { at: 1.7090868419439844, cue: 'festival-step', index: 13 },
+    { at: 1.8104381932953357, cue: 'festival-step', index: 14 },
+    { at: 1.911789544646687, cue: 'festival-step', index: 15 },
+    { at: 2.0131408959980384, cue: 'festival-step', index: 0 },
+    { at: 2.1144922473493897, cue: 'festival-step', index: 1 },
+    { at: 2.215843598700741, cue: 'festival-step', index: 2 },
+    { at: 2.3171949500520923, cue: 'festival-step', index: 3 },
+    { at: 2.4185463014034436, cue: 'festival-step', index: 4 }
+  ],
+  lastBanner: 'FIGHT!',
+  particles: 0,
+  currentSuper: null,
+  simTime: 2.3499999999999965,
+  controls: { keyboard: true, touch: false }
+}
+errors []
+

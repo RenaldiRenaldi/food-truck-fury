@@ -1,0 +1,13 @@
+# Ref-15 — Dessert Duchess: spek untuk membuat gambar referensi
+
+**Status: spek, bukan gambar. Wajib membuat dan meninjau gambar sebelum implementasi Slice 2.** Gaya wajib sama dengan ref-00: petarung koki ekspresif, outline indigo tebal, cel shadow kaya dan highlight hangat; bukan figur pastel polos atau chibi berkepala raksasa.
+
+Tubuh pendek dewasa, lincah dan kompak, sekitar lima setengah kepala; kaki kuat dan postur anggun menantang. Bahu kecil tetapi tangan dan senjata cukup besar untuk terbaca. Siluet: topi cupcake lebar, pinggang ramping, rok apron berlapis dan palu permen besar. Hindari siluet tinggi Knight/Sashimi atau massa bulat Titan. Wajah memiliki mata tajam, satu alis terangkat dan senyum licik percaya diri, ekspresi marah untuk serangan dan tawa kemenangan.
+
+Kostum utama ungu dessert **#B388FF**, cel shadow plum **#563679**, highlight lavender krem **#EEE0FF**, aksen pink raspberry **#F65B99**, gula emas **#FFD166**, outline **#20233D**. Topi cupcake besar dengan dasar kertas berlipit, krim spiral yang memiliki volume bertingkat, ceri merah dan taburan kecil. Topi bukan gumpalan tanpa bentuk; gunakan bidang cahaya, bayangan dan garis lipatan. Rambut gelap terkumpul rapi agar mata terbuka. Jaket pâtissière berkerah dengan kancing mutiara, gaun pendek berlapis dan apron krem bermotif cupcake, saku piping bag, sabuk pita raspberry, sarung tangan pink, legging plum serta sepatu bot pendek beraksen frosting. Detail khas: emblem cupcake bersulam, lipatan kertas topi, kantong taburan, jahitan dan tali pita yang bergerak bersama pose.
+
+Senjata: candy hammer berkepala gula spiral besar dengan gagang kayu berlapis pita ungu, panjang sekitar 0,8 tinggi tubuh. Kepala palu terlihat padat/berat, dua permukaan samping terpisah, tepi gula berfaset dengan kilau kecil; jangan tampak balon/plastik. Cupcake kecil di tangan bebas mempunyai liner, lapisan kue, frosting dan ceri; dipakai sebagai properti Sugar Trap/teleport sesuai brief. Sparkle dan remah gula dibatasi agar tangan/wajah tidak hilang.
+
+Pose referensi: full body tiga perempat menghadap kiri, pinggul miring, satu kaki maju, tangan bebas melempar cupcake sedikit di atas telapak dan tangan lain menyandarkan palu ke bahu. Tambahkan panel slam palu, trap di tanah, dan landing teleport. Seluruh senjata/topi/kaki masuk bingkai. Jangan menambahkan senjata atau mekanik baru.
+
+Lembar gambar: full body depan/tiga perempat, belakang, close-up topi/sepatu/palu, tiga ekspresi, siluet hitam dan swatch palet. Uji 1024 dan 512px berdampingan dengan ref-00; harus terlihat lucu sekaligus berbahaya, bukan maskot lemah. Gambar harus disetujui sebelum dibangun.

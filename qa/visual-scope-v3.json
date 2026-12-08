@@ -1,0 +1,9 @@
+{
+  "base": "a44351b3e4f58394dfc71865d23b2771c90db0a5",
+  "checks": {
+    "fighter_specs_audio_state": true,
+    "simulation_controls_ai_shop_persistence": true
+  },
+  "explanation": "Prefix includes gameplay fighter specs, audio and state; suffix includes full simulation, AI, input and persistence. Both match base after trailing whitespace normalization. Render/menu drawing section between them contains visual changes only.",
+  "finalRuntimeSHA256": "0e2d76190791fbfd1dbf84850730a65cf3814cd446fc6b8107984d6f8cd59271"
+}

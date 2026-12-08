@@ -52,3 +52,7 @@ Set `PLAYWRIGHT_PATH` and `CHROME_PATH` for another host (`local-match`/`review-
 - At512px, interface text has an11px minimum and longer lines may be condensed to fit. Decorative lettering painted into the stage remains smaller. Touch controls occupy the lower edge; their actual ergonomic comfort needs real-device review.
 - Median frame rate passes, but software Chromium still shows occasional50ms frame tails. No claim of uniformly smooth45+ FPS on every device.
 - Exact concept-level illustration fidelity and the owner's subjective quality gate remain open. The final deliverable is a functional, much brighter code-drawn Slice1 with explicit evidence, not a claim that every subjective acceptance criterion is proven.
+
+## Visual v3 pass — supersedes v2 visual captures
+
+See `VISUAL-FIX-V3.md` for the item-by-item reference audit and honest fidelity limits. Latest title/arena captures are `shots/*-v3.png`, with four `comparison-*-v3.jpg` side-by-side sheets personally opened at both sizes. V2 files are unchanged. All existing suites rerun; isolated browser-check passes after an initial concurrent timing failure (both raw logs in `qa/v3-checks.txt`). Full CPU win/loss and Local 2P pass, 26 audio cues pass, final isolated median 1080p 16.8ms / p95 66.7ms; preceding performance run failed at median 33.4ms, both logs retained. New build hashes are in `qa/build-manifest.json`. Runtime changes are drawing/layout only; simulation/audio/input source parity recorded in `qa/visual-scope-v3.json`. No deploy or submission.
