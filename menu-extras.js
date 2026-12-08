@@ -64,12 +64,12 @@
     a.roundRect(663,282,476,295,18,'#fff3d5','#b46f60',3);
     label(a,'P1',379,310,31,'#bd4a31','center');
     label(a,'P2 · LOCAL',901,310,31,'#a73d60','center');
-    const p1=['A / D  move · W  jump','S  hold block · Space  dash','J  Light · K  Heavy · L  Special','U  Super · H  Throw','Shift + L  EX Special'];
-    const p2=['← / →  move · ↑  jump','↓  hold block · Num0  dash','Num1  Light · Num2  Heavy','Num3  Special · Enter  Super','Num5  Throw · Num7  EX'];
+    const p1=['A / D  move · W  jump','S crouch guard · Back = stand guard','J 1 Jab · K 2 Cross · L 3 Launch','U Rage / Heat · H Throw','Shift + L 4 Kick · Space Dash'];
+    const p2=['← / →  move · ↑  jump','↓  hold block · Num0  dash','Num1 1 Jab · Num2 2 Cross','Num3 3 Launch · Enter Heat','Num5 Throw · Num7 4 Kick'];
     p1.forEach((s,i)=>label(a,s,163,355+i*43,26));
     p2.forEach((s,i)=>label(a,s,685,355+i*43,26));
-    label(a,'Esc: pause · A/D + L: Special 2 · Double-tap A/D: dash',640,603,22,C.ink,'center');
-    label(a,'Neutral Special 1; direction + Special 2. EX costs 1 bar.',640,632,20,C.ink,'center');
+    label(a,'High 1: duck / stand guard · Mid 2/3/4: stand guard',640,603,22,C.ink,'center');
+    label(a,'Low: S + 1, crouch guard. Double-tap forward / back: dash.',640,632,20,C.ink,'center');
   }
   function touchHelp(a) {
     const {ctx}=a;
@@ -83,7 +83,7 @@
     a.text('→',48,0,28,C.cream,'center',1000,C.ink,2);
     ctx.restore();
     label(a,'LEFT JOYSTICK',283,525,27,C.ink,'center');
-    const rows=['Landscape: rotate your phone.','Left stick: move; push up to jump.','Light / Heavy / Throw / Jump / Special / EX / Super.','Hold Block; Dash to close the gap.','Super needs 3 bars. Stick direction selects Special 2.'];
+    const rows=['Landscape: rotate your phone.','Stick: move; up jump; down crouch.','1 Left punch · 2 Right punch · 3 Left kick · 4 Right kick','Block: stand guard; stick down + Block: low guard.','Heat: U / ULT, 3 bars. 4 Kick: 1 bar. HP <30%: Rage Art.'];
     rows.forEach((s,i)=>label(a,s,425,325+i*45,23));
     label(a,'Local 2P: use a keyboard if the screen is too narrow.',640,611,27,C.ink,'center');
   }
@@ -95,15 +95,15 @@
     label(a,name,168,314,31,color);
     label(a,isTitan?'1100 HP · GRAPPLER':'950 HP · RUSHDOWN',1108,314,27,C.ink,'right');
     const rows=isTitan?
-      [['J','Wajan Slap','32 dmg'],['K','Wajan Slam','96 dmg'],['L','Taco Toss','64 dmg'],['A/D + L','Salsa Suplex · grab','128 dmg'],['U · 3 BAR','EL GRANDE FEAST','3 hits · 240 dmg']]:
-      [['J','Noodle Whip','24 dmg'],['K','Chopstick Strike','64 dmg'],['L','Spicy Dash','80 dmg'],['A/D + L','Noodle Lasso','pull target'],['U · 3 BAR','INFERNO RAMEN','12 hits · 224 dmg']];
+      [['1 · J','Left Jab','32 dmg'],['2 · K','Right Haymaker','96 dmg'],['3 · L','Left Hopkick · Mid','64 dmg'],['4 · Shift+L','Right Roundhouse · Mid','88 dmg · 1 bar'],['U · 3 BAR','EL GRANDE FEAST','3 hits · 240 dmg']]:
+      [['1 · J','Left Jab','24 dmg'],['2 · K','Right Cross','64 dmg'],['3 · L','Left Rising Kick · Mid','80 dmg'],['4 · Shift+L','Right Spin Kick · Mid','104 dmg · 1 bar'],['U · 3 BAR','INFERNO RAMEN','12 hits · 224 dmg']];
     rows.forEach(([key,title,damage],i)=>{
       const y=357+i*43;
       if(i%2===0) a.roundRect(156,y-18,968,36,7,'#ecd1a4',null,0);
       label(a,key,172,y,26,color);label(a,title,405,y,28);label(a,damage,1105,y,26,C.ink,'right');
     });
-    label(a,isTitan?'Titan: Light ×3 → Heavy → Taco Toss → Super':'Ronin: Light ×3 → Lasso → Inferno Ramen',640,605,23,C.ink,'center');
-    label(a,'J × 3: auto-combo · HP <30%: Critical Art · EX costs 1 bar',640,634,18,C.ink,'center');
+    label(a,isTitan?'Titan: 1,2 → 3 → 1,1,2 finisher':'Ronin: 1,1,2 → 3 → 1,1,4 finisher',640,605,23,C.ink,'center');
+    label(a,'H Throw: one button for phones · Heat / EX use existing meter',640,634,18,C.ink,'center');
   }
   function howto(a) {
     heading(a,'HOW TO PLAY','Win two rounds. Mix attacks, blocks, throws and meter.');

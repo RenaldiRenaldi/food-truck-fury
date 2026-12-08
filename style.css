@@ -48,3 +48,18 @@ body { display: grid; place-items: center; }
 #touch-actions button[data-action="super"],.touch-actions2 button[data-action="super"] {display:block;animation:none;box-shadow:none;}
 #touch-actions button[data-action="super"].ready,.touch-actions2 button[data-action="super"].ready {box-shadow:0 0 12px #ffcf42;}
 #game-shell.local-touch #touch-actions {grid-template-columns:repeat(3,56px);grid-template-rows:repeat(3,56px);gap:6px;}
+
+/* The action bank owns a separate strip; the arena never sits behind it. */
+#rotate {align-content:center;gap:24px;background:radial-gradient(ellipse at center,#39223e,#100b20 72%);}
+#rotate strong {font-size:24px;letter-spacing:.10em;color:#ffba66;}
+#rotate small {font-size:16px;font-weight:normal;color:#cbb9cf;}
+.rotate-phone {width:170px;height:170px;color:#f5a153;animation:rotate-phone 2.4s ease-in-out infinite;}
+@keyframes rotate-phone {0%,15%,100%{transform:rotate(0deg)}50%,75%{transform:rotate(90deg)}}
+@media (prefers-reduced-motion:reduce){.rotate-phone{animation:none;transform:rotate(90deg)}}
+@media (pointer:coarse) and (orientation:landscape) {
+ #game-shell:not(.local-touch) {width:100vw;height:100vh;aspect-ratio:auto;}
+ #game-shell:not(.local-touch) #game {width:calc(100% - 190px);height:auto;top:50%;transform:translateY(-50%);}
+ #game-shell:not(.local-touch) #touch-actions {right:6px;bottom:50%;transform:translateY(50%);gap:6px;}
+ #game-shell:not(.local-touch) #stick {width:74px;height:74px;left:8px;bottom:6px;opacity:.75;}
+ #game-shell:not(.local-touch) #stick span {width:30px;height:30px;left:19px;top:19px;}
+}

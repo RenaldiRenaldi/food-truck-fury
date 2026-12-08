@@ -149,7 +149,7 @@
         case 'spicy': this.noise(t,.24,.11,4800,this.sfx); chirp(520,.24,.11,'sawtooth',1640); break;
         case 'lasso': chirp(1280,.22,.10,'triangle',520); chirp(1680,.17,.055,'sine',750); this.noise(t,.16,.04,3100,this.sfx); break;
         case 'throw': chirp(115,.2,.22,'sine',45); this.noise(t,.15,.12,740,this.sfx); chirp(430,.08,.06,'square',180); break;
-        case 'connect': chirp(fighter==='ronin'?1500:420,.12,.1,'triangle',fighter==='ronin'?740:165); break;
+        case 'connect': this.noise(t,.065,.19,700);chirp(fighter==='ronin'?340:230,.09,.15,'triangle',95);chirp(350,.065,.06,'sawtooth',160); break;
         case 'guard': chirp(540,.1,.1,'triangle',330); break;
         case 'punish': this.noise(t,.22,.12,7200,this.sfx); chirp(2900,.12,.09,'square',560); chirp(420,.2,.1,'sawtooth',130); break;
         case 'super-titan': [523,659,784,1047].forEach((f,i)=>this.oscillator(f,t+i*.075,.28,'triangle',.085,this.sfx)); this.noise(t+.27,.48,.19,1100,this.sfx); chirp(62,.58,.24,'sine',28); break;
@@ -381,6 +381,7 @@
     // Three authored phases: anticipation, explosive extension, then return along the same path.
     const wind=a&&af<startup?af/startup:0;
     const swing=a?(af<startup?-.18*wind:af<startup+active?1-Math.pow(1-clamp((af-startup+1)/2,0,1),3):Math.pow(1-clamp((af-startup-active)/recovery,0,1),1.5)):0;
+    const ext=Math.max(0,swing);
     const gait=['walk','dash'].includes(kind)?Math.sin(kind==='dash'?p*TAU*2:(f.walkPhase||0)):0;
     let lean=kind==='dash'?(a.direction===-1?-.16:.22):kind==='walk'?(titan?.06:.12):kind==='jump'?-.12:kind==='hurt'?-(f.hurtHeavy?.30:.17)*Math.max(.25,1-(game.simTime-(f.hurtAt||0))*3):kind==='block'?-.10:attacking?(a?.limb===3?-.18:(titan?.19:.28))*Math.max(0,swing):0;
     const bob=kind==='idle'?Math.sin(t*TAU/1.8+idx)*2:kind==='walk'||kind==='dash'?-Math.abs(gait)*5:0;
@@ -399,10 +400,11 @@
     if(kind==='down'){ctx.translate(0,-28-Math.max(0,1-(game.simTime-f.landAt)/.065)*8);ctx.rotate(-Math.PI/2);ctx.translate(0,120);}
     if(a?.limb===4&&!titan)ctx.scale(Math.cos(p*TAU)*.35+.65,1);
     if(f.landing>0)ctx.scale(1.08,1-.15*f.landing/.12);
+    if(a?.launcher)ctx.translate(22*ext,-25*ext);
     ctx.rotate(lean);if(f.crouch||kind==='prep')ctx.scale(1.08,.73);if(kind==='lose')ctx.scale(1.05,.87);
     // Articulated left and right legs, with distinct knee and boot positions.
     const limb=(points,color,width)=>{ctx.lineJoin='round';ctx.lineCap='round';for(const [c,w] of [[ink,width+7],[color,width]]){ctx.strokeStyle=c;ctx.lineWidth=w;ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke();}};
-    const kick=attacking&&(a?.limb===3||a?.limb===4), ext=Math.max(0,swing);
+    const kick=attacking&&(a?.limb===3||a?.limb===4);
     for(const side of [-1,1]){
       const selected=kick&&side===(a.limb===3?-1:1);
       let knee=[side*(titan?38:34)+gait*side*28,-62-Math.max(0,side*gait)*25],foot=[side*(titan?60:66)+gait*side*39,-8-Math.max(0,side*gait)*32];
@@ -946,10 +948,6 @@
     if(f.buffer&&canCancel(f,f.buffer.kind)){const b=f.buffer;f.buffer=null;f.action=null;startAttack(f,b.kind,b.opts);}
     if(f.action.kind==='dash')f.x=clamp(f.x+f.facing*(f.action.direction||1)*150/(11/60)*dt*(f.action.ageF<11?1:0),MIN_X,MAX_X);
     const a=f.action, prev=a.ageF; a.age+=dt;a.ageF+=dt*60;
-    if(a.kind==='special' && a.sound==='spicy'&&a.ageF>=a.startup&&a.ageF<a.startup+a.active) {
-      f.x=clamp(f.x+f.facing*780*dt,MIN_X,MAX_X);
-      if(!a.hit) {const target=game.fighters[1-f.index];if(Math.abs(target.x-f.x)<150) {a.hit=true;resolveHit(f,target,a.damage,'special',false,a.hitstop,a.knockback,a);}}
-    }
     if(a.kind==='special' && a.projectile && prev<a.startup && a.ageF>=a.startup) { dealSpecialEffect(f,game.fighters[1-f.index],a);a.hit=true; }
     const activeStart=a.startup, activeEnd=a.startup+a.active;
     if(!a.hit && a.ageF>=activeStart && a.ageF<activeEnd+1) {
@@ -1110,7 +1108,7 @@
         if(k==='left'&&!f.stun&&!f.superMove) { /* P1 remains A/D; arrows are menu only. */ }
       }
       if(game.screen!=='fight'||!movementKey(k)) doPlayerAction(k);
-      if(game.screen==='fight'&&['a','d','s','shift'].includes(k)) { const f=game.fighters[0]; if(f) f.keys.add(k); if(k==='s'&&f) f.blocking=!f.stun&&!f.action&&!f.superMove; }
+      if(game.screen==='fight'&&['a','d','s','shift'].includes(k)) { const f=game.fighters[0]; if(f) f.keys.add(k); if(k==='s'&&f){f.crouch=true;f.blocking=!f.stun&&!f.action&&!f.superMove;} }
     }
   }
   function onKeyUp(e) {
@@ -1251,7 +1249,7 @@
     if((f.index===0&&(f.keys.has('s')||game.touch.has('block')))||(game.mode==='local'&&f.index===1&&f.keys.has('down')))f.blocking=!f.stun&&!f.action&&!f.superMove;
     if(f.index===0&&!f.action&&!f.stun)f.blocking=f.keys.has('s')||game.touch.has('block');
     if(f.index===0)f.crouch=f.keys.has('s')||game.touch.has('crouch');
-    if(!f.action&&!f.stun&&!f.superMove&&((f.facing===1&&f.keys.has('a'))||(f.facing===-1&&f.keys.has('d')))&&!f.crouch)f.blocking=true;
+    if(!f.action&&!f.stun&&!f.superMove&&((f.facing===1&&f.keys.has('a'))||(f.facing===-1&&f.keys.has('d')))&&!f.crouch&&game.fighters[1-f.index].action)f.blocking=true;
     if(f.blocking) {f.blockTime+=dt;if(!f.lastBlockCue){Audio.cue('block',f.id);f.lastBlockCue=true;} }
     else {f.blockTime=0;f.lastBlockCue=false;}
     if(f.stun>0) f.stun=Math.max(0,f.stun-dt);
@@ -1321,13 +1319,8 @@
       else if(['settings','howto','records','modes'].includes(game.screen))window.FTFMenus.draw(game.screen,{ctx,game,store,settings,FIGHTERS,Audio,text,button,roundRect,translucentPanel,drawTopCoin,drawMenuScrim,setScreen,openMode,saveSettings,I18n});
     }
     if(game.screen==='fight'&&game.mode==='training'){
-      const touchLayout=matchMedia('(pointer: coarse)').matches,scale=canvas.clientWidth/W;
-      const free=canvas.clientWidth-316,cols=free>=520?5:free>=440?4:3,rows=Math.ceil(5/cols),total=cols*56+(cols-1)*6;
-      const originX=(128+Math.max(0,(free-total)/2))/scale,originY=H-(8+rows*56+(rows-1)*6)/scale;
       ['idle','crouch','jump','block','reset'].forEach((m,i)=>{
-        const x=touchLayout?originX+(i%cols)*62/scale:360+i*145;
-        const y=touchLayout?originY+Math.floor(i/cols)*62/scale:675;
-        button('train-'+m,m.toUpperCase(),x,y,touchLayout?56/scale:m==='reset'?100:132,touchLayout?56/scale:32,()=>{if(m==='reset')beginRound();else {game.dummyMode=m;Audio.cue('ui');}},{size:touchLayout?Math.min(17,10/scale):13,radius:8,fill:game.dummyMode===m?'#28645f':'#21142f'});
+        button('train-'+m,'DUMMY '+m.toUpperCase(),295+i*140,211,132,30,()=>{if(m==='reset')beginRound();else{game.dummyMode=m;Audio.cue('ui');}},{size:12,radius:6,fill:game.dummyMode===m?'#28645f':'#21142f'});
       });
     }
     if(game.screen==='fight') {

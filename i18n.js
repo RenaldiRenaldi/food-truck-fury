@@ -20,7 +20,8 @@
     document.querySelectorAll('[aria-label]').forEach(el=>{if(!el.dataset.i18nAria)el.dataset.i18nAria=el.getAttribute('aria-label');el.setAttribute('aria-label',t(el.dataset.i18nAria));});
     document.querySelectorAll('[data-action]').forEach(el=>{if(!el.dataset.i18nText)el.dataset.i18nText=el.textContent;el.textContent=t(el.dataset.i18nText);});
     document.querySelectorAll('[data-action]').forEach(el=>{if(el.hasAttribute('aria-label')&&!el.dataset.i18nAria)el.dataset.i18nAria=el.getAttribute('aria-label');});
-    document.getElementById('rotate').textContent=t('Landscape: rotate your phone.');
+    document.getElementById('rotate-title').textContent=t('Rotate your phone');
+    document.getElementById('rotate-msg').textContent=t('The fight plays in landscape.');
   }
   window.FTFI18n={languages,t,get language(){return language;},setLanguage(value){language=languages.some(([id])=>id===value)?value:'en';updateDOM();}};
 })();
