@@ -1266,6 +1266,7 @@
     if(f.down>0){f.down=Math.max(0,f.down-dt);f.stun=Math.max(f.stun,f.down);}
     if((f.index===0&&(f.keys.has('s')||game.touch.has('block')))||(game.mode==='local'&&f.index===1&&(f.keys.has('down')||f.keys.has('block'))))f.blocking=!f.stun&&!f.action&&!f.superMove;
     if(f.index===0&&!f.action&&!f.stun)f.blocking=f.keys.has('s')||game.touch.has('block');
+    if(f.index===1&&game.mode==='local'&&!f.action&&!f.stun)f.blocking=f.keys.has('down')||f.keys.has('block');
     if(f.index===0)f.crouch=f.keys.has('s')||game.touch.has('crouch');else if(game.mode==='local')f.crouch=f.keys.has('down')||f.keys.has('crouch');
     if(!f.action&&!f.stun&&!f.superMove&&((f.facing===1&&(f.keys.has('a')||f.keys.has('left')))||(f.facing===-1&&(f.keys.has('d')||f.keys.has('right'))))&&!f.crouch&&game.fighters[1-f.index].action)f.blocking=true;
     if(f.blocking) {f.blockTime+=dt;if(!f.lastBlockCue){Audio.cue('block',f.id);f.lastBlockCue=true;} }
