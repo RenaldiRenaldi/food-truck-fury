@@ -1,6 +1,6 @@
 # Food-Truck Fury — Tekken v8
 
-Status: implementasi selesai untuk pemeriksaan akhir; hasil penerimaan/deploy diisi sesudah runner selesai. Kode: `9ccaa1e` (di atas WIP `5fc2d0d`, `7f51102`, `b1f5668`, dan perbaikan resume `f52a17b`, `4623898`, `18c2561`). Preview: https://renaldirenaldi.github.io/food-truck-fury/ . Tidak ada submit OpenGame.
+Status: seluruh suite penerimaan PASS; deploy Pages menunggu verifikasi. Kode gameplay terverifikasi: `f169547` (guard P2 release), `9ccaa1e` (di atas WIP `5fc2d0d`, `7f51102`, `b1f5668`, dan perbaikan resume `f52a17b`, `4623898`, `18c2561`). Preview: https://renaldirenaldi.github.io/food-truck-fury/ . Tidak ada submit OpenGame.
 
 ## Perubahan konkret
 
@@ -33,7 +33,7 @@ Recovery blocked bertambah 18f. Launcher awal vy=1700, gravitasi 4830; base floa
 
 ## QA dan bukti
 
-PENDING: runner berurutan `node qa/v8-runner.cjs`, hasil utama `qa/v8-checks.txt`, status per langkah `qa/v8-run-status.json`. Runner menjalankan syntax, seluruh `node qa/v7-suite.cjs`, bare `v7-performance`, kontrol negatif timing, `v8-tekken`, capture dan encode video. Log v7 historis dipertahankan terpisah.
+Runner berurutan `node qa/v8-runner.cjs`, hasil utama `qa/v8-checks.txt`, status per langkah `qa/v8-run-status.json`. Runner menjalankan syntax, seluruh `node qa/v7-suite.cjs`, bare `v7-performance`, kontrol negatif timing, `v8-tekken`, capture dan encode video: semuanya PASS. Video H.264 1024×576, 240 frame, 4,000 detik terverifikasi ffprobe. Sesudah perbaikan guard release P2, v7-gameplay diulang dan PASS (0 page error). Setelah review akhir, kartu select diperbarui dari nama jurus v1 menjadi notasi 1/2/3/4 dan timer fixture film dibuat finite 99; ini perubahan teks/capture saja. Log v7 historis dipertahankan; run percobaan resume disimpan di `qa/v8-resume-first-run.txt`. Seluruh 17 suite v7 PASS: input-check, v7-gameplay, browser-check, mode-check, menu-storage, review-check, local-touch, v6-ui-check, audio-performance, v4-crowd-audio, v4-audio-diagnostic, played-matches, local-match, final-captures, v4-captures, v4-previews, visual-previews. Probe v8: 78 cek + input low/dash/backdash/P2 guard/release PASS; kontrol negatif timing sengaja gagal lalu kode asli PASS. Syntax semua file JS/CJS yang berubah PASS. Semua run penerimaan yang memasang page-error collector mencatat 0 page error. Median FPS dua sampel: 1024=59,88/59,88; 512=59,88/59,88; 390=59,88/59,88 (1920 juga 59,88/59,88). p95 frame-time masing-masing 1024=16,7/16,8ms; 512=16,7/16,8ms; 390=16,8/16,8ms. 1920 memiliki tail 50/33,3ms meskipun median lolos. Sumber ukur rAF dengan delta frame engine dicatat, bukan klaim setiap frame dipresentasikan sempurna.
 
 Run resume awal menemukan input-check/v7-gameplay/local-touch gagal dari sesi terputus. Perbaikan jalur launcher, cancel Super, akuntansi EX, dan layout menu diuji ulang. Run pertama bersamaan capture gagal browser approach berbasis wall-clock dan hitungan ketukan audio, lalu terhenti bersama proses server berumur terbatas; hasil itu tidak dipakai sebagai penerimaan. Approach browser sekarang menunggu jarak fighter yang benar, bukan mengira durasi tombol menjamin sudah dekat. Runner dan server final dijalankan terpisah dari umur satu panggilan terminal.
 

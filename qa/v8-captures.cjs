@@ -11,7 +11,7 @@ const rects=await p.evaluate(()=>{const c=document.querySelector('canvas').getBo
 await p.setViewportSize({width:390,height:844});await p.screenshot({path:'shots/portrait-390-v8.png'});await p.evaluate(()=>FTFI18n.setLanguage('id'));assert.equal(await p.locator('#rotate-title').textContent(),'Putar HP kamu');await p.screenshot({path:'shots/portrait-id-390-v8.png'});await p.close();
 // A finite, repeatable fight take rendered at 60 game frames per second.
 fs.mkdirSync('/tmp/ftf-v8-film',{recursive:true});p=await page(1024,576);await pose(p,'titan','idle');
-await p.evaluate(()=>{let g=fixture.game;g.mode='local';g.fighters[0].x=480;g.fighters[1].x=655;});
+await p.evaluate(()=>{let g=fixture.game;g.mode='local';g.timer=99;g.fighters[0].x=480;g.fighters[1].x=655;});
 const actions={5:'light',14:'heavy',26:'special',46:'light',56:'light',65:'heavy',130:'dash',155:'special',172:'light',183:'special'};
 for(let frame=0;frame<240;frame++){await p.evaluate(({action,frame})=>{const T=fixture,g=T.game,a=g.fighters[0];if(action==='dash'){a.x=480;g.fighters[1].x=655;}else if(action)T.startAttack(a,action,{ex:frame===183});if(g.hitstop>0)g.hitstop=Math.max(0,g.hitstop-1/60);else T.simulationStep(1/60);g.banner='';g.bannerAt=0;T.renderScreen(1/60);},{action:actions[frame],frame});await p.screenshot({path:`/tmp/ftf-v8-film/${String(frame).padStart(4,'0')}.png`});}
 await p.close();assert.deepEqual(errors,[]);fs.writeFileSync('qa/v8-capture-results.json',JSON.stringify({errors,rects,frames:240,kind:'deterministic game-clock take, not human play'},null,2));await b.close();console.log('PASS poses 1024/512/390, touch separation, portrait EN/ID, 240 video frames, 0 page errors');})().catch(e=>{console.error(e);process.exit(1)});

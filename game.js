@@ -765,7 +765,7 @@
     text(f.title,x+w/2,y+62,13,f.color,'center',900,'#21122b',3);
     text(f.style,x+w/2,y+h-83,15,'#ffe3a7','center',900,'#24142f',3);
     text(`${f.hp} HP  ·  ${f.speed.toFixed(1)} SPEED`,x+w/2,y+h-68,14,'#fff2cf','center',800,'#26152c',3);
-    text(f.id==='titan'?'TACO TOSS  ·  SALSA SUPLEX':'SPICY DASH  ·  NOODLE LASSO',x+w/2,y+h-43,12,'#e9d7ce','center',800,'#26152c',2);
+    text('1 JAB · 2 CROSS · 3 LAUNCH · 4 KICK',x+w/2,y+h-43,12,'#e9d7ce','center',800,'#26152c',2);
     button(`select-${id}`,chosen?'SELECTED':'CHOOSE',x+85,y+h-8,177,42,()=>{game.selected=id;Audio.cue('ui');},{fill:chosen?f.color:'#30203b',size:16,radius:11});
   }
   function drawDifficulty() {
