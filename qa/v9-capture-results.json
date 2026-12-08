@@ -1,0 +1,421 @@
+{
+  "errors": [],
+  "rects": {
+    "canvas": {
+      "x": 0,
+      "y": 0,
+      "width": 844,
+      "height": 390,
+      "top": 0,
+      "right": 844,
+      "bottom": 390,
+      "left": 0
+    }
+  },
+  "filmEvidence": [
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 1,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 2,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 2,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 3,
+      "launched": true,
+      "critical": false
+    },
+    {
+      "combo": 3,
+      "launched": true,
+      "critical": false
+    },
+    {
+      "combo": 5,
+      "launched": true,
+      "critical": false
+    },
+    {
+      "combo": 6,
+      "launched": true,
+      "critical": false
+    },
+    {
+      "combo": 6,
+      "launched": true,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 1,
+      "launched": true,
+      "critical": false
+    },
+    {
+      "combo": 1,
+      "launched": true,
+      "critical": false
+    },
+    {
+      "combo": 2,
+      "launched": true,
+      "critical": false
+    },
+    {
+      "combo": 2,
+      "launched": true,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": true,
+      "age": 0
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": true,
+      "age": 0
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": true,
+      "age": 0.08333333333333333
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": true,
+      "age": 0.24999999999999997
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": true,
+      "age": 0.41666666666666663
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": true,
+      "age": 0.5833333333333335
+    },
+    {
+      "combo": 1,
+      "launched": false,
+      "critical": true,
+      "age": 0.733333333333334
+    },
+    {
+      "combo": 1,
+      "launched": false,
+      "critical": true,
+      "age": 0.733333333333334
+    },
+    {
+      "combo": 1,
+      "launched": false,
+      "critical": true,
+      "age": 0.733333333333334
+    },
+    {
+      "combo": 1,
+      "launched": false,
+      "critical": true,
+      "age": 0.7500000000000007
+    },
+    {
+      "combo": 1,
+      "launched": false,
+      "critical": true,
+      "age": 0.8000000000000008
+    },
+    {
+      "combo": 1,
+      "launched": false,
+      "critical": true,
+      "age": 0.850000000000001
+    },
+    {
+      "combo": 1,
+      "launched": false,
+      "critical": true,
+      "age": 0.9333333333333346
+    },
+    {
+      "combo": 1,
+      "launched": false,
+      "critical": true,
+      "age": 1.100000000000001
+    },
+    {
+      "combo": 1,
+      "launched": false,
+      "critical": true,
+      "age": 1.266666666666667
+    },
+    {
+      "combo": 2,
+      "launched": false,
+      "critical": true,
+      "age": 1.4333333333333331
+    },
+    {
+      "combo": 2,
+      "launched": false,
+      "critical": true,
+      "age": 1.4333333333333331
+    },
+    {
+      "combo": 2,
+      "launched": false,
+      "critical": true,
+      "age": 1.4333333333333331
+    },
+    {
+      "combo": 2,
+      "launched": false,
+      "critical": true,
+      "age": 1.4499999999999997
+    },
+    {
+      "combo": 2,
+      "launched": false,
+      "critical": true,
+      "age": 1.4999999999999996
+    },
+    {
+      "combo": 2,
+      "launched": false,
+      "critical": true,
+      "age": 1.5499999999999994
+    },
+    {
+      "combo": 2,
+      "launched": false,
+      "critical": true,
+      "age": 1.6333333333333324
+    },
+    {
+      "combo": 2,
+      "launched": false,
+      "critical": true,
+      "age": 1.7999999999999985
+    },
+    {
+      "combo": 2,
+      "launched": false,
+      "critical": true,
+      "age": 1.9666666666666646
+    },
+    {
+      "combo": 2,
+      "launched": false,
+      "critical": true,
+      "age": 2.1333333333333306
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.1833333333333305
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.1833333333333305
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.1833333333333305
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.199999999999997
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.249999999999997
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.28333333333333
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.3166666666666633
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.3499999999999965
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.3833333333333298
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.4333333333333296
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.466666666666663
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.499999999999996
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.533333333333329
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.5666666666666624
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.6166666666666623
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.7833333333333283
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": true,
+      "age": 2.9499999999999944
+    },
+    {
+      "combo": 3,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    },
+    {
+      "combo": 0,
+      "launched": false,
+      "critical": false
+    }
+  ],
+  "frames": 720,
+  "kind": "deterministic game-clock take, not human play"
+}

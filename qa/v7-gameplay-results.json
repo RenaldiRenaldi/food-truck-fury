@@ -5,126 +5,126 @@
       "player": 1,
       "key": "j",
       "frameDelta": 2,
-      "roundtripMs": 70
+      "roundtripMs": 27
     },
     {
       "action": "light",
       "player": 2,
       "key": "Numpad1",
-      "frameDelta": 2,
-      "roundtripMs": 25
+      "frameDelta": 0,
+      "roundtripMs": 6
     },
     {
       "action": "heavy",
       "player": 1,
       "key": "k",
-      "frameDelta": 1,
-      "roundtripMs": 30
+      "frameDelta": 0,
+      "roundtripMs": 7
     },
     {
       "action": "heavy",
       "player": 2,
       "key": "Numpad2",
-      "frameDelta": 2,
-      "roundtripMs": 24
+      "frameDelta": 0,
+      "roundtripMs": 6
     },
     {
       "action": "throw",
       "player": 1,
       "key": "h",
       "frameDelta": 1,
-      "roundtripMs": 22
+      "roundtripMs": 19
     },
     {
       "action": "throw",
       "player": 2,
       "key": "Numpad5",
       "frameDelta": 0,
-      "roundtripMs": 5
+      "roundtripMs": 4
     },
     {
       "action": "special",
       "player": 1,
       "key": "l",
-      "frameDelta": 0,
-      "roundtripMs": 10
+      "frameDelta": 1,
+      "roundtripMs": 11
     },
     {
       "action": "special",
       "player": 2,
       "key": "Numpad3",
-      "frameDelta": 1,
-      "roundtripMs": 17
+      "frameDelta": 0,
+      "roundtripMs": 5
     },
     {
       "action": "ex",
       "player": 1,
       "key": "Shift+l",
-      "frameDelta": 2,
-      "roundtripMs": 42
+      "frameDelta": 0,
+      "roundtripMs": 6
     },
     {
       "action": "ex",
       "player": 2,
       "key": "Numpad7",
-      "frameDelta": 2,
-      "roundtripMs": 40
+      "frameDelta": 0,
+      "roundtripMs": 7
     },
     {
       "action": "super",
       "player": 1,
       "key": "u",
-      "frameDelta": 4,
-      "roundtripMs": 148
+      "frameDelta": 1,
+      "roundtripMs": 57
     },
     {
       "action": "super",
       "player": 2,
       "key": "Enter",
       "frameDelta": 2,
-      "roundtripMs": 70
+      "roundtripMs": 98
     },
     {
       "action": "dash",
       "player": 1,
       "key": "Space",
       "frameDelta": 2,
-      "roundtripMs": 56
+      "roundtripMs": 51
     },
     {
       "action": "dash",
       "player": 2,
       "key": "Numpad0",
       "frameDelta": 2,
-      "roundtripMs": 86
+      "roundtripMs": 46
     },
     {
       "action": "jump",
       "player": 1,
       "key": "w",
       "frameDelta": 2,
-      "roundtripMs": 75
+      "roundtripMs": 43
     },
     {
       "action": "jump",
       "player": 2,
       "key": "ArrowUp",
-      "frameDelta": 1,
-      "roundtripMs": 13
+      "frameDelta": 2,
+      "roundtripMs": 36
     },
     {
       "action": "block",
       "player": 1,
       "key": "s",
       "frameDelta": 0,
-      "roundtripMs": 6
+      "roundtripMs": 5
     },
     {
       "action": "block",
       "player": 2,
       "key": "ArrowDown",
-      "frameDelta": 1,
-      "roundtripMs": 15
+      "frameDelta": 0,
+      "roundtripMs": 6
     },
     {
       "action": "special2",
@@ -140,8 +140,8 @@
       "action": "light",
       "touch": true,
       "rect": {
-        "x": 658,
-        "y": 105,
+        "x": 656,
+        "y": 202,
         "width": 56,
         "height": 56
       },
@@ -152,8 +152,8 @@
       "action": "heavy",
       "touch": true,
       "rect": {
-        "x": 720,
-        "y": 105,
+        "x": 718,
+        "y": 202,
         "width": 56,
         "height": 56
       },
@@ -164,8 +164,8 @@
       "action": "throw",
       "touch": true,
       "rect": {
-        "x": 658,
-        "y": 167,
+        "x": 656,
+        "y": 264,
         "width": 56,
         "height": 56
       },
@@ -176,8 +176,8 @@
       "action": "jump",
       "touch": true,
       "rect": {
-        "x": 720,
-        "y": 167,
+        "x": 718,
+        "y": 264,
         "width": 56,
         "height": 56
       },
@@ -188,8 +188,8 @@
       "action": "special",
       "touch": true,
       "rect": {
-        "x": 782,
-        "y": 105,
+        "x": 780,
+        "y": 202,
         "width": 56,
         "height": 56
       },
@@ -200,8 +200,8 @@
       "action": "ex",
       "touch": true,
       "rect": {
-        "x": 782,
-        "y": 167,
+        "x": 780,
+        "y": 264,
         "width": 56,
         "height": 56
       },
@@ -212,8 +212,8 @@
       "action": "super",
       "touch": true,
       "rect": {
-        "x": 782,
-        "y": 229,
+        "x": 780,
+        "y": 326,
         "width": 56,
         "height": 56
       },
@@ -224,8 +224,8 @@
       "action": "dash",
       "touch": true,
       "rect": {
-        "x": 720,
-        "y": 229,
+        "x": 718,
+        "y": 326,
         "width": 56,
         "height": 56
       },
@@ -236,8 +236,8 @@
       "action": "block",
       "touch": true,
       "rect": {
-        "x": 658,
-        "y": 229,
+        "x": 656,
+        "y": 326,
         "width": 56,
         "height": 56
       },
@@ -278,13 +278,13 @@
         {
           "count": 4,
           "meter": 1.88,
-          "stun": 0.7499999999999999,
+          "stun": 0.7666666666666666,
           "hp": 726
         },
         {
           "count": 5,
           "meter": 2.55,
-          "stun": 0.7499999999999999,
+          "stun": 0.7833333333333333,
           "hp": 697.2
         },
         {
@@ -298,6 +298,7 @@
       "finalCombo": 3,
       "remainingHp": 370.80000000000007,
       "pitchVariants": [
+        4,
         5,
         0,
         1,
@@ -349,6 +350,7 @@
       "finalCombo": 12,
       "remainingHp": 605.3333333333338,
       "pitchVariants": [
+        5,
         6,
         7,
         8,

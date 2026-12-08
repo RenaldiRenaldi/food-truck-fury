@@ -1,0 +1,516 @@
+{
+  "rows": [
+    {
+      "label": "all-frame rig sweep",
+      "checks": 7242
+    },
+    {
+      "label": "keyboard knee"
+    },
+    {
+      "label": "keyboard uppercut"
+    },
+    {
+      "label": "U critical preserved titan"
+    },
+    {
+      "label": "U critical preserved ronin"
+    },
+    {
+      "label": "touch 390 light",
+      "state": {
+        "action": "light",
+        "limb": 1,
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 390 heavy",
+      "state": {
+        "action": "heavy",
+        "limb": 2,
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 390 special",
+      "state": {
+        "action": "special",
+        "limb": 3,
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 390 ex",
+      "state": {
+        "action": "special",
+        "limb": 4,
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 390 throw",
+      "state": {
+        "action": "throw",
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 390 jump",
+      "state": {
+        "jump": 0.05,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 390 block",
+      "state": {
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 390 dash",
+      "state": {
+        "action": "dash",
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 390 super",
+      "state": {
+        "jump": 0,
+        "super": true,
+        "released": true
+      }
+    },
+    {
+      "label": "glass ring CSS + full arena 390",
+      "css": [
+        {
+          "bg": "rgba(255, 224, 145, 0.12)",
+          "radius": "50%",
+          "w": 42.79998779296875,
+          "h": 42.79999542236328,
+          "x": 160.60000610351562,
+          "y": 124.5999984741211
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 207,
+          "y": 126
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 252,
+          "y": 126
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 297,
+          "y": 126
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 342,
+          "y": 126
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 162,
+          "y": 171
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 207,
+          "y": 171
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 252,
+          "y": 171
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 297,
+          "y": 171
+        }
+      ]
+    },
+    {
+      "label": "multitouch cancel 390 uppercut"
+    },
+    {
+      "label": "multitouch cancel 390 knee"
+    },
+    {
+      "label": "touch 512 light",
+      "state": {
+        "action": "light",
+        "limb": 1,
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 512 heavy",
+      "state": {
+        "action": "heavy",
+        "limb": 2,
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 512 special",
+      "state": {
+        "action": "special",
+        "limb": 3,
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 512 ex",
+      "state": {
+        "action": "special",
+        "limb": 4,
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 512 throw",
+      "state": {
+        "action": "throw",
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 512 jump",
+      "state": {
+        "jump": 0.05,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 512 block",
+      "state": {
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 512 dash",
+      "state": {
+        "action": "dash",
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 512 super",
+      "state": {
+        "jump": 0,
+        "super": true,
+        "released": true
+      }
+    },
+    {
+      "label": "glass ring CSS + full arena 512",
+      "css": [
+        {
+          "bg": "rgba(255, 224, 145, 0.12)",
+          "radius": "50%",
+          "w": 42.79998779296875,
+          "h": 42.79998779296875,
+          "x": 282.6000061035156,
+          "y": 193.60000610351562
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 329,
+          "y": 195
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 374,
+          "y": 195
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 419,
+          "y": 195
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 464,
+          "y": 195
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 284,
+          "y": 240
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 329,
+          "y": 240
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 374,
+          "y": 240
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 40,
+          "h": 40,
+          "x": 419,
+          "y": 240
+        }
+      ]
+    },
+    {
+      "label": "multitouch cancel 512 uppercut"
+    },
+    {
+      "label": "multitouch cancel 512 knee"
+    },
+    {
+      "label": "touch 1024 light",
+      "state": {
+        "action": "light",
+        "limb": 1,
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 1024 heavy",
+      "state": {
+        "action": "heavy",
+        "limb": 2,
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 1024 special",
+      "state": {
+        "action": "special",
+        "limb": 3,
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 1024 ex",
+      "state": {
+        "action": "special",
+        "limb": 4,
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 1024 throw",
+      "state": {
+        "action": "throw",
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 1024 jump",
+      "state": {
+        "jump": 0.05,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 1024 block",
+      "state": {
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 1024 dash",
+      "state": {
+        "action": "dash",
+        "jump": 0,
+        "super": false,
+        "released": true
+      }
+    },
+    {
+      "label": "touch 1024 super",
+      "state": {
+        "jump": 0,
+        "super": true,
+        "released": true
+      }
+    },
+    {
+      "label": "glass ring CSS + full arena 1024",
+      "css": [
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 56,
+          "h": 56,
+          "x": 836,
+          "y": 388
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 56,
+          "h": 56,
+          "x": 898,
+          "y": 388
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 56,
+          "h": 56,
+          "x": 960,
+          "y": 388
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 56,
+          "h": 56,
+          "x": 836,
+          "y": 450
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 56,
+          "h": 56,
+          "x": 898,
+          "y": 450
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 56,
+          "h": 56,
+          "x": 960,
+          "y": 450
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 56,
+          "h": 56,
+          "x": 836,
+          "y": 512
+        },
+        {
+          "bg": "rgba(255, 244, 209, 0.035)",
+          "radius": "50%",
+          "w": 56,
+          "h": 56,
+          "x": 898,
+          "y": 512
+        },
+        {
+          "bg": "rgba(255, 224, 145, 0.12)",
+          "radius": "50%",
+          "w": 59.7105712890625,
+          "h": 59.710601806640625,
+          "x": 958.1447143554688,
+          "y": 510.1446838378906
+        }
+      ]
+    },
+    {
+      "label": "multitouch cancel 1024 uppercut"
+    },
+    {
+      "label": "multitouch cancel 1024 knee"
+    }
+  ],
+  "errors": []
+}

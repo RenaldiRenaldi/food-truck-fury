@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-08T16:19:02.172Z",
+  "date": "2026-12-08T17:12:08.093Z",
   "checks": [
     {
       "name": "cold local boot to ready",
-      "detail": "600ms"
+      "detail": "407ms"
     },
     {
       "name": "real menu path and timer",
-      "detail": 98.45000000000003
+      "detail": 98.40000000000003
     },
     {
       "name": "real movement changes fighter position",
-      "detail": 50.1833333333351
+      "detail": 79.68000000000018
     },
     {
       "name": "pause freezes timer"

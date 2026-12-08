@@ -1,0 +1,59 @@
+{
+  "at": "2026-12-08T17:32:31.323886+00:00",
+  "gameSHA256": "73fe8f4152310b42c3dc6b5664cc1d0df0913f4c51a879eae7ffa19ae0afc65f",
+  "runnerComplete": true,
+  "finalProbes": "PASS 41 v9 probes, 0 page errors",
+  "correctedStills": "PASS corrected stills, including throw and uncovered win/lose poses; 0 page errors",
+  "imageGate": {
+    "captures": 134,
+    "blankNegativeControl": true,
+    "pass": true
+  },
+  "video": {
+    "codec": "h264",
+    "width": 1024,
+    "height": 576,
+    "fps": 60,
+    "frames": 720,
+    "seconds": 12
+  },
+  "limits": [
+    "emulated desktop, no physical phone",
+    "synthetic voice, no human listening",
+    "not all-frame visual anatomical proof"
+  ],
+  "liveSmoke": {
+    "rows": [
+      {
+        "width": 1024,
+        "height": 576,
+        "touch": false,
+        "screen": "fight",
+        "x": 491.24000000000024
+      },
+      {
+        "width": 512,
+        "height": 288,
+        "touch": false,
+        "screen": "fight",
+        "x": 491.24000000000024
+      },
+      {
+        "width": 390,
+        "height": 219,
+        "touch": false,
+        "screen": "fight",
+        "x": 491.24000000000024
+      },
+      {
+        "width": 844,
+        "height": 390,
+        "touch": true,
+        "screen": "fight",
+        "x": 491.24000000000024
+      }
+    ],
+    "errors": []
+  },
+  "independentReview": "114 pose stills in sheets, full-size key poses and corrected touch/throw/win/lose; no new blocker; limits in report"
+}

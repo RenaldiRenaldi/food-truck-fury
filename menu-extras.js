@@ -69,7 +69,7 @@
     p1.forEach((s,i)=>label(a,s,163,355+i*43,26));
     p2.forEach((s,i)=>label(a,s,685,355+i*43,26));
     label(a,'High 1: duck / stand guard · Mid 2/3/4: stand guard',640,603,22,C.ink,'center');
-    label(a,'Low: S + 1, crouch guard. Double-tap forward / back: dash.',640,632,20,C.ink,'center');
+    label(a,'Low: S + 1 · I Knee · O Uppercut · Double-tap direction: dash.',640,632,20,C.ink,'center');
   }
   function touchHelp(a) {
     const {ctx}=a;
@@ -85,7 +85,7 @@
     label(a,'LEFT JOYSTICK',283,525,27,C.ink,'center');
     const rows=['Landscape: rotate your phone.','Stick: move; up jump; down crouch.','1 Left punch · 2 Right punch · 3 Left kick · 4 Right kick','Block: stand guard; stick down + Block: low guard.','Heat: U / ULT, 3 bars. 4 Kick: 1 bar. HP <30%: Rage Art.'];
     rows.forEach((s,i)=>label(a,s,425,325+i*45,23));
-    label(a,'Local 2P: use a keyboard if the screen is too narrow.',640,611,27,C.ink,'center');
+    label(a,'Hold BLOCK + 2: Uppercut · BLOCK + 3: Knee',640,611,27,C.ink,'center');
   }
   function movesHelp(a,id) {
     const isTitan=id==='titan';

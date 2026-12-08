@@ -63,3 +63,29 @@ body { display: grid; place-items: center; }
  #game-shell.touch-fight:not(.local-touch) #stick {width:74px;height:74px;left:8px;bottom:6px;opacity:.75;}
  #game-shell.touch-fight:not(.local-touch) #stick span {width:30px;height:30px;left:19px;top:19px;}
 }
+
+/* v9: glass rings over the actual arena, with no opaque action-bank column. */
+#touch-actions button,.touch-actions2 button,
+#touch-actions button[data-action="super"],.touch-actions2 button[data-action="super"] {
+ background:rgba(255,244,209,.035);color:#fff9dd;border:2px solid rgba(255,245,211,.85);
+ box-shadow:0 0 7px #fff3cc35,inset 0 0 7px #fff3cc15;text-shadow:0 1px 3px #171225,0 -1px 3px #171225;
+ transition:transform 70ms,border-color 70ms,box-shadow 70ms;
+}
+#touch-actions button:active,#touch-actions button.pressed,.touch-actions2 button:active,.touch-actions2 button.pressed {
+ background:rgba(255,224,145,.12);transform:scale(1.07);border:3px solid #fff5b6;box-shadow:0 0 16px #ffd166a0;
+}
+.stick {background:rgba(255,244,209,.025);box-shadow:inset 0 0 12px #fff2ce18;}
+.stick span {background:rgba(255,233,174,.18);}
+@media (pointer:coarse) and (orientation:landscape) {
+ #game-shell.touch-fight:not(.local-touch) #game {width:100%;height:100%;top:0;transform:none;}
+ #game-shell.touch-fight:not(.local-touch) #touch-actions {right:8px;bottom:8px;transform:none;gap:6px;}
+}
+@media (pointer:coarse) and (orientation:landscape) and (max-width:700px) {
+ #touch-actions {grid-template-columns:repeat(3,40px);grid-template-rows:repeat(3,40px);gap:5px!important;}
+ #touch-actions button {width:40px;height:40px;min-width:40px;min-height:40px;font-size:7px;letter-spacing:0;}
+ #game-shell.touch-fight:not(.local-touch) #stick {width:58px;height:58px;}
+ #game-shell.touch-fight:not(.local-touch) #stick span {width:24px;height:24px;left:14px;top:14px;}
+}
+@media (pointer:coarse) and (orientation:landscape) and (max-width:700px) {
+ #touch-actions {grid-template-columns:repeat(5,40px);grid-template-rows:repeat(2,40px);}
+}
