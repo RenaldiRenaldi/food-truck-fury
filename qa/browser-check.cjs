@@ -20,8 +20,8 @@ function check(name,detail){results.checks.push({name,detail});console.log('PASS
  // Exercise an isolated training dummy through the same keyboard path.
  await page.reload();await page.keyboard.press('t');await page.waitForTimeout(50);await page.keyboard.press('Enter');await page.waitForTimeout(50);await page.keyboard.press('Enter');await page.waitForTimeout(1200);
  s=await page.evaluate(()=>__ftf.snapshot());assert.equal(s.mode,'training');assert.equal(s.screen,'fight');const coins=s.coins;
- await page.keyboard.down('d');await page.waitForTimeout(1100);await page.keyboard.up('d');await page.keyboard.press('l');await page.waitForTimeout(950);
- s=await page.evaluate(()=>__ftf.snapshot());assert(s.fighters[1].hp<950);assert.equal(s.coins,coins);check('real Taco Toss contact + training no rewards',s.fighters[1].hp);
+ await page.keyboard.down('d');await page.waitForFunction(()=>{const f=__ftf.snapshot().fighters;return Math.abs(f[0].x-f[1].x)<=210;},null,{timeout:10000});await page.keyboard.up('d');await page.keyboard.press('l');await page.waitForTimeout(950);
+ s=await page.evaluate(()=>__ftf.snapshot());assert(s.fighters[1].hp<950);assert.equal(s.coins,coins);check('real left launcher contact + training no rewards',s.fighters[1].hp);
  await page.keyboard.press('u');await page.waitForTimeout(400);await page.screenshot({path:'shots/titan-ultimate-1024.png'});await page.waitForFunction(()=>__ftf.snapshot().currentSuper===null,{},{timeout:15000});assert.equal((await page.evaluate(()=>__ftf.snapshot())).currentSuper,null);check('Titan ultimate finishes through real U');
  // Controlled combat fixtures use a test-only intercepted copy of this exact source.
  const source=fs.readFileSync('game.js','utf8');
