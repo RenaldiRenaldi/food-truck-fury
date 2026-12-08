@@ -3,7 +3,7 @@ const fs=require('fs'),assert=require('assert/strict'),{chromium}=require('/opt/
 (async()=>{
  const b=await chromium.launch({headless:true,executablePath:'/home/hatch/.cache/ms-playwright/chromium-1169/chrome-linux/chrome',args:['--no-sandbox']});
  const p=await b.newPage({viewport:{width:1024,height:576}}),errors=[];p.on('pageerror',e=>errors.push(e.message));
- const source=fs.readFileSync('game.js','utf8');
+ let source=fs.readFileSync('game.js','utf8');if(process.env.FTF_NEGATIVE_TIMING)source=source.replace('startup:3,active:2,recovery:', 'startup:1,active:2,recovery:');
  await p.route('**/game.js',r=>r.fulfill({contentType:'text/javascript',body:source.replace('  renderScreen(0);requestAnimationFrame(frame);','  window.fixture={game,settings,startMatch,beginRound,simulationStep,startAttack,resolveHit,attackData,updateAttack,updateMovement,renderScreen,runAI,dash,jump};renderScreen(0);')}));
  await p.goto('http://127.0.0.1:8765');
  const results=await p.evaluate(()=>{
@@ -46,7 +46,7 @@ const fs=require('fs'),assert=require('assert/strict'),{chromium}=require('/opt/
   }
   reset();T.renderScreen(0);return rows;
  });
- // Real keyboard path and double tap direction.
+ // Real keyboard path and double tap direction; P2 low and stand guard parity.
  await p.evaluate(()=>{fixture.beginRound();fixture.game.roundStart=0;fixture.game.fighters[0].x=500;fixture.game.fighters[1].x=680;});
  await p.keyboard.down('ArrowDown');await p.keyboard.press('Numpad1');assert(await p.evaluate(()=>fixture.game.fighters[1].action.low));await p.keyboard.up('ArrowDown');
  await p.evaluate(()=>{fixture.beginRound();fixture.game.roundStart=0;fixture.game.fighters[0].x=500;fixture.game.fighters[1].x=680;fixture.startAttack(fixture.game.fighters[0],'heavy');});await p.keyboard.down('ArrowRight');await p.evaluate(()=>fixture.updateMovement(fixture.game.fighters[1],1/60));assert(await p.evaluate(()=>fixture.game.fighters[1].blocking&&!fixture.game.fighters[1].crouch));await p.keyboard.up('ArrowRight');

@@ -615,7 +615,6 @@
       game.fighters.forEach((f,i)=>drawCharacter(f,i,t,false));
       drawProjectiles(game.screen==='fight'&&!isPortrait()?dt:0);
       for(const pop of game.floating) { const p=clamp(pop.life/0.8,0,1);
-        if(pop.label.startsWith('-')&&p>.55){ctx.save();ctx.translate(pop.x-46,pop.y+60);ctx.rotate(-.17);ctx.fillStyle='#fff0ac';ctx.strokeStyle='#dd762b';ctx.lineWidth=2;ctx.beginPath();for(let i=0;i<16;i++){const a=i*TAU/16,r=i%2?17:34;ctx.lineTo(Math.cos(a)*r,Math.sin(a)*r*.7);}ctx.closePath();ctx.fill();ctx.stroke();text('HIT!',0,0,21,'#fff069','center',1000,'#232337',3);ctx.restore();}
         text(pop.label,pop.x,pop.y-(.8-pop.life)*62, pop.size*(.8+.2*p),pop.color,'center',1000,'#221226',4); pop.life-=dt; }
       game.floating=game.floating.filter(p=>p.life>0);
     } else {
@@ -1034,7 +1033,9 @@
     const x=target.x-attacker.facing*38,y=wasLaunched?FLOOR-140-target.y:FLOOR-(move?.level==='low'?34:move?.level==='high'?225:move?.launcher?260:160)-target.y;
     const colors=attacker.id==='titan'?['#ff9f1c','#ffd166','#fff5ba','#f75a43']:['#e63946','#ff895e','#fff3bf','#ffc94f'];
     game.particles.push({x,y,vx:0,vy:0,gravity:0,life:8*FRAME,maxLife:8*FRAME,size:type==='light'?21:34,color:type==='light'?'#fff8dc':'#ffd166',shape:'star',rot:0,age:0});
+    const contactParticleStart=game.particles.length;
     addBurst(x,y,type==='super'?22:type==='heavy'||type==='command'?48:type==='special'?35:22,colors,type==='super'?1350:type==='heavy'?780:520,type==='light'?'star':'dot');
+    if(type!=='super')for(let i=contactParticleStart;i<game.particles.length;i++){const p=game.particles[i];p.life=p.maxLife=rand(6,10)*FRAME;}
     game.floating.push({x:target.x,y:FLOOR-242-target.y,label:`-${Math.ceil(damage)}`,size:type==='super'?38:type==='heavy'?29:22,color:punish?'#ff726a':type==='super'?'#fff287':'#fff3d0',life:.8});
     Audio.cue('knockback',target.id);
     if(type==='light'&&!game.firstHit){game.firstHit=true;sayBanner('FIRST HIT!','PUNCHED THROUGH THE NIGHT MARKET',.9);}
