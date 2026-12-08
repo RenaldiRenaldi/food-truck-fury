@@ -1,12 +1,12 @@
-/* Single UI catalog: en, id, es, pt, ja, zh. {
+/* Single UI catalog: en, id, es, pt, ja, zh. {n} slots preserve names and numbers. */
+window.FTFStrings = {
 "Rotate your phone": ["Rotate your phone", "Putar HP kamu", "Gira tu teléfono", "Gire seu celular", "スマホを横に回転", "请旋转手机"],
 "The fight plays in landscape.": ["The fight plays in landscape.", "Pertarungan dimainkan mendatar.", "La pelea se juega en horizontal.", "A luta acontece na horizontal.", "対戦は横画面でプレイします。", "请横屏进行对战。"],
 "1 JAB": ["1 JAB", "1 JAB", "1 JAB", "1 JAB", "1 ジャブ", "1 刺拳"],
 "2 CROSS": ["2 CROSS", "2 CROSS", "2 DIRECTO", "2 DIRETO", "2 ストレート", "2 直拳"],
 "3 LAUNCH": ["3 LAUNCH", "3 ANGKAT", "3 LANZAR", "3 LANÇAR", "3 浮かせ", "3 浮空"],
 "4 KICK": ["4 KICK", "4 TENDANG", "4 PATADA", "4 CHUTE", "4 キック", "4 踢击"],
-n} slots preserve names and numbers. */
-window.FTFStrings = {
+
   "THROW": ["THROW", "LEMPAR", "AGARRE", "AGARRÃO", "投げ", "投掷"],
   "EX": ["EX", "EX", "EX", "EX", "EX", "EX"],
   "Throw": ["Throw", "Lempar", "Agarre", "Agarrão", "投げ", "投掷"],

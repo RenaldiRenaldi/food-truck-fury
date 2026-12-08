@@ -102,7 +102,7 @@
       if(i%2===0) a.roundRect(156,y-18,968,36,7,'#ecd1a4',null,0);
       label(a,key,172,y,26,color);label(a,title,405,y,28);label(a,damage,1105,y,26,C.ink,'right');
     });
-    label(a,isTitan?'Titan: 1,2 → 3 → 1,1,2 finisher':'Ronin: 1,1,2 → 3 → 1,1,4 finisher',640,605,23,C.ink,'center');
+    label(a,isTitan?'Titan: 1,2 → 3 → 1,1,2 finisher':'Ronin: 1,1,2 → 3 → 4 finisher',640,605,23,C.ink,'center');
     label(a,'H Throw: one button for phones · Heat / EX use existing meter',640,634,18,C.ink,'center');
   }
   function howto(a) {
