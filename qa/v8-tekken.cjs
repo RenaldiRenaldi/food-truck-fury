@@ -47,6 +47,10 @@ const fs=require('fs'),assert=require('assert/strict'),{chromium}=require('/opt/
   reset();T.renderScreen(0);return rows;
  });
  // Real keyboard path and double tap direction.
+ await p.evaluate(()=>{fixture.beginRound();fixture.game.roundStart=0;fixture.game.fighters[0].x=500;fixture.game.fighters[1].x=680;});
+ await p.keyboard.down('ArrowDown');await p.keyboard.press('Numpad1');assert(await p.evaluate(()=>fixture.game.fighters[1].action.low));await p.keyboard.up('ArrowDown');
+ await p.evaluate(()=>{fixture.beginRound();fixture.game.roundStart=0;fixture.game.fighters[0].x=500;fixture.game.fighters[1].x=680;fixture.startAttack(fixture.game.fighters[0],'heavy');});await p.keyboard.down('ArrowRight');await p.evaluate(()=>fixture.updateMovement(fixture.game.fighters[1],1/60));assert(await p.evaluate(()=>fixture.game.fighters[1].blocking&&!fixture.game.fighters[1].crouch));await p.keyboard.up('ArrowRight');
+ await p.evaluate(()=>{fixture.beginRound();fixture.game.roundStart=0;});
  await p.keyboard.down('s');await p.keyboard.press('j');assert(await p.evaluate(()=>fixture.game.fighters[0].action.low));await p.keyboard.up('s');
  await p.evaluate(()=>{fixture.beginRound();fixture.game.roundStart=0;});await p.keyboard.press('d');await p.keyboard.press('d');assert.equal(await p.evaluate(()=>fixture.game.fighters[0].action.direction),1);
  await p.evaluate(()=>{fixture.beginRound();fixture.game.roundStart=0;});await p.keyboard.press('a');await p.keyboard.press('a');assert.equal(await p.evaluate(()=>fixture.game.fighters[0].action.direction),-1);

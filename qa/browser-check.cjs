@@ -13,7 +13,7 @@ function check(name,detail){results.checks.push({name,detail});console.log('PASS
  let start=Date.now();await page.goto('http://127.0.0.1:8765');await page.waitForFunction(()=>window.__ftf);let boot=Date.now()-start;
  await page.screenshot({path:'shots/title-1024.png'});assert(boot<10000);check('cold local boot to ready',boot+'ms');
  await page.keyboard.press('Enter');await page.waitForTimeout(60);await page.screenshot({path:'shots/select-1024.png'});await page.keyboard.press('Enter');await page.waitForTimeout(1600);
- let s=await page.evaluate(()=>__ftf.snapshot());assert.equal(s.screen,'fight');assert(s.timer<60&&s.timer>55);check('real menu path and timer',s.timer);
+ let s=await page.evaluate(()=>__ftf.snapshot());assert.equal(s.screen,'fight');assert(s.timer<99&&s.timer>94);check('real menu path and timer',s.timer);
  const x=s.fighters[0].x;await page.keyboard.down('d');await page.waitForTimeout(300);await page.keyboard.up('d');s=await page.evaluate(()=>__ftf.snapshot());assert(s.fighters[0].x>x);check('real movement changes fighter position',s.fighters[0].x-x);
  await page.screenshot({path:'shots/arena-1024.png'});
  await page.keyboard.press('Escape');const timer=(await page.evaluate(()=>__ftf.snapshot())).timer;await page.waitForTimeout(250);assert.equal((await page.evaluate(()=>__ftf.snapshot())).timer,timer);await page.keyboard.press('Escape');check('pause freezes timer');
@@ -33,7 +33,7 @@ function check(name,detail){results.checks.push({name,detail});console.log('PASS
  // Win, loss, best of three, exact reward arithmetic and no double payout.
  await page.evaluate(()=>{const t=testFixture;t.store.coins=0;t.game.mode='arcade';t.game.selected='titan';t.game.opponent='ronin';t.startMatch();t.game.roundPerfect=[false,false];t.endRound(0);t.endRound(0);});
  s=await page.evaluate(()=>__ftf.snapshot());assert.equal(s.coins,20);assert.deepEqual(s.wins,[1,0]);check('round reward + no double payment',s.coins);
- await page.waitForTimeout(30);await page.keyboard.press('Enter');s=await page.evaluate(()=>__ftf.snapshot());assert.equal(s.round,2);assert.equal(s.screen,'fight');assert.equal(Math.ceil(s.timer),60);check('real Next Round keyboard resets round and timer',s.round);
+ await page.waitForTimeout(30);await page.keyboard.press('Enter');s=await page.evaluate(()=>__ftf.snapshot());assert.equal(s.round,2);assert.equal(s.screen,'fight');assert.equal(Math.ceil(s.timer),99);check('real Next Round keyboard resets round and timer',s.round);
  await page.evaluate(()=>{testFixture.game.roundPerfect=[false,false];testFixture.endRound(0);});s=await page.evaluate(()=>__ftf.snapshot());assert.equal(s.coins,90);assert.deepEqual(s.wins,[2,0]);check('best of three match win +50',s.coins);
  await page.evaluate(()=>{testFixture.startMatch();testFixture.endRound(1);testFixture.game.round++;testFixture.beginRound();testFixture.endRound(1);});s=await page.evaluate(()=>__ftf.snapshot());assert.equal(s.coins,100);check('loss only pays +10, CPU wins give player no round rewards',s.coins);
  await page.evaluate(()=>{let t=testFixture;t.startMatch();t.game.roundStart=0;t.game.timer=.01;t.game.fighters[0].hp=100;t.game.fighters[1].hp=200;t.simulationStep(1/60);});s=await page.evaluate(()=>__ftf.snapshot());assert.equal(s.screen,'roundResult');assert.equal(s.wins[1],1);check('timer expiry resolves winner');

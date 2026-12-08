@@ -65,7 +65,7 @@
     label(a,'P1',379,310,31,'#bd4a31','center');
     label(a,'P2 · LOCAL',901,310,31,'#a73d60','center');
     const p1=['A / D  move · W  jump','S crouch guard · Back = stand guard','J 1 Jab · K 2 Cross · L 3 Launch','U Rage / Heat · H Throw','Shift + L 4 Kick · Space Dash'];
-    const p2=['← / →  move · ↑  jump','↓  hold block · Num0  dash','Num1 1 Jab · Num2 2 Cross','Num3 3 Launch · Enter Heat','Num5 Throw · Num7 4 Kick'];
+    const p2=['← / →  move · ↑  jump','↓ crouch guard · Back stand guard','Num1 1 Jab · Num2 2 Cross','Num3 3 Launch · Enter Heat','Num5 Throw · Num7 4 Kick · Num0 Dash'];
     p1.forEach((s,i)=>label(a,s,163,355+i*43,26));
     p2.forEach((s,i)=>label(a,s,685,355+i*43,26));
     label(a,'High 1: duck / stand guard · Mid 2/3/4: stand guard',640,603,22,C.ink,'center');
