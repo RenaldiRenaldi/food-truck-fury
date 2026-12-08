@@ -46,9 +46,11 @@
     } catch (_) { store.available = false; }
   }
   loadStore();
-  const settings={music:.7,sfx:.8,muted:false,quality:'auto',calm:false};
-  try{const saved=JSON.parse(localStorage.getItem('ftf_settings')||'{}');for(const k of ['music','sfx'])if(Number.isFinite(saved[k]))settings[k]=clamp(saved[k],0,1);for(const k of ['muted','calm'])if(typeof saved[k]==='boolean')settings[k]=saved[k];if(['auto','high','low'].includes(saved.quality))settings.quality=saved.quality;}catch(_){}
-  function saveSettings(){try{localStorage.setItem('ftf_settings',JSON.stringify(settings));}catch(_){store.available=false;}Audio.applySettings();game.quality=settings.quality==='low'?.5:1;}
+  const I18n=window.FTFI18n;
+  const settings={language:'en',music:.7,sfx:.8,muted:false,quality:'auto',calm:false};
+  try{const saved=JSON.parse(localStorage.getItem('ftf_settings')||'{}');for(const k of ['music','sfx'])if(Number.isFinite(saved[k]))settings[k]=clamp(saved[k],0,1);for(const k of ['muted','calm'])if(typeof saved[k]==='boolean')settings[k]=saved[k];if(I18n.languages.some(([id])=>id===saved.language))settings.language=saved.language;if(['auto','high','low'].includes(saved.quality))settings.quality=saved.quality;}catch(_){}
+  I18n.setLanguage(settings.language);
+  function saveSettings(){I18n.setLanguage(settings.language);try{localStorage.setItem('ftf_settings',JSON.stringify(settings));}catch(_){store.available=false;}Audio.applySettings();game.quality=settings.quality==='low'?.5:1;}
 
 
   const Audio = {
@@ -72,8 +74,8 @@
         this.timer = window.setInterval(() => this.scheduleMusic(), 24);
       } catch (_) { this.ctx = null; }
     },
-    applySettings(){this.muted=settings.muted;if(this.ctx){this.master.gain.setTargetAtTime(this.muted?0:.82,this.ctx.currentTime,.025);this.music.gain.setTargetAtTime((.62+this.intensity*.2)*settings.music,this.ctx.currentTime,.025);this.sfx.gain.setTargetAtTime(.56*settings.sfx,this.ctx.currentTime,.025);this.crowd.gain.setTargetAtTime(.28*settings.sfx,this.ctx.currentTime,.025);}},
-    setMuted(value) { this.muted = value;settings.muted=value;try{localStorage.setItem('ftf_settings',JSON.stringify(settings));}catch(_){} this.ensure(); if (this.master) this.master.gain.setTargetAtTime(value ? 0 : .82, this.ctx.currentTime, .025); },
+    applySettings(){this.muted=settings.muted;if(this.ctx){this.master.gain.cancelScheduledValues(this.ctx.currentTime);this.master.gain.setValueAtTime(this.muted?0:.82,this.ctx.currentTime);this.music.gain.setTargetAtTime((.62+this.intensity*.2)*settings.music,this.ctx.currentTime,.025);this.sfx.gain.setTargetAtTime(.56*settings.sfx,this.ctx.currentTime,.025);this.crowd.gain.setTargetAtTime(.28*settings.sfx,this.ctx.currentTime,.025);}},
+    setMuted(value) { this.muted = value;settings.muted=value;try{localStorage.setItem('ftf_settings',JSON.stringify(settings));}catch(_){} this.ensure(); if (this.master) {this.master.gain.cancelScheduledValues(this.ctx.currentTime);this.master.gain.setValueAtTime(value ? 0 : .82, this.ctx.currentTime);} },
     setIntensity(value) { this.intensity = clamp(value, 0, 1); if (this.music) this.music.gain.setTargetAtTime((.62 + this.intensity * .20)*settings.music, this.ctx.currentTime, .12); },
     crowdMood(shocked=false){if(!this.ctx||!this.crowd)return;const t=this.ctx.currentTime,g=this.crowd.gain;g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);g.linearRampToValueAtTime(shocked?0:.28*settings.sfx,t+.025);if(shocked){g.setValueAtTime(0,t+.85);g.linearRampToValueAtTime(.28*settings.sfx,t+.98);}},
     oscillator(freq, when, dur, wave='triangle', gain=.12, dest=this.sfx, endFreq=null) {
@@ -180,10 +182,13 @@
     storageMessage:'', roundPerfect:[true,true], fightEnded:false
   };
 
-  function speak(text) { announcer.textContent = ''; window.setTimeout(() => { announcer.textContent = text; }, 20); }
+  function speak(text) { announcer.textContent = ''; window.setTimeout(() => { announcer.textContent = I18n.t(text); }, 20); }
   function text(str, x, y, size=24, color='#fff0ce', align='center', weight=900, stroke='#1b1027', width=4,maxTextWidth) {
     const screenScale=canvas.clientWidth/W;if(screenScale<.55&&ctx!==stageContext){if(game.screen==='fight'&&(str.includes('THE PAN')||str.includes('THE NOODLE')||str==='SUPER METER'))return;size=Math.max(size,27.5);if(!maxTextWidth)maxTextWidth=align==='center'?Math.min(x*2,(W-x)*2)-24:align==='left'?W-x-20:x-20;}
+    str=I18n.t(str);
     ctx.save(); ctx.font = `${weight} ${size}px Trebuchet MS, Arial, sans-serif`; ctx.textAlign = align; ctx.textBaseline = 'middle';
+    if(!maxTextWidth&&ctx!==stageContext){maxTextWidth=align==='center'?Math.min(x*2,(W-x)*2)-28:align==='left'?W-x-20:x-20;if(['settings','howto','records','modes'].includes(game.screen)&&x===640)maxTextWidth=1000;}
+    if(maxTextWidth&&ctx.measureText(str).width>maxTextWidth){size*=maxTextWidth/ctx.measureText(str).width;ctx.font=`${weight} ${size}px Trebuchet MS, Arial, sans-serif`;}
     ctx.lineJoin='round'; ctx.lineWidth=width; ctx.strokeStyle=stroke; if(maxTextWidth){ctx.strokeText(str,x,y,maxTextWidth);ctx.fillStyle=color;ctx.fillText(str,x,y,maxTextWidth);}else{ctx.strokeText(str,x,y);ctx.fillStyle=color;ctx.fillText(str,x,y);} ctx.restore();
   }
   function roundRect(x,y,w,h,r,fill,stroke='#fff0c8',line=2) {
@@ -191,10 +196,11 @@
     if (stroke) { ctx.lineWidth=line; ctx.strokeStyle=stroke; ctx.stroke(); }
   }
   function button(id,label,x,y,w,h,action,opts={}) {
+    label=I18n.t(label);
     const active = !opts.disabled;
     const hovered = game.pointer.inside && game.pointer.x >= x && game.pointer.x <= x+w && game.pointer.y >= y && game.pointer.y <= y+h;
     const focused = game.buttons.length === game.focusIndex;
-    game.buttons.push({id,label,x,y,w,h,action,active});
+    game.buttons.push({id,label:I18n.t(label),x,y,w,h,action,active});
     const fill = opts.fill || (hovered || focused ? '#ff9f1c' : '#241632');
     roundRect(x,y,w,h,opts.radius || 14, active ? fill : '#292536', active ? (hovered || focused ? '#fff0a5' : '#ffcf75') : '#62566a', active ? (hovered||focused ? 4 : 2) : 1);
     if (opts.tag) text(opts.tag,x+w/2,y+19,12,opts.tagColor || '#ffe9a9','center',900,'#1b1027',2,w-16);
@@ -527,7 +533,7 @@
       ctx.save(); ctx.globalAlpha=Math.min(1,frac*2.8); ctx.fillStyle='#120d24a8'; ctx.fillRect(0,88,W,125);
       ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.font=`1000 ${game.ultimateName.length>28?39:54}px Trebuchet MS,Arial`; ctx.lineJoin='round'; ctx.lineWidth=14; ctx.strokeStyle='#1a0e23'; ctx.strokeText(game.ultimateName,W/2,143);
       ctx.fillStyle=game.impactKind==='ronin'?'#ff6852':'#ffd166'; ctx.fillText(game.ultimateName,W/2,143);
-      ctx.font='1000 17px Trebuchet MS'; ctx.fillStyle='#fff0c3'; ctx.fillText(game.impactKind==='ronin'?'12-HIT NOODLE TEMPEST':'THREE-COURSE PAN COMBO',W/2,186); ctx.restore();
+      ctx.font='1000 17px Trebuchet MS'; ctx.fillStyle='#fff0c3'; ctx.fillText(I18n.t(game.impactKind==='ronin'?'12-HIT NOODLE TEMPEST':'THREE-COURSE PAN COMBO'),W/2,186,1000); ctx.restore();
     }
   }
   function drawParticles(dt) {
@@ -598,7 +604,7 @@
     text(Math.ceil(left.hp/left.maxHp*100)+'%',120,122,25,'#ffe56b','left',1000,'#171b2b',3);drawPips(300,119,game.wins[0]); drawMeter(378,120,180,left);text('SUPER',553,140,12,'#ffe775','right',1000,'#171b2b',2);
     // P2 plate mirrors the first.
     drawPortrait(right,1225,47,62); text(right.id==='titan'?'TACO CHEF':'RAMEN CHEF',1160,35,30,right.id==='titan'?'#ffda54':'#7bfff0','right',1000,'#1a1027',4);
-    text(game.mode==='training'?'DUMMY · TRAINING':game.mode==='local'?'P2 · LOCAL DUEL':'CPU · '+game.difficulty.toUpperCase(),1160,63,12,FIGHTERS[right.id].color,'right',800,'#171022',3);
+    text(game.mode==='training'?'DUMMY - TRAINING':game.mode==='local'?'P2 · LOCAL DUEL':'CPU · '+game.difficulty.toUpperCase(),1160,63,12,FIGHTERS[right.id].color,'right',800,'#171022',3);
     drawHealth(682,78,478,28,right,1,true);
     text(Math.ceil(right.hp/right.maxHp*100)+'%',1160,122,25,'#ffe56b','right',1000,'#171b2b',3);drawPips(980,119,game.wins[1],true); drawMeter(722,120,180,right);text('SUPER',725,140,12,'#7cfff2','left',1000,'#171b2b',2);
     // Food emblems match the concept in addition to full illustrated face portraits.
@@ -607,9 +613,9 @@
     roundRect(588,29,104,83,15,'#171129dd','#ffc963',3);
     text(game.mode==='training'?'∞':'0'+Math.floor(Math.ceil(game.timer)/60)+':'+String(Math.ceil(game.timer)%60).padStart(2,'0'),640,64,34,game.timer<=10?'#ff6a66':'#ffe28d','center',1000,'#24132e',6);
     for(const x of [589,691])for(const y of [30,110]){ctx.strokeStyle='#ce9e52';ctx.lineWidth=2;ctx.strokeRect(x-5,y-5,10,10);}
-    text(canvas.clientWidth<=700?`R${game.round}`:`ROUND ${game.round}`,640,100,15,'#fff2d5','center',1000,'#21142b',3);
+    text(`ROUND ${game.round}`,640,100,15,'#fff2d5','center',1000,'#21142b',3);
     // Mute/pause affordances stay well away from status bars.
-    addButton('mute',canvas.clientWidth<=700?(Audio.muted?'MUTED':'SOUND'):Audio.muted?'SOUND OFF':'SOUND ON',20,163,125,30,()=>{Audio.setMuted(!Audio.muted);}, {size:18, radius:8, fill:'#23182f', tag:null});
+    addButton('mute',Audio.muted?'🔇 SOUND OFF':'🔊 SOUND ON',20,163,230,38,()=>{Audio.setMuted(!Audio.muted);}, {size:18, radius:8, fill:'#23182f', tag:null});
     addButton('pause','Ⅱ PAUSE',1136,163,125,30,()=>pauseGame(),{size:18,radius:8,fill:'#23182f'});
     // Top meter is mirrored in the large lower-corner super meter.
     drawSuperPips(56,648,174,left);
@@ -675,16 +681,17 @@
     text('FOOD-TRUCK',640,135,66,'#fff1b4','center',1000,'#43223b',10);
     text('FURY!',640,211,96,'#ff527e','center',1000,'#442139',12);
     text(canvas.clientWidth<=700?'NEON NIGHT MARKET':'NEON NIGHT MARKET · COOK-OFF DUEL',640,276,canvas.clientWidth<=700?28:22,'#fff2c9','center',900,'#36203a',5);
-    button('fight','FIGHT',440,307,400,80,()=>openMode('arcade'),{fill:'#e8553e',size:53,radius:18});
-    button('one-player','1 PEMAIN',440,399,194,53,()=>openMode('arcade'),{fill:'#a55329',size:24,radius:12});
-    button('two-player','2 PEMAIN',646,399,194,53,()=>openMode('local'),{fill:'#a73361',size:24,radius:12});
-    button('characters','PILIH KARAKTER',440,465,400,48,()=>openMode(game.mode),{fill:'#294c71',size:23,radius:12});
-    button('modes','PILIH MODE',440,525,194,48,()=>setScreen('modes'),{fill:'#316b64',size:22,radius:12});
-    button('settings','PENGATURAN',646,525,194,48,()=>setScreen('settings'),{fill:'#55517a',size:21,radius:12});
-    button('howto','CARA MAIN',440,585,194,48,()=>setScreen('howto'),{fill:'#5b365e',size:22,radius:12});
-    button('records','REKOR',646,585,194,48,()=>setScreen('records'),{fill:'#6c464b',size:24,radius:12});
-    button('shop','TOKO',908,657,170,48,()=>{game.shopFilter='titan';game.shopNotice='';setScreen('shop');},{fill:'#b86325',size:28,radius:13});
+    button('fight','FIGHT!',440,307,400,80,()=>openMode('arcade'),{fill:'#e8553e',size:53,radius:18});
+    button('one-player','1 PLAYER',440,399,194,53,()=>openMode('arcade'),{fill:'#a55329',size:24,radius:12});
+    button('two-player','2 PLAYERS',646,399,194,53,()=>openMode('local'),{fill:'#a73361',size:24,radius:12});
+    button('characters','SELECT CHARACTER',440,465,400,48,()=>openMode(game.mode),{fill:'#294c71',size:23,radius:12});
+    button('modes','SELECT MODE',440,525,194,48,()=>setScreen('modes'),{fill:'#316b64',size:22,radius:12});
+    button('settings','SETTINGS',646,525,194,48,()=>setScreen('settings'),{fill:'#55517a',size:21,radius:12});
+    button('howto','HOW TO PLAY',440,585,194,48,()=>setScreen('howto'),{fill:'#5b365e',size:22,radius:12});
+    button('records','RECORDS',646,585,194,48,()=>setScreen('records'),{fill:'#6c464b',size:24,radius:12});
+    button('shop','SHOP',908,657,170,48,()=>{game.shopFilter='titan';game.shopNotice='';setScreen('shop');},{fill:'#b86325',size:28,radius:13});
     text('TACO TITAN',202,623,28,'#ffd166','center',1000,'#23122c',5);
+    button('title-mute',(Audio.muted?'🔇 SOUND OFF':'🔊 SOUND ON'),24,24,310,52,()=>Audio.setMuted(!Audio.muted),{size:23,radius:12,fill:'#23182f'});
     text('RAMEN RONIN',1088,623,28,'#89f5ef','center',1000,'#23122c',5);
     text(canvas.clientWidth<=700?'ENTER / TAP FIGHT':'ENTER: FIGHT · J LIGHT · K HEAVY · L SPECIAL',640,682,canvas.clientWidth<=700?28:17,'#fff0bd','center',900,'#25142d',4);
   }
@@ -734,7 +741,7 @@
   function drawTrainingSetup() {
     drawMenuScrim();drawTopCoin();text('SET UP TRAINING',640,147,40,'#fff0ca','center',1000,'#24132d',6);
     text(`PLAYER: ${FIGHTERS[game.selected].name}   ·   DUMMY: ${FIGHTERS[game.opponent].name}`,640,206,21,'#ffd77b','center',900,'#22122d',4);
-    const modes=[['idle','STAND STILL'],['crouch','CROUCH'],['jump','JUMP'],['block','BLOCK ALL']];
+    const modes=[['idle','IDLE'],['crouch','CROUCH'],['jump','JUMP'],['block','BLOCK']];
     modes.forEach((m,i)=>button(`dummy-${m[0]}`,m[1],178+i*235,300,210,82,()=>{game.dummyMode=m[0];startMatch();},{fill:game.dummyMode===m[0]?'#28645f':'#281a38',size:19,tag:'DUMMY BEHAVIOR'}));
     text('Training has infinite time, a resettable dummy, and no coin rewards.',640,454,18,'#f2dfbf','center',800,'#24152e',3);
     text('Choose an action to change the dummy behavior during practice.',640,486,15,'#ffe1a0','center',800,'#25142c',3);
@@ -743,7 +750,7 @@
 
   function drawShop() {
     drawMenuScrim();drawTopCoin();
-    text('NIGHT MARKET TOKO',640,96,40,'#fff0ce','center',1000,'#28142f',6);
+    text('NIGHT MARKET SHOP',640,96,40,'#fff0ce','center',1000,'#28142f',6);
     text('Pick a look. Every price is clear; each skin changes the outfit, never the damage.',640,139,16,'#f3ddbc','center',750,'#25142d',3);
     button('filter-titan','TACO TITAN',374,174,230,48,()=>{game.shopFilter='titan';Audio.cue('ui');},{fill:game.shopFilter==='titan'?'#a95126':'#21162e',size:20,radius:12});
     button('filter-ronin','RAMEN RONIN',676,174,230,48,()=>{game.shopFilter='ronin';Audio.cue('ui');},{fill:game.shopFilter==='ronin'?'#a63352':'#21162e',size:20,radius:12});
@@ -759,8 +766,8 @@
     text('✦',625,331,25,skin.accent,'center',1000,'#5c2b22',2);
     text(skin.name,827,314,27,'#fff1ca','center',1000,'#2c1730',4);
     text('A new market-festival outfit and accessory trim.',814,362,16,'#f1dcc1','center',750,'#27152d',3);
-    text('COSMETIC ONLY  ·  NO GAMEPLAY BONUS',814,395,14,'#8ff0d2','center',900,'#21152c',3);
-    text(`${skin.cost} KOIN PASAR`,814,435,21,store.coins>=skin.cost?'#ffe381':'#ff7372','center',1000,'#2c1730',4);
+    text('COSMETIC ONLY · NO GAMEPLAY BONUS',814,395,14,'#8ff0d2','center',900,'#21152c',3);
+    text(`${skin.cost} COINS`,814,435,21,store.coins>=skin.cost?'#ffe381':'#ff7372','center',1000,'#2c1730',4);
     const label=equipped?'EQUIPPED':owned?'EQUIP':'BUY · 500';
     button('base-look','BASE LOOK',260,576,190,42,()=>{store.equipped[fighter.id]='base';saveStore();Audio.cue('purchase');},{size:17,radius:10,fill:'#38576b'});
     button('buy-skin',label,709,456,211,52,()=>{
@@ -769,7 +776,7 @@
       else {game.shopNotice=`Need ${skin.cost-store.coins} more coins. Win rounds and fights to earn them.`;game.shopNoticeAt=game.simTime+3;Audio.cue('guard');}
     },{fill:equipped?'#28645f':owned?'#385c55':store.coins>=skin.cost?'#d75448':'#34303b',size:19,radius:13});
     if(game.shopNotice && game.simTime<game.shopNoticeAt) text(game.shopNotice,750,539,17,'#fff0bd','center',900,'#22132b',3);
-    text('Koin hanya dari bermain — tidak bisa dibeli dengan uang asli.',640,617,17,'#ffe5aa','center',900,'#25142c',3);
+    text('Coins come only from play — no real-money purchases.',640,617,17,'#ffe5aa','center',900,'#25142c',3);
     text('Arcade + Vs CPU rewards only · Training pays 0 · Browser data stores this progress.',640,643,14,'#e6d3bb','center',750,'#25142c',3);
     if(!store.available) text('Browser storage is unavailable: progress will reset after closing this page.',640,668,13,'#ffaaa1','center',800,'#29132c',3);
     button('shop-back','BACK TO FIGHT',40,654,170,42,()=>setScreen('title'),{size:14,radius:10});
@@ -790,7 +797,7 @@
     text(final?(game.mode==='local'?(playerWon?'P1 WINS!':'P2 WINS!'):playerWon?'MARKET CHAMPION!':'FIGHT LOST'):(game.lastRoundWinner===0?'ROUND YOURS!':'ROUND LOST'),640,228,43,playerWon?'#ffe18a':'#fff0c8','center',1000,'#26152c',6);
     text(`${FIGHTERS[game.selected].name}  ${game.wins[0]}  —  ${game.wins[1]}  ${FIGHTERS[game.opponent].name}`,640,280,19,'#fff0cb','center',900,'#25152c',3);
     text(final?(game.mode==='local'?'LOCAL COOK-OFF':playerWon?'FIRST WIN!':'RUN IT BACK!'):'BEST OF THREE · NEXT ROUND',640,321,21,playerWon?'#ffdc75':'#f8c5ad','center',1000,'#28152b',4);
-    text(game.mode==='local'?'LOCAL 2P · BASE STATS':`KOIN PASAR +${game.coinsEarned}`,640,374,25,'#ffdf81','center',1000,'#24142c',5);
+    text(game.mode==='local'?'LOCAL 2P · BASE STATS':`COINS +${game.coinsEarned}`,640,374,25,'#ffdf81','center',1000,'#24142c',5);
     text(`SCORE ${Math.round(1000+game.matchDamage+50*game.maxCombo+500*(game.perfectRounds||0))}  ·  BEST COMBO ${game.maxCombo} HITS`,640,416,15,'#e8d7c7','center',800,'#24142c',3);
     text(`BALANCE  ${store.coins}`,640,447,17,'#ffe5a5','center',900,'#24142c',3);
     if(final) {
@@ -975,7 +982,7 @@
       game.matchWins=matchWinner===0?2:0;
       if(game.mode!=='training'){if(matchWinner===0)rewardCoins(50,'fight win');else rewardCoins(10,'fight loss');}
       if(matchWinner===0){Audio.cue('win');sayBanner('FIRST WIN!','MARKET CHAMPION',1.5);const score=Math.round(1000+game.matchDamage+50*game.maxCombo+500*(game.perfectRounds||0));const prev=store.best[game.selected];if(game.mode!=='local'){const time=Math.round(game.matchElapsed*10)/10;store.best[game.selected]={score:Math.max(score,typeof prev==='number'?prev:prev?.score||0),time:Math.min(time,prev?.time||Infinity)};}if(!store.unlocks.includes(game.selected))store.unlocks.push(game.selected);saveStore();}
-      else {Audio.cue('ko');sayBanner('K.O.!','RUN IT BACK',1.4);}
+      else {Audio.cue('ko');sayBanner('K.O.','RUN IT BACK',1.4);}
     } else {Audio.cue('ko');sayBanner(game.roundPerfect[winner]?'PERFECT!':'K.O.!',`ROUND ${game.round} COMPLETE`,1.1);}
     Audio.setIntensity(.8);game.koMusicUntil=game.simTime+2;game.screen='roundResult';
   }
@@ -1197,7 +1204,7 @@
     game.slowmo=Math.max(0,game.slowmo-dt);if(game.slowmo<=0)game.timeScale=1;
     game.comboTimer=game.comboTimer.map((v,i)=>{const n=Math.max(0,v-dt);if(!n)game.combo[i]=0;return n;});
     if(game.screen==='fight'&&!game.fightEnded&&!isPortrait()&&game.simTime>=game.roundStart) {
-      if(!game.roundAnnounced&&game.mode!=='training'){game.roundAnnounced=true;sayBanner('FIGHT!','',.5);Audio.cue('fight');}
+      if(!game.roundAnnounced&&game.mode!=='training'){game.roundAnnounced=true;sayBanner('FIGHT','',.5);Audio.cue('fight');}
       if(game.simTime>=game.roundStart && game.mode!=='training') {game.matchElapsed+=dt;game.timer=Math.max(0,game.timer-dt);if(game.timer<=0)endRound(null);}
       const visible=game.fighters[0];game.observations.push({x:visible.x,y:visible.y,blocking:visible.blocking,blockTime:visible.blockTime,action:visible.action?{ageF:visible.action.ageF,startup:visible.action.startup,active:visible.action.active,reach:visible.action.reach,hit:visible.action.hit}:null});if(game.observations.length>90)game.observations.shift();
       for(const f of game.fighters) {
@@ -1222,7 +1229,7 @@
     shell.classList.toggle('local-touch',wideLocal);document.getElementById('touch-controls').style.visibility=game.screen==='fight'&&(game.mode!=='local'||wideLocal)?'visible':'hidden';
     secondTouch.style.visibility=game.screen==='fight'&&wideLocal?'visible':'hidden';
     secondTouch.querySelector('[data-action="super"]').classList.toggle('ready',!!game.fighters[1]&&game.fighters[1].meter>=3);
-    if(game.screen==='fight') {drawWorld(dt);drawMeters();if(game.mode==='local'&&!wideLocal&&matchMedia('(pointer: coarse)').matches)text('2P butuh layar lebih lebar / keyboard',640,605,26,'#fff0bd','center',1000,'#21122b',5);}
+    if(game.screen==='fight') {drawWorld(dt);drawMeters();if(game.mode==='local'&&!wideLocal&&matchMedia('(pointer: coarse)').matches)text('2P needs a wider screen or keyboard',640,605,26,'#fff0bd','center',1000,'#21122b',5);}
     else {
       drawWorld(dt);
       if(game.screen==='title')drawTitle();
@@ -1232,7 +1239,7 @@
       else if(game.screen==='shop')drawShop();
       else if(game.screen==='pause') {drawMeters();drawPause();}
       else if(game.screen==='roundResult') {drawMeters();drawRoundResult();}
-      else if(['settings','howto','records','modes'].includes(game.screen))window.FTFMenus.draw(game.screen,{ctx,game,store,settings,FIGHTERS,Audio,text,button,roundRect,translucentPanel,drawTopCoin,drawMenuScrim,setScreen,openMode,saveSettings});
+      else if(['settings','howto','records','modes'].includes(game.screen))window.FTFMenus.draw(game.screen,{ctx,game,store,settings,FIGHTERS,Audio,text,button,roundRect,translucentPanel,drawTopCoin,drawMenuScrim,setScreen,openMode,saveSettings,I18n});
     }
     if(game.screen==='fight'&&game.mode==='training'){
       ['idle','crouch','jump','block'].forEach((m,i)=>button('train-'+m,m.toUpperCase(),360+i*145,675,132,32,()=>{game.dummyMode=m;Audio.cue('ui');},{size:13,radius:8,fill:game.dummyMode===m?'#28645f':'#21142f'}));

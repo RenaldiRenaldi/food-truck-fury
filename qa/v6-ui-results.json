@@ -1,0 +1,18 @@
+{
+  "languages": [
+    "en",
+    "id",
+    "es",
+    "pt",
+    "ja",
+    "zh"
+  ],
+  "settingsSelection": true,
+  "localeStorageSelection": true,
+  "titleMutePointer": true,
+  "titleMuteKeyboard": true,
+  "titleMuteTouch": true,
+  "mutePersistsReload": true,
+  "arenaMutePointer": true,
+  "errors": []
+}
