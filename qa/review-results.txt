@@ -1,0 +1,123 @@
+menu shop shop
+menu characters select
+menu modes modes
+menu settings settings
+settings saved {"music":0.8,"sfx":0.9,"muted":true,"quality":"low","calm":false}
+settings reload {"music":0.8,"sfx":0.9,"muted":true,"quality":"low","calm":false}
+menu howto howto
+menu records records
+local-start {
+  screen: 'fight',
+  mode: 'local',
+  timer: 59.71666666666668,
+  round: 1,
+  wins: [ 0, 0 ],
+  fighters: [
+    {
+      id: 'titan',
+      x: 385,
+      hp: 1100,
+      maxHp: 1100,
+      meter: 0,
+      blocking: false,
+      action: 'idle'
+    },
+    {
+      id: 'ronin',
+      x: 895,
+      hp: 950,
+      maxHp: 950,
+      meter: 0,
+      blocking: false,
+      action: 'idle'
+    }
+  ],
+  coins: 0,
+  coinsEarned: 0,
+  muted: true,
+  audioReady: true,
+  audioRefused: 0,
+  soundEvents: [
+    { at: 0.2812244897959184, cue: 'festival-step', index: 0 },
+    { at: 0.3825758411472698, cue: 'festival-step', index: 1 },
+    { at: 0.48392719249862115, cue: 'festival-step', index: 2 },
+    { at: 0.5852785438499725, cue: 'festival-step', index: 3 },
+    { at: 0.6866298952013238, cue: 'festival-step', index: 4 },
+    { at: 0.7879812465526751, cue: 'festival-step', index: 5 },
+    { at: 0.8893325979040264, cue: 'festival-step', index: 6 },
+    { at: 0.9906839492553777, cue: 'festival-step', index: 7 },
+    { at: 1.0920353006067292, cue: 'festival-step', index: 8 },
+    { at: 1.1933866519580805, cue: 'festival-step', index: 9 },
+    { at: 1.2947380033094318, cue: 'festival-step', index: 10 },
+    { at: 1.396089354660783, cue: 'festival-step', index: 11 }
+  ],
+  lastBanner: 'FIGHT!',
+  particles: 0,
+  currentSuper: null,
+  simTime: 1.4333333333333331,
+  controls: { keyboard: true, touch: false }
+}
+block held true
+block released false
+local-moved {
+  screen: 'fight',
+  mode: 'local',
+  timer: 58.68333333333341,
+  round: 1,
+  wins: [ 0, 0 ],
+  fighters: [
+    {
+      id: 'titan',
+      x: 385,
+      hp: 1100,
+      maxHp: 1100,
+      meter: 0,
+      blocking: false,
+      action: 'idle'
+    },
+    {
+      id: 'ronin',
+      x: 697.4600000000019,
+      hp: 950,
+      maxHp: 950,
+      meter: 0,
+      blocking: false,
+      action: 'idle'
+    }
+  ],
+  coins: 0,
+  coinsEarned: 0,
+  muted: true,
+  audioReady: true,
+  audioRefused: 0,
+  soundEvents: [
+    { at: 0.2812244897959184, cue: 'festival-step', index: 0 },
+    { at: 0.3825758411472698, cue: 'festival-step', index: 1 },
+    { at: 0.48392719249862115, cue: 'festival-step', index: 2 },
+    { at: 0.5852785438499725, cue: 'festival-step', index: 3 },
+    { at: 0.6866298952013238, cue: 'festival-step', index: 4 },
+    { at: 0.7879812465526751, cue: 'festival-step', index: 5 },
+    { at: 0.8893325979040264, cue: 'festival-step', index: 6 },
+    { at: 0.9906839492553777, cue: 'festival-step', index: 7 },
+    { at: 1.0920353006067292, cue: 'festival-step', index: 8 },
+    { at: 1.1933866519580805, cue: 'festival-step', index: 9 },
+    { at: 1.2947380033094318, cue: 'festival-step', index: 10 },
+    { at: 1.396089354660783, cue: 'festival-step', index: 11 },
+    { at: 1.4974407060121344, cue: 'festival-step', index: 12 },
+    { at: 1.5987920573634857, cue: 'festival-step', index: 13 },
+    { at: 1.700143408714837, cue: 'festival-step', index: 14 },
+    { at: 1.8014947600661884, cue: 'festival-step', index: 15 },
+    { at: 1.9028461114175397, cue: 'festival-step', index: 0 },
+    { at: 2.004197462768891, cue: 'festival-step', index: 1 },
+    { at: 2.1055488141202425, cue: 'festival-step', index: 2 },
+    { at: 2.206900165471594, cue: 'festival-step', index: 3 },
+    { at: 2.308251516822945, cue: 'festival-step', index: 4 },
+    { at: 2.4096028681742965, cue: 'festival-step', index: 5 }
+  ],
+  lastBanner: 'FIGHT!',
+  particles: 0,
+  currentSuper: null,
+  simTime: 2.466666666666663,
+  controls: { keyboard: true, touch: false }
+}
+errors []

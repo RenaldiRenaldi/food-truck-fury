@@ -1,0 +1,64 @@
+[
+  {
+    "active": false,
+    "round": 1,
+    "wins": [
+      0,
+      1
+    ],
+    "hp": [
+      795.3333333333335,
+      950
+    ],
+    "coins": 0
+  },
+  {
+    "active": true,
+    "round": 1,
+    "wins": [
+      1,
+      0
+    ],
+    "hp": [
+      975.733333333334,
+      179.60000000000025
+    ],
+    "coins": 55
+  },
+  {
+    "active": false,
+    "round": 2,
+    "wins": [
+      0,
+      2
+    ],
+    "hp": [
+      840.8666666666663,
+      950
+    ],
+    "coins": 10
+  },
+  {
+    "active": false,
+    "rematch": true,
+    "errors": []
+  },
+  {
+    "active": true,
+    "round": 2,
+    "wins": [
+      2,
+      0
+    ],
+    "hp": [
+      1020.7333333333354,
+      182.00000000000026
+    ],
+    "coins": 125
+  },
+  {
+    "active": true,
+    "rematch": true,
+    "errors": []
+  }
+]

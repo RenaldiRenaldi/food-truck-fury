@@ -1,0 +1,16 @@
+{
+  "capturedUTC": "2026-12-08T10:38:12.226763+00:00",
+  "runtimeBytes": 122850,
+  "runtimeSHA256": {
+    "index.html": "1203c6e64d72761b1dd426b79b602b2d972ed4daee6a3ef2b6fca9cd0d625431",
+    "game.js": "6c89b0356f9d4f8e89bb6db2e020e89086291bad21c8f415dd6d8f8bc4b2f2be",
+    "style.css": "b58fad16cef691654d49a20ffabf4a9c7caa2d5d3b0d60ad81f27fa384fdfcb6",
+    "menu-extras.js": "f05d6ef8722942826b9b5d65e49e2979d6b4ba58ac2dd51bcb869ae8671ffaa5"
+  },
+  "finalScreenshots": [
+    "shots/title-1024-v2.png",
+    "shots/title-512-v2.png",
+    "shots/arena-1024-v2.png",
+    "shots/arena-512-v2.png"
+  ]
+}

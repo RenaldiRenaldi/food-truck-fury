@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-08T10:34:12.704Z",
+  "checks": [
+    {
+      "name": "cold local boot to ready",
+      "detail": "334ms"
+    },
+    {
+      "name": "real menu path and timer",
+      "detail": 59.3666666666667
+    },
+    {
+      "name": "real movement changes fighter position",
+      "detail": 34.96666666666874
+    },
+    {
+      "name": "pause freezes timer"
+    },
+    {
+      "name": "real Taco Toss contact + training no rewards",
+      "detail": 942
+    },
+    {
+      "name": "Titan ultimate finishes through real U"
+    },
+    {
+      "name": "Ronin ultimate hits and finishes",
+      "detail": 1073.8666666666677
+    },
+    {
+      "name": "round reward + no double payment",
+      "detail": 20
+    },
+    {
+      "name": "real Next Round keyboard resets round and timer",
+      "detail": 2
+    },
+    {
+      "name": "best of three match win +50",
+      "detail": 90
+    },
+    {
+      "name": "loss only pays +10, CPU wins give player no round rewards",
+      "detail": 100
+    },
+    {
+      "name": "timer expiry resolves winner"
+    },
+    {
+      "name": "block and unblockable throw",
+      "detail": {
+        "blocked": 950,
+        "thrown": 944
+      }
+    },
+    {
+      "name": "EX spends one bar"
+    },
+    {
+      "name": "purchase with gameplay rewards deducts 500 and equips",
+      "detail": {
+        "owned": [
+          "titan-gold"
+        ],
+        "equipped": {
+          "titan": "titan-gold",
+          "ronin": "base"
+        }
+      }
+    },
+    {
+      "name": "storage survives reload"
+    },
+    {
+      "name": "requested arena screenshots",
+      "detail": [
+        "shots/arena-1024.png",
+        "shots/arena-512.png"
+      ]
+    },
+    {
+      "name": "emulated touch light press and portrait rotation overlay"
+    },
+    {
+      "name": "zero page errors"
+    }
+  ],
+  "errors": [],
+  "staging": "Fixture tests explicitly expose internals in a network-intercepted test copy only. Timing run and first-input checks use untouched source."
+}
