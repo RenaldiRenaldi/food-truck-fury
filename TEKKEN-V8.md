@@ -1,6 +1,6 @@
 # Food-Truck Fury — Tekken v8
 
-Status: seluruh suite penerimaan PASS; deploy Pages menunggu verifikasi. Kode gameplay terverifikasi: `f169547` (guard P2 release), `9ccaa1e` (di atas WIP `5fc2d0d`, `7f51102`, `b1f5668`, dan perbaikan resume `f52a17b`, `4623898`, `18c2561`). Preview: https://renaldirenaldi.github.io/food-truck-fury/ . Tidak ada submit OpenGame.
+Status: seluruh suite penerimaan PASS; sudah dipush dan Pages terverifikasi HTTP 200. Commit release/bukti: `aee8284`; commit setelahnya hanya receipt deploy/laporan. Kode gameplay terverifikasi: `f169547` (guard P2 release), `9ccaa1e` (di atas WIP `5fc2d0d`, `7f51102`, `b1f5668`, dan perbaikan resume `f52a17b`, `4623898`, `18c2561`). Preview: https://renaldirenaldi.github.io/food-truck-fury/ . Tidak ada submit OpenGame.
 
 ## Perubahan konkret
 
@@ -54,3 +54,7 @@ Belum setara Tekken penuh dan tidak semua target studi tercapai:
 - Median FPS adalah Chromium headless desktop/emulasi; tidak membuktikan FPS atau kestabilan pada HP fisik. Video dibaca melalui frame, bukan ditonton realtime dengan telinga. Durasi ronde efektif 30–45 detik adalah target pacing, bukan hasil pengukuran manusia yang dijamin.
 
 Referensi yang dipakai: TEKKEN-ANALYSIS.md, TEKKEN-VIDEO-STUDY.md, TEKKEN-2D-STUDY.md dan ketiga gambar ref-16/17/18 dibuka langsung. Riset video koordinator dipakai sebagai studi; saya tidak mengklaim menonton ulang video YouTube penuh. Review independen atas source/still menemukan guard P2, arah backdash P2 dan kontak juggle; semuanya ditindaklanjuti.
+
+## Receipt deploy
+
+`git push origin main` berhasil (`ed474e8..aee8284`). Pages index dan game.js HTTP 200; sesudah rebuild, SHA-256 game.js remote cocok byte-for-byte dengan lokal: `0466d5d6c8c7bba59ddf5875cc5ef368dfd94a1a0c18d78d2290ee65aa240b90`. Verifikasi 8 Des 2026 UTC. Tree bersih sesudah commit receipt dan push.

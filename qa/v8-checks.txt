@@ -758,3 +758,6 @@ Real keyboard both players, nine touch actions, cancel, multitouch, both publish
 
 === final text/capture refresh: PASS ===
 node --check game.js / qa/v8-captures.cjs; v8-captures regenerated 1024/512/390 poses + touch/portrait/select and 240 film frames; errors []. Select now shows 1/2/3/4, film fixture timer 99. Final v8-tekken rerun PASS 78 probes + real input. Final v7-gameplay rerun PASS after guard-release correction. ffmpeg H.264 encode PASS.
+
+=== Pages deploy: PASS ===
+push origin main succeeded aee8284; index HTTP 200, game.js HTTP 200; rebuilt remote game.js SHA256 matches local 0466d5d6c8c7bba59ddf5875cc5ef368dfd94a1a0c18d78d2290ee65aa240b90.
