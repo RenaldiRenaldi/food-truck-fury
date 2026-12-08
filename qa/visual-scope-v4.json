@@ -1,0 +1,7 @@
+{
+  "base": "2e913e2562711eab246a30d391ad59bbd9a1e409",
+  "fighter_specs_and_storage_equal": true,
+  "simulation_input_AI_modes_shop_and_UI_suffix_equal_after_removing_presentation_hooks": true,
+  "baseline_suffix_sha256": "8ffd5b01b7ad72885da103912f3cacc144e3d7c467b6179b2e0da442cffe759a",
+  "v4_suffix_without_crowd_hooks_sha256": "8ffd5b01b7ad72885da103912f3cacc144e3d7c467b6179b2e0da442cffe759a"
+}

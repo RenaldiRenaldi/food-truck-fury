@@ -1,0 +1,476 @@
+V4 verification — local Chromium, no deployment.
+Initial capture smoke found oval helper out of scope; corrected before full suite.
+
+COMMAND node qa/browser-check.cjs
+PASS cold local boot to ready "474ms"
+PASS real menu path and timer 59.3666666666667
+PASS real movement changes fighter position 25.42166666666867
+PASS pause freezes timer ""
+PASS real Taco Toss contact + training no rewards 942
+PASS Titan ultimate finishes through real U ""
+PASS Ronin ultimate hits and finishes 1073.8666666666677
+PASS round reward + no double payment 20
+PASS real Next Round keyboard resets round and timer 2
+PASS best of three match win +50 90
+PASS loss only pays +10, CPU wins give player no round rewards 100
+PASS timer expiry resolves winner ""
+PASS block and unblockable throw {"blocked":950,"thrown":944}
+PASS EX spends one bar ""
+PASS purchase with gameplay rewards deducts 500 and equips {"owned":["titan-gold"],"equipped":{"titan":"titan-gold","ronin":"base"}}
+PASS storage survives reload ""
+PASS requested arena screenshots ["shots/arena-1024.png","shots/arena-512.png"]
+PASS emulated touch light press and portrait rotation overlay ""
+PASS zero page errors ""
+
+EXIT 0
+
+COMMAND node qa/input-check.cjs
+[
+  'titan light key connects',
+  'titan heavy key connects',
+  'titan taco key connects',
+  'titan throw key connects',
+  'ronin light key connects',
+  'ronin heavy key connects',
+  'ronin spicy key connects',
+  'titan directed special',
+  'ronin directed special',
+  'P2 release during pause does not stick',
+  'jump land dash sounds through keys',
+  'P2 numpad attack connects',
+  'perfect score and independent fastest clear'
+]
+
+EXIT 0
+
+COMMAND node qa/menu-storage.cjs
+[
+  'volume/mute/quality/calm persist',
+  'both500-coin skins purchase/base/re-equip/persist',
+  'howto content and back',
+  'records content and back',
+  'modes content and back',
+  'file:// offline boot and fight',
+  '390/512/1024 resize without horizontal overflow'
+]
+
+EXIT 0
+
+COMMAND node qa/review-check.cjs
+menu shop shop
+menu characters select
+menu modes modes
+menu settings settings
+settings saved {"music":0.8,"sfx":0.9,"muted":true,"quality":"low","calm":false}
+settings reload {"music":0.8,"sfx":0.9,"muted":true,"quality":"low","calm":false}
+menu howto howto
+menu records records
+local-start {
+  screen: 'fight',
+  mode: 'local',
+  timer: 59.666666666666686,
+  round: 1,
+  wins: [ 0, 0 ],
+  fighters: [
+    {
+      id: 'titan',
+      x: 385,
+      hp: 1100,
+      maxHp: 1100,
+      meter: 0,
+      blocking: false,
+      action: 'idle'
+    },
+    {
+      id: 'ronin',
+      x: 895,
+      hp: 950,
+      maxHp: 950,
+      meter: 0,
+      blocking: false,
+      action: 'idle'
+    }
+  ],
+  coins: 0,
+  coinsEarned: 0,
+  muted: true,
+  audioReady: true,
+  audioRefused: 0,
+  soundEvents: [
+    { at: 0.04, cue: 'festival-step', index: 0 },
+    { at: 0.14135135135135135, cue: 'festival-step', index: 1 },
+    { at: 0.24270270270270272, cue: 'festival-step', index: 2 },
+    { at: 0.3440540540540541, cue: 'festival-step', index: 3 },
+    { at: 0.44540540540540546, cue: 'festival-step', index: 4 },
+    { at: 0.5467567567567568, cue: 'festival-step', index: 5 },
+    { at: 0.6481081081081081, cue: 'festival-step', index: 6 },
+    { at: 0.7494594594594595, cue: 'festival-step', index: 7 },
+    { at: 0.8508108108108108, cue: 'festival-step', index: 8 },
+    { at: 0.9521621621621621, cue: 'festival-step', index: 9 },
+    { at: 1.0535135135135134, cue: 'festival-step', index: 10 },
+    { at: 1.1548648648648647, cue: 'festival-step', index: 11 },
+    { at: 1.256216216216216, cue: 'festival-step', index: 12 },
+    { at: 1.3575675675675674, cue: 'festival-step', index: 13 },
+    { at: 1.4589189189189187, cue: 'festival-step', index: 14 },
+    { at: 1.56027027027027, cue: 'festival-step', index: 15 }
+  ],
+  lastBanner: 'FIGHT!',
+  particles: 0,
+  currentSuper: null,
+  simTime: 1.566666666666666,
+  controls: { keyboard: true, touch: false }
+}
+block held true
+block released false
+local-moved {
+  screen: 'fight',
+  mode: 'local',
+  timer: 58.48333333333342,
+  round: 1,
+  wins: [ 0, 0 ],
+  fighters: [
+    {
+      id: 'titan',
+      x: 385,
+      hp: 1100,
+      maxHp: 1100,
+      meter: 0,
+      blocking: false,
+      action: 'idle'
+    },
+    {
+      id: 'ronin',
+      x: 668.4100000000021,
+      hp: 950,
+      maxHp: 950,
+      meter: 0,
+      blocking: false,
+      action: 'idle'
+    }
+  ],
+  coins: 0,
+  coinsEarned: 0,
+  muted: true,
+  audioReady: true,
+  audioRefused: 0,
+  soundEvents: [
+    { at: 0.04, cue: 'festival-step', index: 0 },
+    { at: 0.14135135135135135, cue: 'festival-step', index: 1 },
+    { at: 0.24270270270270272, cue: 'festival-step', index: 2 },
+    { at: 0.3440540540540541, cue: 'festival-step', index: 3 },
+    { at: 0.44540540540540546, cue: 'festival-step', index: 4 },
+    { at: 0.5467567567567568, cue: 'festival-step', index: 5 },
+    { at: 0.6481081081081081, cue: 'festival-step', index: 6 },
+    { at: 0.7494594594594595, cue: 'festival-step', index: 7 },
+    { at: 0.8508108108108108, cue: 'festival-step', index: 8 },
+    { at: 0.9521621621621621, cue: 'festival-step', index: 9 },
+    { at: 1.0535135135135134, cue: 'festival-step', index: 10 },
+    { at: 1.1548648648648647, cue: 'festival-step', index: 11 },
+    { at: 1.256216216216216, cue: 'festival-step', index: 12 },
+    { at: 1.3575675675675674, cue: 'festival-step', index: 13 },
+    { at: 1.4589189189189187, cue: 'festival-step', index: 14 },
+    { at: 1.56027027027027, cue: 'festival-step', index: 15 },
+    { at: 1.6616216216216213, cue: 'festival-step', index: 0 },
+    { at: 1.7629729729729726, cue: 'festival-step', index: 1 },
+    { at: 1.864324324324324, cue: 'festival-step', index: 2 },
+    { at: 1.9656756756756752, cue: 'festival-step', index: 3 },
+    { at: 2.067027027027027, cue: 'festival-step', index: 4 },
+    { at: 2.168378378378378, cue: 'festival-step', index: 5 },
+    { at: 2.2697297297297294, cue: 'festival-step', index: 6 },
+    { at: 2.3710810810810807, cue: 'festival-step', index: 7 },
+    { at: 2.472432432432432, cue: 'festival-step', index: 8 },
+    { at: 2.5737837837837834, cue: 'festival-step', index: 9 },
+    { at: 2.6751351351351347, cue: 'festival-step', index: 10 },
+    { at: 2.776486486486486, cue: 'festival-step', index: 11 },
+    { at: 2.8778378378378373, cue: 'festival-step', index: 12 }
+  ],
+  lastBanner: 'FIGHT!',
+  particles: 0,
+  currentSuper: null,
+  simTime: 2.749999999999995,
+  controls: { keyboard: true, touch: false }
+}
+errors []
+
+EXIT 0
+
+COMMAND node qa/local-match.cjs
+local match started
+round completed {"screen":"roundResult","mode":"local","timer":0,"round":1,"wins":[1,0],"fighters":[{"id":"titan","x":385,"hp":1100,"maxHp":1100,"meter":0,"blocking":false,"action":"idle"},{"id":"ronin","x":895,"hp":950,"maxHp":950,"meter":0,"blocking":false,"action":"idle"}],"coins":0,"coinsEarned":0,"muted":false,"audioReady":true,"audioRefused":0,"lastBanner":"PERFECT!","particles":0,"currentSuper":null,"simTime":61.53333333333112,"controls":{"keyboard":true,"touch":false}}
+next round input
+round completed {"screen":"roundResult","mode":"local","timer":0,"round":2,"wins":[2,0],"fighters":[{"id":"titan","x":385,"hp":1100,"maxHp":1100,"meter":0,"blocking":false,"action":"idle"},{"id":"ronin","x":895,"hp":950,"maxHp":950,"meter":0,"blocking":false,"action":"idle"}],"coins":0,"coinsEarned":0,"muted":false,"audioReady":true,"audioRefused":0,"lastBanner":"FIRST WIN!","particles":0,"currentSuper":null,"simTime":122.88333333332764,"controls":{"keyboard":true,"touch":false}}
+rematch {"screen":"fight","mode":"local","timer":60,"round":1,"wins":[0,0],"fighters":[{"id":"titan","x":385,"hp":1100,"maxHp":1100,"meter":0,"blocking":false,"action":"idle"},{"id":"ronin","x":895,"hp":950,"maxHp":950,"meter":0,"blocking":false,"action":"idle"}],"coins":0,"coinsEarned":0,"muted":false,"audioReady":true,"audioRefused":0,"lastBanner":"ROUND 1","particles":0,"currentSuper":null,"simTime":123.93333333332758,"controls":{"keyboard":true,"touch":false}}
+errors []
+
+EXIT 0
+
+COMMAND node qa/played-matches.cjs
+{"active":false,"round":1,"wins":[0,1],"hp":[859.1333333333333,950],"coins":0}
+{"active":true,"round":1,"wins":[1,0],"hp":[969.2000000000012,244.0000000000001],"coins":30}
+{"active":false,"round":2,"wins":[0,2],"hp":[874.8666666666663,950],"coins":10}
+{"active":true,"round":2,"wins":[2,0],"hp":[999.0333333333342,218.0000000000001],"coins":100}
+
+EXIT 0
+
+COMMAND node qa/mode-check.cjs
+[
+  'arcade mode tile',
+  'vs mode tile',
+  'local mode tile',
+  'training mode tile',
+  'Easy starts',
+  'Normal starts',
+  'idle dummy starts',
+  'crouch dummy starts',
+  'jump dummy starts',
+  'block dummy starts'
+]
+
+EXIT 0
+
+COMMAND node qa/local-touch.cjs
+
+EXIT 0
+
+COMMAND node qa/audio-performance.cjs
+1080p {
+  frames: 275,
+  seconds: 10.000699999999814,
+  medianMs: 33.30000000000018,
+  p95Ms: 83.29999999999927
+}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(1000/perf.medianMs>=45)
+
+    at /home/hatch/workspace/opengame/food-truck-fury/game/qa/audio-performance.cjs:4:453 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+EXIT 1
+
+COMMAND node qa/final-captures.cjs
+
+EXIT 0
+1080p {
+  frames: 285,
+  seconds: 10.013700000000187,
+  medianMs: 33.30000000000018,
+  p95Ms: 66.69999999999982
+}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(1000/perf.medianMs>=45)
+
+    at /home/hatch/workspace/opengame/food-truck-fury/game/qa/audio-performance.cjs:4:453 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+1080p {
+  frames: 307,
+  seconds: 10.016399999999999,
+  medianMs: 33.30000000000018,
+  p95Ms: 66.59999999999945
+}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(1000/perf.medianMs>=45)
+
+    at /home/hatch/workspace/opengame/food-truck-fury/game/qa/audio-performance.cjs:4:453 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+1080p {
+  frames: 293,
+  seconds: 10.001,
+  medianMs: 33.30000000000018,
+  p95Ms: 83.29999999999927
+}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(1000/perf.medianMs>=45)
+
+    at /home/hatch/workspace/opengame/food-truck-fury/game/qa/audio-performance.cjs:4:453 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+1080p {
+  frames: 276,
+  seconds: 10.015700000000185,
+  medianMs: 33.30000000000018,
+  p95Ms: 83.30000000000018
+}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(1000/perf.medianMs>=45)
+
+    at /home/hatch/workspace/opengame/food-truck-fury/game/qa/audio-performance.cjs:4:453 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+1080p {
+  frames: 283,
+  seconds: 10.0486,
+  medianMs: 33.30000000000018,
+  p95Ms: 83.30000000000109
+}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(signals.duck<.001)
+
+    at /home/hatch/workspace/opengame/food-truck-fury/game/qa/v4-crowd-audio.cjs:14:60 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+Measured {"menu":{"steps":76,"maxGap":0.10135135135135176,"bpm":148},"signals":{"arenaMix":0.01755594706679304,"muted":0,"duck":0.2240000069141388,"restored":0.2240000069141388,"levels":{"crowd-cheer":{"rms":0.0007821555907879394,"peak":0.005154424346983433},"crowd-clap":{"rms":0.00017220894368297267,"peak":0.004365331958979368},"heavy":{"rms":0.006139847029243751,"peak":0.0961371585726738},"super-titan":{"rms":0.011256413306689061,"peak":0.1232544556260109},"ko":{"rms":0.006421573026513228,"peak":0.048439621925354004}}}}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(signals.duck<.001)
+
+    at /home/hatch/workspace/opengame/food-truck-fury/game/qa/v4-crowd-audio.cjs:14:115 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert((await p.evaluate(()=>__ftf.snapshot())).soundEvents.some(e=>e.cue==='crowd-cheer'))
+
+    at /home/hatch/workspace/opengame/food-truck-fury/game/qa/v4-crowd-audio.cjs:7:178 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+Measured {"menu":{"steps":79,"maxGap":0.10135135135135176,"bpm":148},"signals":{"arenaMix":0.015213711610566104,"muted":0,"duck":0.2240000069141388,"restored":0.2240000069141388,"levels":{"crowd-cheer":{"rms":0.0007695393380420594,"peak":0.005141019821166992},"crowd-clap":{"rms":0.00017539152445604974,"peak":0.0043971724808216095},"heavy":{"rms":0.0061367763957668655,"peak":0.096421979367733},"super-titan":{"rms":0.011243497103529178,"peak":0.1232544556260109},"ko":{"rms":0.006422058462871248,"peak":0.04844573885202408}}}}
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(signals.duck<.001)
+
+    at /home/hatch/workspace/opengame/food-truck-fury/game/qa/v4-crowd-audio.cjs:14:115 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+Measured {"menu":{"steps":79,"maxGap":0.10135135135135176,"bpm":148},"signals":{"arenaMix":0.016644307112885576,"muted":0,"duck":0,"restored":0.15815059077543178,"levels":{"crowd-cheer":{"rms":0.0007729142805479328,"peak":0.004805928096175194},"crowd-clap":{"rms":0.00016981797461195592,"peak":0.0037714431528002024},"heavy":{"rms":0.006169152363608659,"peak":0.10000615566968918},"super-titan":{"rms":0.011264097629908888,"peak":0.1232544556260109},"ko":{"rms":0.006438759419752934,"peak":0.04835855960845947}}}}
+PASS 148 BPM menu full phrase, arena music, actual Super cheer, round clap, mute, Punish duck, crowd below mix/heavy {"menu":{"steps":79,"maxGap":0.10135135135135176,"bpm":148},"signals":{"arenaMix":0.016644307112885576,"muted":0,"duck":0,"restored":0.15815059077543178,"levels":{"crowd-cheer":{"rms":0.0007729142805479328,"peak":0.004805928096175194},"crowd-clap":{"rms":0.00016981797461195592,"peak":0.0037714431528002024},"heavy":{"rms":0.006169152363608659,"peak":0.10000615566968918},"super-titan":{"rms":0.011264097629908888,"peak":0.1232544556260109},"ko":{"rms":0.006438759419752934,"peak":0.04835855960845947}}}}
+
+FINAL COMMAND node qa/v4-audio-diagnostic.cjs
+1080p {
+  frames: 361,
+  seconds: 10.027899999999999,
+  medianMs: 33.19999999999982,
+  p95Ms: 50
+}
+DIAGNOSTIC: FPS gate reported separately; continue audio measurement
+audio signal checks pass 26 cues
+
+EXIT 0
+
+FINAL COMMAND node qa/v4-captures.cjs
+
+EXIT 0
+
+FINAL COMMAND node qa/v4-previews.cjs
+PASS select/shop/skins/attack/win/loss/crowd fixture captures; no page errors
+
+EXIT 0
+
+FINAL COMMAND node qa/browser-check.cjs
+PASS cold local boot to ready "410ms"
+PASS real menu path and timer 59.3666666666667
+PASS real movement changes fighter position 20.995000000001937
+PASS pause freezes timer ""
+PASS real Taco Toss contact + training no rewards 942
+PASS Titan ultimate finishes through real U ""
+PASS Ronin ultimate hits and finishes 1073.8666666666677
+PASS round reward + no double payment 20
+PASS real Next Round keyboard resets round and timer 2
+PASS best of three match win +50 90
+PASS loss only pays +10, CPU wins give player no round rewards 100
+PASS timer expiry resolves winner ""
+PASS block and unblockable throw {"blocked":950,"thrown":944}
+PASS EX spends one bar ""
+PASS purchase with gameplay rewards deducts 500 and equips {"owned":["titan-gold"],"equipped":{"titan":"titan-gold","ronin":"base"}}
+PASS storage survives reload ""
+PASS requested arena screenshots ["shots/arena-1024.png","shots/arena-512.png"]
+PASS emulated touch light press and portrait rotation overlay ""
+PASS zero page errors ""
+
+EXIT 0
+
+FINAL COMMAND node qa/input-check.cjs
+[
+  'titan light key connects',
+  'titan heavy key connects',
+  'titan taco key connects',
+  'titan throw key connects',
+  'ronin light key connects',
+  'ronin heavy key connects',
+  'ronin spicy key connects',
+  'titan directed special',
+  'ronin directed special',
+  'P2 release during pause does not stick',
+  'jump land dash sounds through keys',
+  'P2 numpad attack connects',
+  'perfect score and independent fastest clear'
+]
+
+EXIT 0
+
+FINAL COMMAND node qa/menu-storage.cjs
+[
+  'volume/mute/quality/calm persist',
+  'both500-coin skins purchase/base/re-equip/persist',
+  'howto content and back',
+  'records content and back',
+  'modes content and back',
+  'file:// offline boot and fight',
+  '390/512/1024 resize without horizontal overflow'
+]
+
+EXIT 0
+
+FINAL COMMAND node qa/local-touch.cjs
+
+EXIT 0
+PASS select/shop/skins/attack/win/loss/crowd fixture captures; no page errors
+
+POST-RESTART VERIFICATION (no game.js changes)
+node --check game.js: EXIT 0
+git diff --check: EXIT 0
+Gameplay invariance, required screenshots/comparisons, V4 JSON parsing: EXIT 0
+Historical performance gate remains FAILED (EXIT 1); functional/audio checks above pass.

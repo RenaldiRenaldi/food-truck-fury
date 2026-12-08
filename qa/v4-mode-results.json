@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "arcade mode tile",
+    "vs mode tile",
+    "local mode tile",
+    "training mode tile",
+    "Easy starts",
+    "Normal starts",
+    "idle dummy starts",
+    "crouch dummy starts",
+    "jump dummy starts",
+    "block dummy starts"
+  ],
+  "errors": []
+}

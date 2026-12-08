@@ -1,0 +1,18 @@
+{
+  "checks": [
+    "titan light key connects",
+    "titan heavy key connects",
+    "titan taco key connects",
+    "titan throw key connects",
+    "ronin light key connects",
+    "ronin heavy key connects",
+    "ronin spicy key connects",
+    "titan directed special",
+    "ronin directed special",
+    "P2 release during pause does not stick",
+    "jump land dash sounds through keys",
+    "P2 numpad attack connects",
+    "perfect score and independent fastest clear"
+  ],
+  "errors": []
+}

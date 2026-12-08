@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "volume/mute/quality/calm persist",
+    "both500-coin skins purchase/base/re-equip/persist",
+    "howto content and back",
+    "records content and back",
+    "modes content and back",
+    "file:// offline boot and fight",
+    "390/512/1024 resize without horizontal overflow"
+  ],
+  "errors": []
+}
