@@ -1,0 +1,493 @@
+{
+  "results": [
+    {
+      "label": "jab frame target titan",
+      "frames": 12
+    },
+    {
+      "label": "cross frame target titan",
+      "frames": 16
+    },
+    {
+      "label": "2D kick timing titan",
+      "ex": false,
+      "frames": 26
+    },
+    {
+      "label": "heavy stop titan",
+      "frames": 7
+    },
+    {
+      "label": "2D kick timing titan",
+      "ex": true,
+      "frames": 22
+    },
+    {
+      "label": "heavy stop titan",
+      "frames": 6
+    },
+    {
+      "label": "low timing titan"
+    },
+    {
+      "label": "hit level titan",
+      "level": "high",
+      "crouch": false,
+      "guard": false,
+      "damage": 32
+    },
+    {
+      "label": "hit level titan",
+      "level": "high",
+      "crouch": false,
+      "guard": true,
+      "damage": 0
+    },
+    {
+      "label": "hit level titan",
+      "level": "high",
+      "crouch": true,
+      "guard": false,
+      "damage": 0
+    },
+    {
+      "label": "hit level titan",
+      "level": "high",
+      "crouch": true,
+      "guard": true,
+      "damage": 0
+    },
+    {
+      "label": "hit level titan",
+      "level": "mid",
+      "crouch": false,
+      "guard": false,
+      "damage": 96
+    },
+    {
+      "label": "hit level titan",
+      "level": "mid",
+      "crouch": false,
+      "guard": true,
+      "damage": 0
+    },
+    {
+      "label": "hit level titan",
+      "level": "mid",
+      "crouch": true,
+      "guard": false,
+      "damage": 96
+    },
+    {
+      "label": "hit level titan",
+      "level": "mid",
+      "crouch": true,
+      "guard": true,
+      "damage": 96
+    },
+    {
+      "label": "hit level titan",
+      "level": "low",
+      "crouch": false,
+      "guard": false,
+      "damage": 32
+    },
+    {
+      "label": "hit level titan",
+      "level": "low",
+      "crouch": false,
+      "guard": true,
+      "damage": 32
+    },
+    {
+      "label": "hit level titan",
+      "level": "low",
+      "crouch": true,
+      "guard": false,
+      "damage": 32
+    },
+    {
+      "label": "hit level titan",
+      "level": "low",
+      "crouch": true,
+      "guard": true,
+      "damage": 0
+    },
+    {
+      "label": "crouch + 1 low kick titan"
+    },
+    {
+      "label": "buffer 1,2 titan",
+      "kind": "heavy"
+    },
+    {
+      "label": "blocked heavy unsafe titan",
+      "recovery": 26
+    },
+    {
+      "label": "AI jab punish titan"
+    },
+    {
+      "label": "punish banner titan"
+    },
+    {
+      "label": "launcher immediate titan",
+      "vy": 1700,
+      "hitstop": 0.11666666666666667
+    },
+    {
+      "label": "launcher hitstop titan",
+      "frames": 7
+    },
+    {
+      "label": "juggle hit timing titan"
+    },
+    {
+      "label": "base launch float titan",
+      "seconds": 0.733333333333334,
+      "peak": 325.4083333333333
+    },
+    {
+      "label": "landing ends combo + down titan"
+    },
+    {
+      "label": "route hit titan",
+      "name": "light",
+      "wanted": 1,
+      "combo": 1,
+      "y": 0,
+      "dx": 180.096
+    },
+    {
+      "label": "route hit titan",
+      "name": "heavy",
+      "wanted": 2,
+      "combo": 2,
+      "y": 0,
+      "dx": 180.68000309121976
+    },
+    {
+      "label": "route hit titan",
+      "name": "special",
+      "wanted": 3,
+      "combo": 3,
+      "y": 40.33333333333333,
+      "dx": 181.96299238445147
+    },
+    {
+      "label": "route hit titan",
+      "name": "light",
+      "wanted": 4,
+      "combo": 4,
+      "y": 194.27104166666666,
+      "dx": 185.12800977256234
+    },
+    {
+      "label": "route hit titan",
+      "name": "light",
+      "wanted": 5,
+      "combo": 5,
+      "y": 240.23924479166664,
+      "dx": 187.03894394391705
+    },
+    {
+      "label": "route hit titan",
+      "name": "heavy",
+      "wanted": 6,
+      "combo": 6,
+      "y": 258.8920572916667,
+      "dx": 196.32987811527175
+    },
+    {
+      "label": "hit six escape titan",
+      "until": 0.5666666666666669
+    },
+    {
+      "label": "published route titan",
+      "log": [
+        {
+          "name": "light",
+          "hit": 1,
+          "y": 0,
+          "vy": 0
+        },
+        {
+          "name": "heavy",
+          "hit": 2,
+          "y": 0,
+          "vy": 0
+        },
+        {
+          "name": "special",
+          "hit": 3,
+          "y": 40.33333333333333,
+          "vy": 1619.5
+        },
+        {
+          "name": "light",
+          "hit": 4,
+          "y": 194.27104166666666,
+          "vy": 646.2625
+        },
+        {
+          "name": "light",
+          "hit": 5,
+          "y": 240.23924479166664,
+          "vy": 575.5421875000001
+        },
+        {
+          "name": "heavy",
+          "hit": 6,
+          "y": 258.8920572916667,
+          "vy": -780.5
+        }
+      ]
+    },
+    {
+      "label": "jab hitstop titan",
+      "frames": 3
+    },
+    {
+      "label": "jab no camera shake titan"
+    },
+    {
+      "label": "contact star 6-10f titan"
+    },
+    {
+      "label": "jab frame target ronin",
+      "frames": 10
+    },
+    {
+      "label": "cross frame target ronin",
+      "frames": 14
+    },
+    {
+      "label": "2D kick timing ronin",
+      "ex": false,
+      "frames": 24
+    },
+    {
+      "label": "heavy stop ronin",
+      "frames": 7
+    },
+    {
+      "label": "2D kick timing ronin",
+      "ex": true,
+      "frames": 22
+    },
+    {
+      "label": "heavy stop ronin",
+      "frames": 6
+    },
+    {
+      "label": "low timing ronin"
+    },
+    {
+      "label": "hit level ronin",
+      "level": "high",
+      "crouch": false,
+      "guard": false,
+      "damage": 24
+    },
+    {
+      "label": "hit level ronin",
+      "level": "high",
+      "crouch": false,
+      "guard": true,
+      "damage": 0
+    },
+    {
+      "label": "hit level ronin",
+      "level": "high",
+      "crouch": true,
+      "guard": false,
+      "damage": 0
+    },
+    {
+      "label": "hit level ronin",
+      "level": "high",
+      "crouch": true,
+      "guard": true,
+      "damage": 0
+    },
+    {
+      "label": "hit level ronin",
+      "level": "mid",
+      "crouch": false,
+      "guard": false,
+      "damage": 64
+    },
+    {
+      "label": "hit level ronin",
+      "level": "mid",
+      "crouch": false,
+      "guard": true,
+      "damage": 0
+    },
+    {
+      "label": "hit level ronin",
+      "level": "mid",
+      "crouch": true,
+      "guard": false,
+      "damage": 64
+    },
+    {
+      "label": "hit level ronin",
+      "level": "mid",
+      "crouch": true,
+      "guard": true,
+      "damage": 64
+    },
+    {
+      "label": "hit level ronin",
+      "level": "low",
+      "crouch": false,
+      "guard": false,
+      "damage": 24
+    },
+    {
+      "label": "hit level ronin",
+      "level": "low",
+      "crouch": false,
+      "guard": true,
+      "damage": 24
+    },
+    {
+      "label": "hit level ronin",
+      "level": "low",
+      "crouch": true,
+      "guard": false,
+      "damage": 24
+    },
+    {
+      "label": "hit level ronin",
+      "level": "low",
+      "crouch": true,
+      "guard": true,
+      "damage": 0
+    },
+    {
+      "label": "crouch + 1 low kick ronin"
+    },
+    {
+      "label": "buffer 1,2 ronin",
+      "kind": "heavy"
+    },
+    {
+      "label": "blocked heavy unsafe ronin",
+      "recovery": 24
+    },
+    {
+      "label": "AI jab punish ronin"
+    },
+    {
+      "label": "punish banner ronin"
+    },
+    {
+      "label": "launcher immediate ronin",
+      "vy": 1700,
+      "hitstop": 0.11666666666666667
+    },
+    {
+      "label": "launcher hitstop ronin",
+      "frames": 7
+    },
+    {
+      "label": "juggle hit timing ronin"
+    },
+    {
+      "label": "base launch float ronin",
+      "seconds": 0.733333333333334,
+      "peak": 325.4083333333333
+    },
+    {
+      "label": "landing ends combo + down ronin"
+    },
+    {
+      "label": "route hit ronin",
+      "name": "light",
+      "wanted": 1,
+      "combo": 1,
+      "y": 0,
+      "dx": 180.096
+    },
+    {
+      "label": "route hit ronin",
+      "name": "light",
+      "wanted": 2,
+      "combo": 2,
+      "y": 0,
+      "dx": 180.53278495345262
+    },
+    {
+      "label": "route hit ronin",
+      "name": "heavy",
+      "wanted": 3,
+      "combo": 3,
+      "y": 0,
+      "dx": 181.11678804467238
+    },
+    {
+      "label": "route hit ronin",
+      "name": "special",
+      "wanted": 4,
+      "combo": 4,
+      "y": 40.33333333333333,
+      "dx": 182.39977733790408
+    },
+    {
+      "label": "route hit ronin",
+      "name": "ex",
+      "wanted": 5,
+      "combo": 5,
+      "y": 170.49166666666667,
+      "dx": 190.18479472601496
+    },
+    {
+      "label": "published route ronin",
+      "log": [
+        {
+          "name": "light",
+          "hit": 1,
+          "y": 0,
+          "vy": 0
+        },
+        {
+          "name": "light",
+          "hit": 2,
+          "y": 0,
+          "vy": 0
+        },
+        {
+          "name": "heavy",
+          "hit": 3,
+          "y": 0,
+          "vy": 0
+        },
+        {
+          "name": "special",
+          "hit": 4,
+          "y": 40.33333333333333,
+          "vy": 1619.5
+        },
+        {
+          "name": "ex",
+          "hit": 5,
+          "y": 170.49166666666667,
+          "vy": -780.5
+        }
+      ]
+    },
+    {
+      "label": "jab hitstop ronin",
+      "frames": 3
+    },
+    {
+      "label": "jab no camera shake ronin"
+    },
+    {
+      "label": "contact star 6-10f ronin"
+    }
+  ],
+  "errors": []
+}

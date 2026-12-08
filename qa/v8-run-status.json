@@ -1,0 +1,97 @@
+{
+  "started": "2026-12-08T16:18:19.355Z",
+  "steps": [
+    {
+      "label": "syntax game.js",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "syntax menu-extras.js",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "syntax i18n.js",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "syntax strings.js",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "syntax qa/browser-check.cjs",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "syntax qa/local-match.cjs",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "syntax qa/v7-gameplay.cjs",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "syntax qa/v7-suite.cjs",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "syntax qa/v7-performance.cjs",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "syntax qa/v8-tekken.cjs",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "syntax qa/v8-captures.cjs",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "syntax qa/v8-runner.cjs",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "v7-suite",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "v7-performance",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "v8-negative timing control",
+      "ok": true,
+      "exit": 1
+    },
+    {
+      "label": "v8-tekken",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "v8-captures",
+      "ok": true,
+      "exit": 0
+    },
+    {
+      "label": "fight video",
+      "ok": true,
+      "exit": 0
+    }
+  ],
+  "current": null,
+  "complete": true
+}

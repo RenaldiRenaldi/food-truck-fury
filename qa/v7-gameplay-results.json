@@ -5,126 +5,126 @@
       "player": 1,
       "key": "j",
       "frameDelta": 2,
-      "roundtripMs": 328
+      "roundtripMs": 70
     },
     {
       "action": "light",
       "player": 2,
       "key": "Numpad1",
       "frameDelta": 2,
-      "roundtripMs": 92
+      "roundtripMs": 25
     },
     {
       "action": "heavy",
       "player": 1,
       "key": "k",
-      "frameDelta": 2,
-      "roundtripMs": 104
+      "frameDelta": 1,
+      "roundtripMs": 30
     },
     {
       "action": "heavy",
       "player": 2,
       "key": "Numpad2",
       "frameDelta": 2,
-      "roundtripMs": 27
+      "roundtripMs": 24
     },
     {
       "action": "throw",
       "player": 1,
       "key": "h",
-      "frameDelta": 2,
-      "roundtripMs": 91
+      "frameDelta": 1,
+      "roundtripMs": 22
     },
     {
       "action": "throw",
       "player": 2,
       "key": "Numpad5",
-      "frameDelta": 2,
-      "roundtripMs": 89
+      "frameDelta": 0,
+      "roundtripMs": 5
     },
     {
       "action": "special",
       "player": 1,
       "key": "l",
-      "frameDelta": 2,
-      "roundtripMs": 93
+      "frameDelta": 0,
+      "roundtripMs": 10
     },
     {
       "action": "special",
       "player": 2,
       "key": "Numpad3",
-      "frameDelta": 2,
-      "roundtripMs": 199
+      "frameDelta": 1,
+      "roundtripMs": 17
     },
     {
       "action": "ex",
       "player": 1,
       "key": "Shift+l",
-      "frameDelta": 4,
-      "roundtripMs": 195
+      "frameDelta": 2,
+      "roundtripMs": 42
     },
     {
       "action": "ex",
       "player": 2,
       "key": "Numpad7",
       "frameDelta": 2,
-      "roundtripMs": 89
+      "roundtripMs": 40
     },
     {
       "action": "super",
       "player": 1,
       "key": "u",
-      "frameDelta": 2,
-      "roundtripMs": 210
+      "frameDelta": 4,
+      "roundtripMs": 148
     },
     {
       "action": "super",
       "player": 2,
       "key": "Enter",
       "frameDelta": 2,
-      "roundtripMs": 224
+      "roundtripMs": 70
     },
     {
       "action": "dash",
       "player": 1,
       "key": "Space",
       "frameDelta": 2,
-      "roundtripMs": 214
+      "roundtripMs": 56
     },
     {
       "action": "dash",
       "player": 2,
       "key": "Numpad0",
       "frameDelta": 2,
-      "roundtripMs": 302
+      "roundtripMs": 86
     },
     {
       "action": "jump",
       "player": 1,
       "key": "w",
       "frameDelta": 2,
-      "roundtripMs": 107
+      "roundtripMs": 75
     },
     {
       "action": "jump",
       "player": 2,
       "key": "ArrowUp",
-      "frameDelta": 2,
-      "roundtripMs": 95
+      "frameDelta": 1,
+      "roundtripMs": 13
     },
     {
       "action": "block",
       "player": 1,
       "key": "s",
-      "frameDelta": 2,
-      "roundtripMs": 91
+      "frameDelta": 0,
+      "roundtripMs": 6
     },
     {
       "action": "block",
       "player": 2,
       "key": "ArrowDown",
-      "frameDelta": 2,
-      "roundtripMs": 86
+      "frameDelta": 1,
+      "roundtripMs": 15
     },
     {
       "action": "special2",
@@ -140,8 +140,8 @@
       "action": "light",
       "touch": true,
       "rect": {
-        "x": 580.65625,
-        "y": 202,
+        "x": 658,
+        "y": 105,
         "width": 56,
         "height": 56
       },
@@ -152,8 +152,8 @@
       "action": "heavy",
       "touch": true,
       "rect": {
-        "x": 642.65625,
-        "y": 202,
+        "x": 720,
+        "y": 105,
         "width": 56,
         "height": 56
       },
@@ -164,8 +164,8 @@
       "action": "throw",
       "touch": true,
       "rect": {
-        "x": 580.65625,
-        "y": 264,
+        "x": 658,
+        "y": 167,
         "width": 56,
         "height": 56
       },
@@ -176,8 +176,8 @@
       "action": "jump",
       "touch": true,
       "rect": {
-        "x": 642.65625,
-        "y": 264,
+        "x": 720,
+        "y": 167,
         "width": 56,
         "height": 56
       },
@@ -188,8 +188,8 @@
       "action": "special",
       "touch": true,
       "rect": {
-        "x": 704.65625,
-        "y": 202,
+        "x": 782,
+        "y": 105,
         "width": 56,
         "height": 56
       },
@@ -200,8 +200,8 @@
       "action": "ex",
       "touch": true,
       "rect": {
-        "x": 704.65625,
-        "y": 264,
+        "x": 782,
+        "y": 167,
         "width": 56,
         "height": 56
       },
@@ -212,8 +212,8 @@
       "action": "super",
       "touch": true,
       "rect": {
-        "x": 704.65625,
-        "y": 326,
+        "x": 782,
+        "y": 229,
         "width": 56,
         "height": 56
       },
@@ -224,8 +224,8 @@
       "action": "dash",
       "touch": true,
       "rect": {
-        "x": 642.65625,
-        "y": 326,
+        "x": 720,
+        "y": 229,
         "width": 56,
         "height": 56
       },
@@ -236,8 +236,8 @@
       "action": "block",
       "touch": true,
       "rect": {
-        "x": 580.65625,
-        "y": 326,
+        "x": 658,
+        "y": 229,
         "width": 56,
         "height": 56
       },
@@ -250,10 +250,11 @@
       "id": "titan",
       "route": [
         "j",
-        "j",
-        "j",
         "k",
-        "l"
+        "l",
+        "j",
+        "j",
+        "k"
       ],
       "hits": [
         {
@@ -265,36 +266,42 @@
         {
           "count": 2,
           "meter": 0.78,
-          "stun": 0.35000000000000003,
-          "hp": 886
+          "stun": 0.6499999999999999,
+          "hp": 822
         },
         {
           "count": 3,
           "meter": 1.29,
-          "stun": 0.3666666666666667,
-          "hp": 854
+          "stun": 0.7833333333333333,
+          "hp": 758
         },
         {
           "count": 4,
           "meter": 1.88,
-          "stun": 0.6333333333333332,
-          "hp": 758
+          "stun": 0.7499999999999999,
+          "hp": 726
         },
         {
           "count": 5,
           "meter": 2.55,
-          "stun": 0.5666666666666667,
-          "hp": 700.4
+          "stun": 0.7499999999999999,
+          "hp": 697.2
+        },
+        {
+          "count": 6,
+          "meter": 3,
+          "stun": 0,
+          "hp": 610.8000000000001
         }
       ],
-      "meterGain": 2.55,
-      "finalCombo": 8,
-      "remainingHp": 484.4,
+      "meterGain": 3,
+      "finalCombo": 3,
+      "remainingHp": 370.80000000000007,
       "pitchVariants": [
-        4,
         5,
-        6,
-        7
+        0,
+        1,
+        2
       ]
     },
     {
@@ -302,14 +309,15 @@
       "route": [
         "j",
         "j",
-        "j",
-        "directed"
+        "k",
+        "l",
+        "ex"
       ],
       "hits": [
         {
           "count": 1,
           "meter": 0.35,
-          "stun": 0.35000000000000003,
+          "stun": 0.38333333333333336,
           "hp": 1076
         },
         {
@@ -321,26 +329,32 @@
         {
           "count": 3,
           "meter": 1.29,
-          "stun": 0.38333333333333336,
-          "hp": 1028
+          "stun": 0.6499999999999999,
+          "hp": 988
         },
         {
           "count": 4,
           "meter": 1.88,
-          "stun": 0.5499999999999999,
-          "hp": 972
+          "stun": 0.7833333333333333,
+          "hp": 908
+        },
+        {
+          "count": 5,
+          "meter": 1.5499999999999998,
+          "stun": 0.7833333333333333,
+          "hp": 814.4
         }
       ],
-      "meterGain": 1.88,
-      "finalCombo": 16,
-      "remainingHp": 770.4000000000005,
+      "meterGain": 1.5499999999999998,
+      "finalCombo": 12,
+      "remainingHp": 605.3333333333338,
       "pitchVariants": [
+        6,
+        7,
+        8,
+        9,
         10,
-        11,
-        12,
-        12,
-        12,
-        12
+        11
       ]
     }
   ],
