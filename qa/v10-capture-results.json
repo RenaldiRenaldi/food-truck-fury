@@ -1,0 +1,5756 @@
+{
+  "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+  "errors": [],
+  "captures": [
+    {
+      "file": "shots/titan-stance-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "stance",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.42487113059643
+      ],
+      "head": [
+        48.16439000861069,
+        -220.53127468050883
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          36.401923788646684,
+          -215.19615242270663
+        ],
+        [
+          10.267949192431121,
+          -231.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-idle-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "idle",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -93.4
+      ],
+      "head": [
+        48.44156718050828,
+        -219.40645098259645
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          37.49999999999999,
+          -213
+        ],
+        [
+          10.999999999999996,
+          -229.00000000000003
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-walk-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "walk",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        5.890296893655275,
+        -97.75404582297357
+      ],
+      "head": [
+        54.05468690226596,
+        -223.86044937288597
+      ],
+      "feet": [
+        [
+          73.2441295442369,
+          -22.58816225843978
+        ],
+        [
+          -47.244129544236884,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          42.29222068230196,
+          -218.52532711508377
+        ],
+        [
+          16.1582460860864,
+          -234.52532711508377
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-jab-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "jab",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "light",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -94.42487113059643
+      ],
+      "head": [
+        72.51340180407442,
+        -215.09285231572093
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          171,
+          -245.42487113059644
+        ],
+        [
+          24,
+          -230.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-cross-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "cross",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "heavy",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -94.42487113059643
+      ],
+      "head": [
+        72.51340180407442,
+        -215.09285231572093
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          49.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          163,
+          -241.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-hook-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "hook",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "heavy",
+      "hook": true,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -94.42487113059643
+      ],
+      "head": [
+        72.51340180407442,
+        -215.09285231572093
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          49.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          138,
+          -229.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-uppercut-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "uppercut",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "uppercut",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -102.42487113059643
+      ],
+      "head": [
+        64.73169771751711,
+        -226.62588748232625
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          49.267949192431125,
+          -222.15692193816528
+        ],
+        [
+          87.81873552091574,
+          -318.06199665006113
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-launcher-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "launcher",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "special",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -94.42487113059643
+      ],
+      "head": [
+        14.726542104562753,
+        -228.743155421581
+      ],
+      "feet": [
+        [
+          71.72418223828527,
+          -222.66341220611096
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          39.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          14,
+          -230.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-roundhouse-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "roundhouse",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "special",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -94.42487113059643
+      ],
+      "head": [
+        14.726542104562753,
+        -228.743155421581
+      ],
+      "feet": [
+        [
+          -24.999999999999996,
+          -8
+        ],
+        [
+          108.49504862676966,
+          -172.03243112301328
+        ]
+      ],
+      "hands": [
+        [
+          39.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          14,
+          -230.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-low-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "low",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "light",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -51.42487113059643
+      ],
+      "head": [
+        14.726542104562753,
+        -185.743155421581
+      ],
+      "feet": [
+        [
+          152.86753432416893,
+          -28.361230244791827
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          39.267949192431125,
+          -171.15692193816528
+        ],
+        [
+          14,
+          -187.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-knee-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "knee",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "knee",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -94.42487113059643
+      ],
+      "head": [
+        14.726542104562753,
+        -228.743155421581
+      ],
+      "feet": [
+        [
+          56.83395468388315,
+          -73.28293704306185
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          39.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          14,
+          -230.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-block-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "block",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        -9,
+        -79.42487113059643
+      ],
+      "head": [
+        18.45815384750049,
+        -211.59401756228795
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          10.401923788646684,
+          -212.19615242270663
+        ],
+        [
+          1.2679491924311233,
+          -219.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-hurt-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "hurt",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        -8,
+        -86.42487113059643
+      ],
+      "head": [
+        -78.26027659445614,
+        -199.12475995903964
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          69.38664935738561,
+          -208.90918037563782
+        ],
+        [
+          -5,
+          -225.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-juggle-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "juggle",
+      "screen": "fight",
+      "x": 456.3300044686171,
+      "y": 201.1,
+      "hp": 1020,
+      "hook": false,
+      "launched": true,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -122
+      ],
+      "head": [
+        -73.04605329598857,
+        -229.02973332456133
+      ],
+      "feet": [
+        [
+          43,
+          -86
+        ],
+        [
+          5.999999999999998,
+          -92
+        ]
+      ],
+      "hands": [
+        [
+          82.51581514110524,
+          -228.40243487929857
+        ],
+        [
+          -46,
+          -242
+        ]
+      ],
+      "rotation": -1.42
+    },
+    {
+      "file": "shots/titan-down-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "down",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": true,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -122
+      ],
+      "head": [
+        -45.123929169586184,
+        -248.05115469239772
+      ],
+      "feet": [
+        [
+          70,
+          -55
+        ],
+        [
+          -24,
+          -62
+        ]
+      ],
+      "hands": [
+        [
+          103.4516070852953,
+          -228.16379542067267
+        ],
+        [
+          -61,
+          -252
+        ]
+      ],
+      "rotation": -1.5707963267948966
+    },
+    {
+      "file": "shots/titan-win-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "win",
+      "screen": "roundResult",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.42487113059643
+      ],
+      "head": [
+        48.16439000861069,
+        -220.53127468050883
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          68.84331265130406,
+          -304.88189456268003
+        ],
+        [
+          17,
+          -272.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-lose-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "lose",
+      "screen": "roundResult",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -67.42487113059643
+      ],
+      "head": [
+        77.15724232633033,
+        -176.6853575558559
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          73,
+          -202.42487113059644
+        ],
+        [
+          25,
+          -214.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-throw-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "throw",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "throw",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -94.42487113059643
+      ],
+      "head": [
+        72.51340180407442,
+        -215.09285231572093
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          145,
+          -211.42487113059644
+        ],
+        [
+          125,
+          -225.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-ultimate-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "ultimate",
+      "screen": "fight",
+      "x": 676,
+      "y": 0,
+      "hp": 220,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": true,
+      "rigVersion": 10,
+      "hip": [
+        8.969696969696905,
+        -91.87786571537708
+      ],
+      "head": [
+        68.21838713731222,
+        -213.1815619056323
+      ],
+      "feet": [
+        [
+          52,
+          -8
+        ],
+        [
+          -49,
+          -10
+        ]
+      ],
+      "hands": [
+        [
+          133.4545454545451,
+          -236.87786571537708
+        ],
+        [
+          40.969696969696905,
+          -253.87786571537708
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-ultimate-intro-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "ultimate-intro",
+      "screen": "fight",
+      "x": 676,
+      "y": 0,
+      "hp": 220,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": true,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.78934515465689
+      ],
+      "head": [
+        48.065512202015334,
+        -220.93043768334545
+      ],
+      "feet": [
+        [
+          52,
+          -8
+        ],
+        [
+          -49,
+          -10
+        ]
+      ],
+      "hands": [
+        [
+          83,
+          -239.78934515465687
+        ],
+        [
+          32,
+          -256.78934515465687
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-stance-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "stance",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -100.42487113059643
+      ],
+      "head": [
+        40.51587491267854,
+        -229.19248103796056
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          35.401923788646684,
+          -221.19615242270663
+        ],
+        [
+          10.267949192431123,
+          -237.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-idle-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "idle",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -99.4
+      ],
+      "head": [
+        40.7985468717186,
+        -228.08445785443308
+      ],
+      "feet": [
+        [
+          42.00000000000001,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          36.49999999999999,
+          -219
+        ],
+        [
+          10.999999999999996,
+          -235.00000000000003
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-walk-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "walk",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        5.890296893655275,
+        -103.75404582297357
+      ],
+      "head": [
+        46.406171806333816,
+        -232.5216557303377
+      ],
+      "feet": [
+        [
+          67.2441295442369,
+          -22.58816225843978
+        ],
+        [
+          -44.244129544236884,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          41.29222068230196,
+          -224.5253271150838
+        ],
+        [
+          16.1582460860864,
+          -240.52532711508377
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-jab-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "jab",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "light",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -100.42487113059643
+      ],
+      "head": [
+        65.16877474849674,
+        -224.5043411203515
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          171,
+          -251.42487113059644
+        ],
+        [
+          24,
+          -236.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-cross-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "cross",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "heavy",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -100.42487113059643
+      ],
+      "head": [
+        65.16877474849674,
+        -224.5043411203515
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          48.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          161.07750014509253,
+          -246.6764941753737
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-hook-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "hook",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "heavy",
+      "hook": true,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -100.42487113059643
+      ],
+      "head": [
+        65.16877474849674,
+        -224.5043411203515
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          48.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          138,
+          -235.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-uppercut-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "uppercut",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "uppercut",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -108.42487113059643
+      ],
+      "head": [
+        57.189218584056825,
+        -235.56439657699957
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          48.267949192431125,
+          -228.15692193816528
+        ],
+        [
+          86.02157431559968,
+          -325.28202812156593
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-launcher-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "launcher",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "special",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -100.42487113059643
+      ],
+      "head": [
+        6.649378730750177,
+        -235.26458948624645
+      ],
+      "feet": [
+        [
+          73.3455944913684,
+          -227.92993766527738
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          38.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          13.999999999999998,
+          -236.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-roundhouse-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "roundhouse",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "special",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -100.42487113059643
+      ],
+      "head": [
+        6.649378730750177,
+        -235.26458948624645
+      ],
+      "feet": [
+        [
+          -24.999999999999996,
+          -8
+        ],
+        [
+          110.38051812127479,
+          -175.2029227342718
+        ]
+      ],
+      "hands": [
+        [
+          38.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          14,
+          -236.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-low-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "low",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "light",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -57.42487113059643
+      ],
+      "head": [
+        6.649378730750177,
+        -192.2645894862464
+      ],
+      "feet": [
+        [
+          151.78448745337488,
+          -28.68233801896964
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          38.267949192431125,
+          -177.15692193816528
+        ],
+        [
+          13.999999999999998,
+          -193.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-knee-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "knee",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "knee",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -100.42487113059643
+      ],
+      "head": [
+        6.649378730750177,
+        -235.26458948624645
+      ],
+      "feet": [
+        [
+          56.83395468388315,
+          -79.28293704306185
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          38.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          13.999999999999998,
+          -236.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-block-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "block",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        -9,
+        -85.42487113059643
+      ],
+      "head": [
+        10.483352443186282,
+        -219.00268537671107
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          9.401923788646684,
+          -218.19615242270663
+        ],
+        [
+          1.2679491924311233,
+          -225.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-hurt-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "hurt",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        -8,
+        -92.42487113059643
+      ],
+      "head": [
+        -78.26027659445614,
+        -205.12475995903964
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          67.54449828286788,
+          -214.33327449653407
+        ],
+        [
+          -5,
+          -231.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-juggle-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "juggle",
+      "screen": "fight",
+      "x": 456.3300044686171,
+      "y": 201.1,
+      "hp": 886,
+      "hook": false,
+      "launched": true,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -122
+      ],
+      "head": [
+        -73.04605329598857,
+        -229.02973332456133
+      ],
+      "feet": [
+        [
+          43,
+          -86
+        ],
+        [
+          5.999999999999998,
+          -92
+        ]
+      ],
+      "hands": [
+        [
+          80.53988114519242,
+          -228.05608332913556
+        ],
+        [
+          -46,
+          -242
+        ]
+      ],
+      "rotation": -1.42
+    },
+    {
+      "file": "shots/ronin-down-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "down",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": true,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -122
+      ],
+      "head": [
+        -45.123929169586184,
+        -248.05115469239772
+      ],
+      "feet": [
+        [
+          70,
+          -55
+        ],
+        [
+          -24,
+          -62
+        ]
+      ],
+      "hands": [
+        [
+          101.43531711215424,
+          -227.92399864576407
+        ],
+        [
+          -61,
+          -252
+        ]
+      ],
+      "rotation": -1.5707963267948966
+    },
+    {
+      "file": "shots/ronin-win-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "win",
+      "screen": "roundResult",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -100.42487113059643
+      ],
+      "head": [
+        40.51587491267854,
+        -229.19248103796056
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          68.67408393615872,
+          -312.4740423037726
+        ],
+        [
+          17,
+          -278.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-lose-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "lose",
+      "screen": "roundResult",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -73.42487113059643
+      ],
+      "head": [
+        70.46670443410281,
+        -187.1154050526656
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          73,
+          -208.42487113059644
+        ],
+        [
+          25,
+          -220.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-throw-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "throw",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "throw",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -100.42487113059643
+      ],
+      "head": [
+        65.16877474849674,
+        -224.5043411203515
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          145,
+          -217.42487113059644
+        ],
+        [
+          125,
+          -231.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-ultimate-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "ultimate",
+      "screen": "fight",
+      "x": 684,
+      "y": 0,
+      "hp": 190,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": true,
+      "rigVersion": 10,
+      "hip": [
+        7.878787878787813,
+        -88.67786571537697
+      ],
+      "head": [
+        58.30037277080081,
+        -213.88146912190305
+      ],
+      "feet": [
+        [
+          52,
+          -8
+        ],
+        [
+          -49,
+          -10
+        ]
+      ],
+      "hands": [
+        [
+          127.31818181818146,
+          -225.24453238204353
+        ],
+        [
+          35.27878787878776,
+          -244.92786571537692
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-ultimate-intro-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "ronin",
+      "kind": "ultimate-intro",
+      "screen": "fight",
+      "x": 684,
+      "y": 0,
+      "hp": 190,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": true,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -100.78934515465689
+      ],
+      "head": [
+        40.41509494259935,
+        -229.58565250992984
+      ],
+      "feet": [
+        [
+          52,
+          -8
+        ],
+        [
+          -49,
+          -10
+        ]
+      ],
+      "hands": [
+        [
+          83,
+          -245.78934515465687
+        ],
+        [
+          32,
+          -262.78934515465687
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/arena-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "id": "titan",
+      "kind": "stance",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.42487113059643
+      ],
+      "head": [
+        48.16439000861069,
+        -220.53127468050883
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          36.401923788646684,
+          -215.19615242270663
+        ],
+        [
+          10.267949192431121,
+          -231.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-stance-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "stance",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.42487113059643
+      ],
+      "head": [
+        48.16439000861069,
+        -220.53127468050883
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          36.401923788646684,
+          -215.19615242270663
+        ],
+        [
+          10.267949192431121,
+          -231.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-idle-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "idle",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -93.4
+      ],
+      "head": [
+        48.44156718050828,
+        -219.40645098259645
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          37.49999999999999,
+          -213
+        ],
+        [
+          10.999999999999996,
+          -229.00000000000003
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-walk-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "walk",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        5.890296893655275,
+        -97.75404582297357
+      ],
+      "head": [
+        54.05468690226596,
+        -223.86044937288597
+      ],
+      "feet": [
+        [
+          73.2441295442369,
+          -22.58816225843978
+        ],
+        [
+          -47.244129544236884,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          42.29222068230196,
+          -218.52532711508377
+        ],
+        [
+          16.1582460860864,
+          -234.52532711508377
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-jab-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "jab",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "light",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -94.42487113059643
+      ],
+      "head": [
+        72.51340180407442,
+        -215.09285231572093
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          171,
+          -245.42487113059644
+        ],
+        [
+          24,
+          -230.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-cross-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "cross",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "heavy",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -94.42487113059643
+      ],
+      "head": [
+        72.51340180407442,
+        -215.09285231572093
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          49.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          163,
+          -241.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-hook-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "hook",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "heavy",
+      "hook": true,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -94.42487113059643
+      ],
+      "head": [
+        72.51340180407442,
+        -215.09285231572093
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          49.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          138,
+          -229.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-uppercut-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "uppercut",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "uppercut",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -102.42487113059643
+      ],
+      "head": [
+        64.73169771751711,
+        -226.62588748232625
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          49.267949192431125,
+          -222.15692193816528
+        ],
+        [
+          87.81873552091574,
+          -318.06199665006113
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-launcher-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "launcher",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "special",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -94.42487113059643
+      ],
+      "head": [
+        14.726542104562753,
+        -228.743155421581
+      ],
+      "feet": [
+        [
+          71.72418223828527,
+          -222.66341220611096
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          39.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          14,
+          -230.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-roundhouse-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "roundhouse",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "special",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -94.42487113059643
+      ],
+      "head": [
+        14.726542104562753,
+        -228.743155421581
+      ],
+      "feet": [
+        [
+          -24.999999999999996,
+          -8
+        ],
+        [
+          108.49504862676966,
+          -172.03243112301328
+        ]
+      ],
+      "hands": [
+        [
+          39.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          14,
+          -230.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-low-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "low",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "light",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -51.42487113059643
+      ],
+      "head": [
+        14.726542104562753,
+        -185.743155421581
+      ],
+      "feet": [
+        [
+          152.86753432416893,
+          -28.361230244791827
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          39.267949192431125,
+          -171.15692193816528
+        ],
+        [
+          14,
+          -187.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-knee-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "knee",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "knee",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -94.42487113059643
+      ],
+      "head": [
+        14.726542104562753,
+        -228.743155421581
+      ],
+      "feet": [
+        [
+          56.83395468388315,
+          -73.28293704306185
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          39.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          14,
+          -230.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-block-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "block",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        -9,
+        -79.42487113059643
+      ],
+      "head": [
+        18.45815384750049,
+        -211.59401756228795
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          10.401923788646684,
+          -212.19615242270663
+        ],
+        [
+          1.2679491924311233,
+          -219.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-hurt-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "hurt",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        -8,
+        -86.42487113059643
+      ],
+      "head": [
+        -78.26027659445614,
+        -199.12475995903964
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          69.38664935738561,
+          -208.90918037563782
+        ],
+        [
+          -5,
+          -225.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-juggle-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "juggle",
+      "screen": "fight",
+      "x": 456.3300044686171,
+      "y": 201.1,
+      "hp": 1020,
+      "hook": false,
+      "launched": true,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -122
+      ],
+      "head": [
+        -73.04605329598857,
+        -229.02973332456133
+      ],
+      "feet": [
+        [
+          43,
+          -86
+        ],
+        [
+          5.999999999999998,
+          -92
+        ]
+      ],
+      "hands": [
+        [
+          82.51581514110524,
+          -228.40243487929857
+        ],
+        [
+          -46,
+          -242
+        ]
+      ],
+      "rotation": -1.42
+    },
+    {
+      "file": "shots/titan-down-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "down",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": true,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -122
+      ],
+      "head": [
+        -45.123929169586184,
+        -248.05115469239772
+      ],
+      "feet": [
+        [
+          70,
+          -55
+        ],
+        [
+          -24,
+          -62
+        ]
+      ],
+      "hands": [
+        [
+          103.4516070852953,
+          -228.16379542067267
+        ],
+        [
+          -61,
+          -252
+        ]
+      ],
+      "rotation": -1.5707963267948966
+    },
+    {
+      "file": "shots/titan-win-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "win",
+      "screen": "roundResult",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.42487113059643
+      ],
+      "head": [
+        48.16439000861069,
+        -220.53127468050883
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          68.84331265130406,
+          -304.88189456268003
+        ],
+        [
+          17,
+          -272.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-lose-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "lose",
+      "screen": "roundResult",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -67.42487113059643
+      ],
+      "head": [
+        77.15724232633033,
+        -176.6853575558559
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          73,
+          -202.42487113059644
+        ],
+        [
+          25,
+          -214.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-throw-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "throw",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "throw",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -94.42487113059643
+      ],
+      "head": [
+        72.51340180407442,
+        -215.09285231572093
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          145,
+          -211.42487113059644
+        ],
+        [
+          125,
+          -225.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-ultimate-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "ultimate",
+      "screen": "fight",
+      "x": 676,
+      "y": 0,
+      "hp": 220,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": true,
+      "rigVersion": 10,
+      "hip": [
+        8.969696969696905,
+        -91.87786571537708
+      ],
+      "head": [
+        68.21838713731222,
+        -213.1815619056323
+      ],
+      "feet": [
+        [
+          52,
+          -8
+        ],
+        [
+          -49,
+          -10
+        ]
+      ],
+      "hands": [
+        [
+          133.4545454545451,
+          -236.87786571537708
+        ],
+        [
+          40.969696969696905,
+          -253.87786571537708
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-ultimate-intro-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "ultimate-intro",
+      "screen": "fight",
+      "x": 676,
+      "y": 0,
+      "hp": 220,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": true,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.78934515465689
+      ],
+      "head": [
+        48.065512202015334,
+        -220.93043768334545
+      ],
+      "feet": [
+        [
+          52,
+          -8
+        ],
+        [
+          -49,
+          -10
+        ]
+      ],
+      "hands": [
+        [
+          83,
+          -239.78934515465687
+        ],
+        [
+          32,
+          -256.78934515465687
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-stance-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "stance",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -100.42487113059643
+      ],
+      "head": [
+        40.51587491267854,
+        -229.19248103796056
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          35.401923788646684,
+          -221.19615242270663
+        ],
+        [
+          10.267949192431123,
+          -237.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-idle-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "idle",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -99.4
+      ],
+      "head": [
+        40.7985468717186,
+        -228.08445785443308
+      ],
+      "feet": [
+        [
+          42.00000000000001,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          36.49999999999999,
+          -219
+        ],
+        [
+          10.999999999999996,
+          -235.00000000000003
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-walk-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "walk",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        5.890296893655275,
+        -103.75404582297357
+      ],
+      "head": [
+        46.406171806333816,
+        -232.5216557303377
+      ],
+      "feet": [
+        [
+          67.2441295442369,
+          -22.58816225843978
+        ],
+        [
+          -44.244129544236884,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          41.29222068230196,
+          -224.5253271150838
+        ],
+        [
+          16.1582460860864,
+          -240.52532711508377
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-jab-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "jab",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "light",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -100.42487113059643
+      ],
+      "head": [
+        65.16877474849674,
+        -224.5043411203515
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          171,
+          -251.42487113059644
+        ],
+        [
+          24,
+          -236.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-cross-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "cross",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "heavy",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -100.42487113059643
+      ],
+      "head": [
+        65.16877474849674,
+        -224.5043411203515
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          48.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          161.07750014509253,
+          -246.6764941753737
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-hook-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "hook",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "heavy",
+      "hook": true,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -100.42487113059643
+      ],
+      "head": [
+        65.16877474849674,
+        -224.5043411203515
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          48.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          138,
+          -235.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-uppercut-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "uppercut",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "uppercut",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -108.42487113059643
+      ],
+      "head": [
+        57.189218584056825,
+        -235.56439657699957
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          48.267949192431125,
+          -228.15692193816528
+        ],
+        [
+          86.02157431559968,
+          -325.28202812156593
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-launcher-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "launcher",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "special",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -100.42487113059643
+      ],
+      "head": [
+        6.649378730750177,
+        -235.26458948624645
+      ],
+      "feet": [
+        [
+          73.3455944913684,
+          -227.92993766527738
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          38.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          13.999999999999998,
+          -236.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-roundhouse-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "roundhouse",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "special",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -100.42487113059643
+      ],
+      "head": [
+        6.649378730750177,
+        -235.26458948624645
+      ],
+      "feet": [
+        [
+          -24.999999999999996,
+          -8
+        ],
+        [
+          110.38051812127479,
+          -175.2029227342718
+        ]
+      ],
+      "hands": [
+        [
+          38.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          14,
+          -236.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-low-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "low",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "light",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -57.42487113059643
+      ],
+      "head": [
+        6.649378730750177,
+        -192.2645894862464
+      ],
+      "feet": [
+        [
+          151.78448745337488,
+          -28.68233801896964
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          38.267949192431125,
+          -177.15692193816528
+        ],
+        [
+          13.999999999999998,
+          -193.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-knee-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "knee",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "knee",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -100.42487113059643
+      ],
+      "head": [
+        6.649378730750177,
+        -235.26458948624645
+      ],
+      "feet": [
+        [
+          56.83395468388315,
+          -79.28293704306185
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          38.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          13.999999999999998,
+          -236.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-block-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "block",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        -9,
+        -85.42487113059643
+      ],
+      "head": [
+        10.483352443186282,
+        -219.00268537671107
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          9.401923788646684,
+          -218.19615242270663
+        ],
+        [
+          1.2679491924311233,
+          -225.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-hurt-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "hurt",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        -8,
+        -92.42487113059643
+      ],
+      "head": [
+        -78.26027659445614,
+        -205.12475995903964
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          67.54449828286788,
+          -214.33327449653407
+        ],
+        [
+          -5,
+          -231.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-juggle-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "juggle",
+      "screen": "fight",
+      "x": 456.3300044686171,
+      "y": 201.1,
+      "hp": 886,
+      "hook": false,
+      "launched": true,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -122
+      ],
+      "head": [
+        -73.04605329598857,
+        -229.02973332456133
+      ],
+      "feet": [
+        [
+          43,
+          -86
+        ],
+        [
+          5.999999999999998,
+          -92
+        ]
+      ],
+      "hands": [
+        [
+          80.53988114519242,
+          -228.05608332913556
+        ],
+        [
+          -46,
+          -242
+        ]
+      ],
+      "rotation": -1.42
+    },
+    {
+      "file": "shots/ronin-down-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "down",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": true,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -122
+      ],
+      "head": [
+        -45.123929169586184,
+        -248.05115469239772
+      ],
+      "feet": [
+        [
+          70,
+          -55
+        ],
+        [
+          -24,
+          -62
+        ]
+      ],
+      "hands": [
+        [
+          101.43531711215424,
+          -227.92399864576407
+        ],
+        [
+          -61,
+          -252
+        ]
+      ],
+      "rotation": -1.5707963267948966
+    },
+    {
+      "file": "shots/ronin-win-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "win",
+      "screen": "roundResult",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -100.42487113059643
+      ],
+      "head": [
+        40.51587491267854,
+        -229.19248103796056
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          68.67408393615872,
+          -312.4740423037726
+        ],
+        [
+          17,
+          -278.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-lose-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "lose",
+      "screen": "roundResult",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -73.42487113059643
+      ],
+      "head": [
+        70.46670443410281,
+        -187.1154050526656
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          73,
+          -208.42487113059644
+        ],
+        [
+          25,
+          -220.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-throw-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "throw",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "throw",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -100.42487113059643
+      ],
+      "head": [
+        65.16877474849674,
+        -224.5043411203515
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          145,
+          -217.42487113059644
+        ],
+        [
+          125,
+          -231.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-ultimate-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "ultimate",
+      "screen": "fight",
+      "x": 684,
+      "y": 0,
+      "hp": 190,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": true,
+      "rigVersion": 10,
+      "hip": [
+        7.878787878787813,
+        -88.67786571537697
+      ],
+      "head": [
+        58.30037277080081,
+        -213.88146912190305
+      ],
+      "feet": [
+        [
+          52,
+          -8
+        ],
+        [
+          -49,
+          -10
+        ]
+      ],
+      "hands": [
+        [
+          127.31818181818146,
+          -225.24453238204353
+        ],
+        [
+          35.27878787878776,
+          -244.92786571537692
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-ultimate-intro-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "ronin",
+      "kind": "ultimate-intro",
+      "screen": "fight",
+      "x": 684,
+      "y": 0,
+      "hp": 190,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": true,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -100.78934515465689
+      ],
+      "head": [
+        40.41509494259935,
+        -229.58565250992984
+      ],
+      "feet": [
+        [
+          52,
+          -8
+        ],
+        [
+          -49,
+          -10
+        ]
+      ],
+      "hands": [
+        [
+          83,
+          -245.78934515465687
+        ],
+        [
+          32,
+          -262.78934515465687
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/arena-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "id": "titan",
+      "kind": "stance",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.42487113059643
+      ],
+      "head": [
+        48.16439000861069,
+        -220.53127468050883
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          36.401923788646684,
+          -215.19615242270663
+        ],
+        [
+          10.267949192431121,
+          -231.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-stance-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "stance",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.42487113059643
+      ],
+      "head": [
+        48.16439000861069,
+        -220.53127468050883
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          36.401923788646684,
+          -215.19615242270663
+        ],
+        [
+          10.267949192431121,
+          -231.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-idle-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "idle",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -93.4
+      ],
+      "head": [
+        48.44156718050828,
+        -219.40645098259645
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          37.49999999999999,
+          -213
+        ],
+        [
+          10.999999999999996,
+          -229.00000000000003
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-walk-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "walk",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        5.890296893655275,
+        -97.75404582297357
+      ],
+      "head": [
+        54.05468690226596,
+        -223.86044937288597
+      ],
+      "feet": [
+        [
+          73.2441295442369,
+          -22.58816225843978
+        ],
+        [
+          -47.244129544236884,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          42.29222068230196,
+          -218.52532711508377
+        ],
+        [
+          16.1582460860864,
+          -234.52532711508377
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-jab-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "jab",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "light",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -94.42487113059643
+      ],
+      "head": [
+        72.51340180407442,
+        -215.09285231572093
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          171,
+          -245.42487113059644
+        ],
+        [
+          24,
+          -230.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-cross-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "cross",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "heavy",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -94.42487113059643
+      ],
+      "head": [
+        72.51340180407442,
+        -215.09285231572093
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          49.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          163,
+          -241.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-hook-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "hook",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "heavy",
+      "hook": true,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -94.42487113059643
+      ],
+      "head": [
+        72.51340180407442,
+        -215.09285231572093
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          49.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          138,
+          -229.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-uppercut-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "uppercut",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "uppercut",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -102.42487113059643
+      ],
+      "head": [
+        64.73169771751711,
+        -226.62588748232625
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          49.267949192431125,
+          -222.15692193816528
+        ],
+        [
+          87.81873552091574,
+          -318.06199665006113
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-launcher-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "launcher",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "special",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -94.42487113059643
+      ],
+      "head": [
+        14.726542104562753,
+        -228.743155421581
+      ],
+      "feet": [
+        [
+          71.72418223828527,
+          -222.66341220611096
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          39.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          14,
+          -230.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-roundhouse-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "roundhouse",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "special",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -94.42487113059643
+      ],
+      "head": [
+        14.726542104562753,
+        -228.743155421581
+      ],
+      "feet": [
+        [
+          -24.999999999999996,
+          -8
+        ],
+        [
+          108.49504862676966,
+          -172.03243112301328
+        ]
+      ],
+      "hands": [
+        [
+          39.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          14,
+          -230.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-low-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "low",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "light",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -51.42487113059643
+      ],
+      "head": [
+        14.726542104562753,
+        -185.743155421581
+      ],
+      "feet": [
+        [
+          152.86753432416893,
+          -28.361230244791827
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          39.267949192431125,
+          -171.15692193816528
+        ],
+        [
+          14,
+          -187.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-knee-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "knee",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "knee",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -94.42487113059643
+      ],
+      "head": [
+        14.726542104562753,
+        -228.743155421581
+      ],
+      "feet": [
+        [
+          56.83395468388315,
+          -73.28293704306185
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          39.267949192431125,
+          -214.15692193816528
+        ],
+        [
+          14,
+          -230.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-block-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "block",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        -9,
+        -79.42487113059643
+      ],
+      "head": [
+        18.45815384750049,
+        -211.59401756228795
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          10.401923788646684,
+          -212.19615242270663
+        ],
+        [
+          1.2679491924311233,
+          -219.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-hurt-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "hurt",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        -8,
+        -86.42487113059643
+      ],
+      "head": [
+        -78.26027659445614,
+        -199.12475995903964
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          69.38664935738561,
+          -208.90918037563782
+        ],
+        [
+          -5,
+          -225.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-juggle-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "juggle",
+      "screen": "fight",
+      "x": 456.3300044686171,
+      "y": 201.1,
+      "hp": 1020,
+      "hook": false,
+      "launched": true,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -122
+      ],
+      "head": [
+        -73.04605329598857,
+        -229.02973332456133
+      ],
+      "feet": [
+        [
+          43,
+          -86
+        ],
+        [
+          5.999999999999998,
+          -92
+        ]
+      ],
+      "hands": [
+        [
+          82.51581514110524,
+          -228.40243487929857
+        ],
+        [
+          -46,
+          -242
+        ]
+      ],
+      "rotation": -1.42
+    },
+    {
+      "file": "shots/titan-down-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "down",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": true,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -122
+      ],
+      "head": [
+        -45.123929169586184,
+        -248.05115469239772
+      ],
+      "feet": [
+        [
+          70,
+          -55
+        ],
+        [
+          -24,
+          -62
+        ]
+      ],
+      "hands": [
+        [
+          103.4516070852953,
+          -228.16379542067267
+        ],
+        [
+          -61,
+          -252
+        ]
+      ],
+      "rotation": -1.5707963267948966
+    },
+    {
+      "file": "shots/titan-win-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "win",
+      "screen": "roundResult",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.42487113059643
+      ],
+      "head": [
+        48.16439000861069,
+        -220.53127468050883
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          68.84331265130406,
+          -304.88189456268003
+        ],
+        [
+          17,
+          -272.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-lose-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "lose",
+      "screen": "roundResult",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -67.42487113059643
+      ],
+      "head": [
+        77.15724232633033,
+        -176.6853575558559
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          73,
+          -202.42487113059644
+        ],
+        [
+          25,
+          -214.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-throw-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "throw",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "action": "throw",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -94.42487113059643
+      ],
+      "head": [
+        72.51340180407442,
+        -215.09285231572093
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          145,
+          -211.42487113059644
+        ],
+        [
+          125,
+          -225.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-ultimate-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "ultimate",
+      "screen": "fight",
+      "x": 676,
+      "y": 0,
+      "hp": 220,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": true,
+      "rigVersion": 10,
+      "hip": [
+        8.969696969696905,
+        -91.87786571537708
+      ],
+      "head": [
+        68.21838713731222,
+        -213.1815619056323
+      ],
+      "feet": [
+        [
+          52,
+          -8
+        ],
+        [
+          -49,
+          -10
+        ]
+      ],
+      "hands": [
+        [
+          133.4545454545451,
+          -236.87786571537708
+        ],
+        [
+          40.969696969696905,
+          -253.87786571537708
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/titan-ultimate-intro-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "ultimate-intro",
+      "screen": "fight",
+      "x": 676,
+      "y": 0,
+      "hp": 220,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": true,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.78934515465689
+      ],
+      "head": [
+        48.065512202015334,
+        -220.93043768334545
+      ],
+      "feet": [
+        [
+          52,
+          -8
+        ],
+        [
+          -49,
+          -10
+        ]
+      ],
+      "hands": [
+        [
+          83,
+          -239.78934515465687
+        ],
+        [
+          32,
+          -256.78934515465687
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-stance-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "stance",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -100.42487113059643
+      ],
+      "head": [
+        40.51587491267854,
+        -229.19248103796056
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          35.401923788646684,
+          -221.19615242270663
+        ],
+        [
+          10.267949192431123,
+          -237.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-idle-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "idle",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -99.4
+      ],
+      "head": [
+        40.7985468717186,
+        -228.08445785443308
+      ],
+      "feet": [
+        [
+          42.00000000000001,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          36.49999999999999,
+          -219
+        ],
+        [
+          10.999999999999996,
+          -235.00000000000003
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-walk-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "walk",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        5.890296893655275,
+        -103.75404582297357
+      ],
+      "head": [
+        46.406171806333816,
+        -232.5216557303377
+      ],
+      "feet": [
+        [
+          67.2441295442369,
+          -22.58816225843978
+        ],
+        [
+          -44.244129544236884,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          41.29222068230196,
+          -224.5253271150838
+        ],
+        [
+          16.1582460860864,
+          -240.52532711508377
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-jab-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "jab",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "light",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -100.42487113059643
+      ],
+      "head": [
+        65.16877474849674,
+        -224.5043411203515
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          171,
+          -251.42487113059644
+        ],
+        [
+          24,
+          -236.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-cross-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "cross",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "heavy",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -100.42487113059643
+      ],
+      "head": [
+        65.16877474849674,
+        -224.5043411203515
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          48.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          161.07750014509253,
+          -246.6764941753737
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-hook-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "hook",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "heavy",
+      "hook": true,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -100.42487113059643
+      ],
+      "head": [
+        65.16877474849674,
+        -224.5043411203515
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          48.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          138,
+          -235.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-uppercut-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "uppercut",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "uppercut",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -108.42487113059643
+      ],
+      "head": [
+        57.189218584056825,
+        -235.56439657699957
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          48.267949192431125,
+          -228.15692193816528
+        ],
+        [
+          86.02157431559968,
+          -325.28202812156593
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-launcher-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "launcher",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "special",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -100.42487113059643
+      ],
+      "head": [
+        6.649378730750177,
+        -235.26458948624645
+      ],
+      "feet": [
+        [
+          73.3455944913684,
+          -227.92993766527738
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          38.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          13.999999999999998,
+          -236.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-roundhouse-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "roundhouse",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "special",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -100.42487113059643
+      ],
+      "head": [
+        6.649378730750177,
+        -235.26458948624645
+      ],
+      "feet": [
+        [
+          -24.999999999999996,
+          -8
+        ],
+        [
+          110.38051812127479,
+          -175.2029227342718
+        ]
+      ],
+      "hands": [
+        [
+          38.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          14,
+          -236.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-low-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "low",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "light",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -57.42487113059643
+      ],
+      "head": [
+        6.649378730750177,
+        -192.2645894862464
+      ],
+      "feet": [
+        [
+          151.78448745337488,
+          -28.68233801896964
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          38.267949192431125,
+          -177.15692193816528
+        ],
+        [
+          13.999999999999998,
+          -193.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-knee-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "knee",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "knee",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        2,
+        -100.42487113059643
+      ],
+      "head": [
+        6.649378730750177,
+        -235.26458948624645
+      ],
+      "feet": [
+        [
+          56.83395468388315,
+          -79.28293704306185
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          38.267949192431125,
+          -220.15692193816528
+        ],
+        [
+          13.999999999999998,
+          -236.15692193816534
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-block-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "block",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        -9,
+        -85.42487113059643
+      ],
+      "head": [
+        10.483352443186282,
+        -219.00268537671107
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          9.401923788646684,
+          -218.19615242270663
+        ],
+        [
+          1.2679491924311233,
+          -225.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-hurt-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "hurt",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        -8,
+        -92.42487113059643
+      ],
+      "head": [
+        -78.26027659445614,
+        -205.12475995903964
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          67.54449828286788,
+          -214.33327449653407
+        ],
+        [
+          -5,
+          -231.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-juggle-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "juggle",
+      "screen": "fight",
+      "x": 456.3300044686171,
+      "y": 201.1,
+      "hp": 886,
+      "hook": false,
+      "launched": true,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -122
+      ],
+      "head": [
+        -73.04605329598857,
+        -229.02973332456133
+      ],
+      "feet": [
+        [
+          43,
+          -86
+        ],
+        [
+          5.999999999999998,
+          -92
+        ]
+      ],
+      "hands": [
+        [
+          80.53988114519242,
+          -228.05608332913556
+        ],
+        [
+          -46,
+          -242
+        ]
+      ],
+      "rotation": -1.42
+    },
+    {
+      "file": "shots/ronin-down-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "down",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": true,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -122
+      ],
+      "head": [
+        -45.123929169586184,
+        -248.05115469239772
+      ],
+      "feet": [
+        [
+          70,
+          -55
+        ],
+        [
+          -24,
+          -62
+        ]
+      ],
+      "hands": [
+        [
+          101.43531711215424,
+          -227.92399864576407
+        ],
+        [
+          -61,
+          -252
+        ]
+      ],
+      "rotation": -1.5707963267948966
+    },
+    {
+      "file": "shots/ronin-win-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "win",
+      "screen": "roundResult",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -100.42487113059643
+      ],
+      "head": [
+        40.51587491267854,
+        -229.19248103796056
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          68.67408393615872,
+          -312.4740423037726
+        ],
+        [
+          17,
+          -278.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-lose-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "lose",
+      "screen": "roundResult",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -73.42487113059643
+      ],
+      "head": [
+        70.46670443410281,
+        -187.1154050526656
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          73,
+          -208.42487113059644
+        ],
+        [
+          25,
+          -220.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-throw-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "throw",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 950,
+      "action": "throw",
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        12,
+        -100.42487113059643
+      ],
+      "head": [
+        65.16877474849674,
+        -224.5043411203515
+      ],
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          -19,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          145,
+          -217.42487113059644
+        ],
+        [
+          125,
+          -231.42487113059644
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-ultimate-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "ultimate",
+      "screen": "fight",
+      "x": 684,
+      "y": 0,
+      "hp": 190,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": true,
+      "rigVersion": 10,
+      "hip": [
+        7.878787878787813,
+        -88.67786571537697
+      ],
+      "head": [
+        58.30037277080081,
+        -213.88146912190305
+      ],
+      "feet": [
+        [
+          52,
+          -8
+        ],
+        [
+          -49,
+          -10
+        ]
+      ],
+      "hands": [
+        [
+          127.31818181818146,
+          -225.24453238204353
+        ],
+        [
+          35.27878787878776,
+          -244.92786571537692
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/ronin-ultimate-intro-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "ronin",
+      "kind": "ultimate-intro",
+      "screen": "fight",
+      "x": 684,
+      "y": 0,
+      "hp": 190,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": true,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -100.78934515465689
+      ],
+      "head": [
+        40.41509494259935,
+        -229.58565250992984
+      ],
+      "feet": [
+        [
+          52,
+          -8
+        ],
+        [
+          -49,
+          -10
+        ]
+      ],
+      "hands": [
+        [
+          83,
+          -245.78934515465687
+        ],
+        [
+          32,
+          -262.78934515465687
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/arena-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "id": "titan",
+      "kind": "stance",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.42487113059643
+      ],
+      "head": [
+        48.16439000861069,
+        -220.53127468050883
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          36.401923788646684,
+          -215.19615242270663
+        ],
+        [
+          10.267949192431121,
+          -231.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/touch-390-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 390,
+      "touch": true,
+      "id": "titan",
+      "kind": "stance",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.42487113059643
+      ],
+      "head": [
+        48.16439000861069,
+        -220.53127468050883
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          36.401923788646684,
+          -215.19615242270663
+        ],
+        [
+          10.267949192431121,
+          -231.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/touch-512-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 512,
+      "touch": true,
+      "id": "titan",
+      "kind": "stance",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.42487113059643
+      ],
+      "head": [
+        48.16439000861069,
+        -220.53127468050883
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          36.401923788646684,
+          -215.19615242270663
+        ],
+        [
+          10.267949192431121,
+          -231.19615242270663
+        ]
+      ],
+      "rotation": 0
+    },
+    {
+      "file": "shots/touch-1024-v10.png",
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "width": 1024,
+      "touch": true,
+      "id": "titan",
+      "kind": "stance",
+      "screen": "fight",
+      "x": 460,
+      "y": 0,
+      "hp": 1100,
+      "hook": false,
+      "launched": false,
+      "down": false,
+      "critical": false,
+      "rigVersion": 10,
+      "hip": [
+        0,
+        -94.42487113059643
+      ],
+      "head": [
+        48.16439000861069,
+        -220.53127468050883
+      ],
+      "feet": [
+        [
+          48,
+          -8
+        ],
+        [
+          -22,
+          -8
+        ]
+      ],
+      "hands": [
+        [
+          36.401923788646684,
+          -215.19615242270663
+        ],
+        [
+          10.267949192431121,
+          -231.19615242270663
+        ]
+      ],
+      "rotation": 0
+    }
+  ],
+  "poses": [
+    "stance",
+    "idle",
+    "walk",
+    "jab",
+    "cross",
+    "hook",
+    "uppercut",
+    "launcher",
+    "roundhouse",
+    "low",
+    "knee",
+    "block",
+    "hurt",
+    "juggle",
+    "down",
+    "win",
+    "lose",
+    "throw",
+    "ultimate",
+    "ultimate-intro"
+  ],
+  "kind": "staged pose atlas rendered by actual v10 rig; not human play"
+}

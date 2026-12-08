@@ -375,107 +375,165 @@
   // Fixed-length two-bone limbs: reach is capped before solving the elbow/knee.
   function jointChain(root,target,upper,lower,bend=1) {
     let dx=target[0]-root[0],dy=target[1]-root[1],d=Math.hypot(dx,dy)||.001;
-    const reach=clamp(d,Math.abs(upper-lower)+1,upper+lower-.7);
+    const reach=clamp(d,Math.abs(upper-lower)+1,upper+lower-5);
     dx/=d;dy/=d;const end=[root[0]+dx*reach,root[1]+dy*reach];
     const along=(upper*upper-lower*lower+reach*reach)/(2*reach),h=Math.sqrt(Math.max(0,upper*upper-along*along));
     return [root,[root[0]+dx*along-dy*h*bend,root[1]+dy*along+dx*h*bend],end];
   }
   const easePose=x=>{x=clamp(x,0,1);return x*x*(3-2*x);};
+  // V10 articulated rig. All points are in facing-local floor coordinates; the
+  // controller alone owns world translation. Hip yaw and chest yaw are separate
+  // channels, with three curved spine segments between them.
   function fighterPose(f) {
-    const a=f.action,af=a?.ageF||0,wind=a&&af<a.startup?easePose(af/a.startup):0;
-    // Heavy contacts keep their endpoint for two extra recovery frames, within v8 timing.
+    const a=f.action,af=a?.ageF||0,t=game.simTime||0,titan=f.id==='titan';
+    const wind=a?easePose(af/Math.max(1,a.startup))*(af<a.startup+a.active?1:1-easePose((af-a.startup-a.active)/Math.max(1,a.recovery))):0;
     const hold=a&&a.limb!==1?2:0;
     const ext=a?(af<a.startup?0:af<a.startup+a.active+hold?easePose((af-a.startup+1)/2):1-easePose((af-a.startup-a.active-hold)/Math.max(1,a.recovery-hold))):0;
     const crouch=f.crouchBlend??(f.crouch?1:0),guard=f.guardBlend??(f.blocking?1:0);
-    const gait=f.moving?Math.sin(f.walkPhase||0):0;
-    const bodyY=crouch*83+(f.jumpPrep?14:0)+(f.landing||0)/.12*13+(a?.uppercut?wind*(1-ext)*28:0);
-    const pose={bodyY,lean:f.stun?-.16:f.blocking?-.06:a?.limb===2?.10*ext:a?.limb===4?-.16*ext:0,
-      hands:[[80-guard*13,-278-guard*13],[42-guard*7,-305-guard*7]],feet:[[-60+gait*27,-7-Math.max(0,-gait)*28],[62-gait*27,-7-Math.max(0,gait)*28]],ext,wind};
-    if(f.stun>0&&!f.launched&&!f.down){const age=Math.max(0,game.simTime-(f.hurtAt??game.simTime)),recoil=Math.max(0,1-age/(f.hurtHeavy?.28:.18));pose.lean=-(f.hurtHeavy?.28:.17)*recoil;pose.hands=pose.hands.map(([x,y],i)=>[x+(i?-35:24)*recoil,y+42*recoil]);}
-    if(f.crumpleUntil>game.simTime&&!f.launched&&!f.down){const c=Math.sin(clamp((game.simTime-(f.hurtAt||game.simTime))/.37,0,1)*Math.PI);pose.bodyY+=46*c;pose.lean=.42*c;pose.hands=[[80,-226],[36,-244]];}
-    if(f.y>0){pose.feet=[[-46,-36],[49,-67]];}
-    if(f.superMove){const m=f.superMove,q=m.age,last=m.next.filter(at=>at<=q).at(-1)??-.5,next=m.next.find(at=>at>q)??m.duration;const impact=Math.max(0,1-(q-last)/.22),anticipation=Math.max(0,1-(next-q)/.20);pose.hands=[[80+70*impact,-278+55*anticipation-28*impact],[18+100*impact,-294+55*anticipation]];pose.lean=.15*impact-.08*anticipation;}
-    if(f.launched){pose.hands=[[-82,-230],[84,-215]];pose.feet=[[-100,-46],[72,-105]];}
-    if(f.down){pose.hands=[[-90,-249],[88,-222]];pose.feet=[[-68,-6],[75,-18]];}
+    const phase=f.walkPhase||0,gait=f.moving?Math.sin(phase):0;
+    const breath=Math.sin(t*TAU/2.4+(f.index||0)*.9);
+    const pose={bodyY:(titan?40:34)+crouch*43+(f.jumpPrep?18:0)+(f.landing||0)/.12*15,
+      lean:titan?.37:.31,hipYaw:-.48,chestYaw:.82,curve:0,headTurn:0,rotation:0,
+      shift:0,ext,wind,breath,hands:titan?[[39,-250],[12,-266]]:[[38,-250],[12,-266]],
+      feet:titan?[[48,-8],[-22,-8]]:[[42,-8],[-19,-8]],chamber:0};
+    // A low, staggered guard keeps both knees loaded. Breathing is visible in
+    // the chest and fists over a complete idle loop without lifting planted feet.
+    pose.bodyY+=breath*2.8;pose.headTurn=breath*.035;
+    pose.hands=pose.hands.map(([x,y],i)=>[x+breath*(i?2:3),y+breath*3.2]);
+    pose.bodyY+=guard*15;pose.lean-=guard*.16;pose.shift-=guard*9;
+    pose.hands=pose.hands.map(([x,y],i)=>[x-guard*(i?0:17),y-guard*(i?3:12)]);
+    if(f.moving){
+      // Opposite half-cycles: the lead foot goes first, the rear follows. Each
+      // support half moves backwards relative to the root, each swing lifts.
+      pose.feet=pose.feet.map(([x,y],i)=>{const q=phase+i*Math.PI;return [x+Math.sin(q)*30,y-Math.max(0,Math.cos(q))*27];});
+      pose.bodyY+=8*Math.cos(phase*2);pose.shift+=gait*7;
+      pose.hipYaw+=gait*.10;pose.chestYaw-=gait*.08;
+    }
+    if(f.y>0){pose.feet=[[48,-58],[-26,-72]];pose.bodyY+=8;}
     if(a){
-      if(a.kind==='throw'||a.kind==='command'){pose.hands=[[mix(80,135,ext),mix(-278,-238,ext)],[mix(42,109,ext),mix(-305,-250,ext)]];pose.lean=.15*ext;}
-      if(a.limb===1)pose.hands[0]=[mix(80-12*wind,157,ext),mix(-278,-283,ext)];
-      if(a.limb===2)pose.hands[1]=a.uppercut?[mix(42,-2,wind*(1-ext))+75*ext,mix(-305,-202,wind*(1-ext))-125*ext]:[mix(42-35*wind,148,ext),mix(-305,-277,ext)];
-      const target=game.fighters[1-f.index];
-      if(a.airString&&target?.launched&&(a.limb===1||a.limb===2)){const i=a.limb===1?0:1;pose.hands[i]=[mix(pose.hands[i][0],(target.x-f.x)*f.facing/ FIGHTERS[f.id].scale,ext),mix(pose.hands[i][1],-target.y-145+(f.y||0),ext)];}
-      if(a.limb===3||a.limb===4){const i=a.limb===3?0:1;
-        pose.feet[i]=a.knee?[mix(-60,61,Math.max(wind*.8,ext)),mix(-7,-148,Math.max(wind*.8,ext))]:a.low?[mix(-60,158,ext),-10-17*ext]:a.limb===3?[mix(-60,94,ext),mix(-7,-292,ext)]:[mix(62,190,ext),mix(-7,-174,ext)-70*wind*(1-ext)];
+      const load=wind*(1-ext),turn=(a.limb===2||a.limb===4?1:-1);
+      const guardHands=titan?[[39,-250],[12,-266]]:[[38,-250],[12,-266]];
+      pose.hands=pose.hands.map((pt,i)=>pt.map((n,j)=>mix(n,guardHands[i][j]+(j===0?(i?0:breath*2):breath*2),ext)));
+      // The pelvis begins loading before the chest; extension follows on the
+      // existing contact frames, so the combat simulation is unchanged.
+      pose.hipYaw+=turn*(.36*wind-.68*ext);pose.chestYaw-=turn*(.25*easePose((af-1)/Math.max(1,a.startup))*wind-.60*ext);
+      pose.shift+=12*ext-7*load;pose.lean+=.10*ext-.09*load;
+      if(a.kind==='throw'||a.kind==='command'||a.kind==='lasso'){
+        pose.hands=[[mix(83,133,ext),mix(-276,-249,ext)],[mix(32,113,ext),mix(-292,-263,ext)]];pose.bodyY+=12*load;
       }
-      if(a.kind==='dash'){pose.lean=(a.direction||1)*.15;pose.feet=[[-80,-8],[57,-32*Math.sin(af/14*Math.PI)]];}
-      if(a.fromPose&&af<2){const w=easePose(af/2);for(const k of ['hands','feet'])pose[k]=pose[k].map((pt,i)=>pt.map((n,j)=>mix(a.fromPose[k][i][j],n,w)));pose.bodyY=mix(a.fromPose.bodyY,pose.bodyY,w);pose.lean=mix(a.fromPose.lean,pose.lean,w);}
+      if(a.limb===1)pose.hands[0]=[mix(83-10*load,159,ext),mix(-276,-283,ext)];
+      if(a.limb===2){
+        const hook=a.chain===3||a.hook;
+        pose.hands[1]=a.uppercut?[mix(32,17,load)+65*ext,mix(-292,-214,load)-118*ext]:hook?[mix(32,126,ext),mix(-292,-267,ext)]:[mix(32-27*load,151,ext),mix(-292,-279,ext)];
+        if(a.uppercut){pose.bodyY+=32*load-8*ext;pose.curve=.13*load-.09*ext;}
+      }
+      if(a.limb===3||a.limb===4){
+        const i=a.limb===3?0:1,base=pose.feet[i],ch=easePose(af/Math.max(1,a.startup*.65))*(af<a.startup+a.active?1:1-easePose((af-a.startup-a.active)/Math.max(1,a.recovery)));
+        pose.chamber=ch*(1-ext);pose.bodyY+=9*load;pose.shift-=10*ext;
+        const folded=a.low?[26,-65]:a.knee?[46,-127]:[32,-137];
+        const strike=a.knee?[64,-137]:a.low?[155,-28]:a.limb===3?[95,-275]:[164,-210];
+        pose.feet[i]=[mix(mix(base[0],folded[0],ch),strike[0],ext),mix(mix(base[1],folded[1],ch),strike[1],ext)];
+        // The supporting leg loads under the pelvis, never locks upright.
+        pose.feet[1-i]=[mix(pose.feet[1-i][0],-25,ext),-8];
+        pose.lean-=.30*ext;pose.curve=-.10*ext;
+      }
+      if(a.kind==='dash'){
+        const q=af/14*Math.PI*2,back=(a.direction||1)<0;
+        pose.bodyY+=12+10*Math.cos(q);pose.shift+=(back?-8:14);pose.lean+=back?-.13:.20;
+        pose.feet=[[50+Math.sin(q)*20,-8-Math.max(0,Math.sin(q))*19],[-46-Math.sin(q)*16,-8-Math.max(0,-Math.sin(q))*15]];
+        pose.hipYaw-=Math.sin(q)*.12;pose.chestYaw+=Math.sin(q)*.10;
+      }
+      if(af>=a.startup+a.active){const recovery=easePose((af-a.startup-a.active)/Math.max(1,a.recovery));const guardHands=titan?[[39,-250],[12,-266]]:[[38,-250],[12,-266]];pose.hands=pose.hands.map((pt,i)=>pt.map((n,j)=>mix(n,guardHands[i][j]+(j===0?(i?0:breath*2):breath*2),recovery)));}
+      if(a.fromPose&&af<2){const w=easePose(af/2);for(const k of ['hands','feet'])pose[k]=pose[k].map((pt,i)=>pt.map((n,j)=>mix(a.fromPose[k][i][j],n,w)));for(const k of ['bodyY','lean','hipYaw','chestYaw','curve','shift'])if(Number.isFinite(a.fromPose[k]))pose[k]=mix(a.fromPose[k],pose[k],w);}
     }
-    return pose;
+    if(f.superMove){
+      const m=f.superMove,q=m.age,last=m.next.filter(at=>at<=q).at(-1)??-.5,next=m.next.find(at=>at>q)??m.duration;
+      const hit=Math.max(0,1-(q-last)/.22),load=Math.max(0,1-(next-q)/.20);
+      pose.bodyY+=24*load;pose.shift+=16*hit;pose.lean+=.15*hit-.13*load;
+      pose.hipYaw=-.40+.75*hit;pose.chestYaw=.52-.72*hit;pose.curve=.18*load;
+      pose.hands=[[mix(83,157,hit),-277+22*load],[32-12*load,-294+15*load]];
+      // Intro and every impact use the same loaded, staggered base as combat.
+      pose.feet=[[52,-8],[-49,-10]];
+    }
+    if(f.stun>0&&!f.launched&&!f.down){
+      const age=Math.max(0,t-(f.hurtAt??t)),r=Math.max(0,1-age/(f.hurtHeavy?.28:.18));
+      pose.lean=-.22*r;pose.curve=-.42*r;pose.headTurn=-.25*r;pose.shift=-8*r;
+      pose.hands=[[90,-259],[3,-271]];pose.bodyY+=8*r;
+    }
+    if(f.crumpleUntil>t&&!f.launched&&!f.down){const c=Math.sin(clamp((t-(f.hurtAt||t))/.37,0,1)*Math.PI);pose.bodyY+=36*c;pose.lean=.32*c;pose.curve=.44*c;pose.headTurn=.30*c;pose.hands=[[83,-235],[27,-252]];}
+    if(f.launched){
+      pose.rotation=-1.2-Math.min(4,f.juggleHits||0)*.22;pose.bodyY=10;pose.lean=-.17;pose.curve=-.49;pose.headTurn=-.52;
+      pose.feet=[[43,-86],[6,-92]];pose.hands=[[100,-242],[-46,-252]];
+    }
+    if(f.down){pose.rotation=-Math.PI/2;pose.bodyY=10;pose.lean=-.12;pose.curve=-.27;pose.headTurn=-.2;pose.feet=[[70,-55],[-24,-62]];pose.hands=[[110,-239],[-61,-262]];}
+    if(game.screen==='roundResult'&&!f.down&&!f.launched){
+      if(f.index===game.lastRoundWinner){pose.hands=[[69,-347],[17,-310]];pose.chestYaw=.37;}
+      else {pose.bodyY+=27;pose.curve=.30;pose.headTurn=.20;pose.hands=[[73,-267],[25,-279]];}
+    }
+    return solveFighterRig(f,pose);
   }
+  function solveFighterRig(f,pose){
+    const titan=f.id==='titan',hip=[pose.shift,-132+pose.bodyY],yaw=pose.hipYaw;
+    const hips=[[hip[0]+13*Math.cos(yaw),hip[1]+2*Math.sin(yaw)],[hip[0]-13*Math.cos(yaw),hip[1]-2*Math.sin(yaw)]];
+    const spine=[hip];let angle=pose.lean;
+    for(const length of [39,42,31]){angle+=pose.curve/3;const last=spine.at(-1);spine.push([last[0]+Math.sin(angle)*length,last[1]-Math.cos(angle)*length]);}
+    const chest=spine[2],neck=spine[3],spread=(titan?26:23)*Math.cos(pose.chestYaw);
+    const shoulders=[[neck[0]+spread,neck[1]+10+8*Math.sin(pose.chestYaw)],[neck[0]-spread*.72,neck[1]+7-8*Math.sin(pose.chestYaw)]];
+    const legs=[],arms=[];
+    for(let i=0;i<2;i++){
+      // Both knees share the facing-forward pole. The old rig used opposite
+      // poles and projected a frontal V. Here the pelvis is staggered in depth.
+      const foot=pose.feet[i],dx=foot[0]-hips[i][0],dy=foot[1]-hips[i][1],d=Math.hypot(dx,dy)||1,reach=clamp(d,2,140),along=(86*86-85*85+reach*reach)/(2*reach),h=Math.sqrt(Math.max(0,86*86-along*along)),ux=dx/d,uy=dy/d;
+      const chain=[hips[i],[hips[i][0]+ux*along+uy*h,hips[i][1]+uy*along-ux*h],[hips[i][0]+ux*reach,hips[i][1]+uy*reach]];legs.push(chain);
+      if(f.action?.knee&&i===0){const w=Math.max(.58,pose.wind*.85,pose.ext),r=hips[i],k=[r[0]+mix(30,60,w),r[1]-Math.sqrt(86*86-mix(30,60,w)**2)];legs[i]=[r,k,[k[0]-18,k[1]+Math.sqrt(85*85-18*18)]];}
+      const target=[pose.hands[i][0]+pose.shift,pose.hands[i][1]+pose.bodyY];
+      const chainArm=jointChain(shoulders[i],target,63,61,1);arms.push(chainArm);
+    }
+    const head=[neck[0]+Math.sin(angle+pose.headTurn)*23,neck[1]-Math.cos(angle+pose.headTurn)*23];
+    return {...pose,hips,spine,shoulders,legs,arms,head,headAngle:angle+pose.headTurn,hands:arms.map(c=>c[2]),feet:legs.map(c=>c[2]),rigVersion:10};
+  }
+  // Draw from the solved skeleton, in depth order. Clothing follows the curved
+  // spine instead of rotating a single frontal cutout about its waist.
   function paintCharacter(f,idx,t,mini=false) {
-    const titan=f.id==='titan',spec=FIGHTERS[f.id],pal=f.palette||skinPalette(f.id),s=(mini?.48:1)*spec.scale,face=f.facing;
-    const a=f.action,pose=fighterPose(f),kind=game.screen==='roundResult'?(f.index===game.lastRoundWinner?'win':'lose'):f.down?'down':f.launched?'launched':f.superMove?'super':a?.kind||(f.stun>0?'hurt':f.blocking?'block':'idle');
-    const attacking=!!a,ext=pose.ext,wind=pose.wind,swing=ext,p=0;
+    const titan=f.id==='titan',spec=FIGHTERS[f.id],pal=f.palette||skinPalette(f.id),s=(mini?.48:1)*spec.scale;
+    const pose=fighterPose(f),a=f.action,kind=f.superMove?'super':f.stun?'hurt':a?.kind||'idle';
     const ink='#22243a',skin=titan?'#efb07e':'#efb485',shade=titan?'#ce805e':'#ce8566',light='#ffe0ac';
-    const poly=(pts,fill,stroke=ink,lw=4)=>{ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.fillStyle=fill;ctx.fill();if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw;ctx.stroke();}};
+    const poly=(pts,fill,stroke=ink,lw=3)=>{ctx.beginPath();pts.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.fillStyle=fill;ctx.fill();if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw;ctx.stroke();}};
     const line=(x,y,xx,yy,c=ink,w=3)=>{ctx.strokeStyle=c;ctx.lineWidth=w;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(xx,yy);ctx.stroke();};
-    const oval=(x,y,rx,ry,fill,stroke=ink,lw=4)=>{ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,TAU);ctx.fillStyle=fill;ctx.fill();if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw;ctx.stroke();}};
-    const shape=(d,fill,stroke=ink,lw=4)=>{const path=characterPaths.get(d)||new Path2D(d);if(characterPaths.size<600)characterPaths.set(d,path);ctx.fillStyle=fill;ctx.fill(path);if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw;ctx.stroke(path);}};
-    const bowl=(x,y,k=1)=>{ctx.save();ctx.translate(x,y);ctx.scale(k,k);oval(0,0,12,4,'#f6d792',ink,1);shape('M-12 0 Q-9 14 0 14 Q10 12 12 0Z','#f8e3b4',ink,1);line(-8,6,8,6,'#dd5749',2);for(let j=0;j<3;j++)line(-5+j*4,-1,-2+j*4,-10,'#ffe29a',1);line(4,-7,12,-16,'#f7dda1',1);ctx.restore();};
+    const oval=(x,y,rx,ry,fill,stroke=ink,lw=3)=>{ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,TAU);ctx.fillStyle=fill;ctx.fill();if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw;ctx.stroke();}};
+    const shape=(d,fill,stroke=ink,lw=3)=>{const path=characterPaths.get(d)||new Path2D(d);if(characterPaths.size<600)characterPaths.set(d,path);ctx.fillStyle=fill;ctx.fill(path);if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=lw;ctx.stroke(path);}};
     const taco=(x,y,k)=>{ctx.save();ctx.translate(x,y);ctx.scale(k,k);poly([[-14,0],[-9,-12],[0,-17],[11,-11],[16,0]],'#ffd361',ink,2);poly([[-12,-1],[-8,-7],[-3,-4],[2,-9],[7,-5],[12,-2]],'#65ab52',null);oval(-5,-4,3,2,'#ed5f49',null);oval(5,-3,3,2,'#ed5f49',null);ctx.restore();};
-
-    const limb=(points,color,width)=>{for(const [c,w] of [[ink,width+6],[color,width]]){ctx.strokeStyle=c;ctx.lineWidth=w;ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke();}};
-    ctx.save();ctx.translate(f.x,FLOOR-(f.y||0));ctx.scale(face*s,s);ctx.lineJoin='round';ctx.lineCap='round';
-    if(!mini){ctx.save();ctx.globalAlpha=.24;oval(0,(f.y||0)/s+5,titan?76:67,10,'#241e3a',null);ctx.restore();}
+    const bowl=(x,y,k)=>{ctx.save();ctx.translate(x,y);ctx.scale(k,k);oval(0,0,12,4,'#f6d792',ink,1);shape('M-12 0 Q-9 14 0 14 Q10 12 12 0Z','#f8e3b4',ink,1);line(-8,6,8,6,'#dd5749',2);for(let j=0;j<3;j++)line(-5+j*4,-1,-2+j*4,-10,'#ffe29a',1);ctx.restore();};
+    // Tapered anatomical segments preserve a knee and elbow silhouette; no
+    // rounded polyline capsules or straight two-segment sticks.
+    const segment=(u,v,w0,w1,color)=>{const dx=v[0]-u[0],dy=v[1]-u[1],d=Math.hypot(dx,dy)||1,nx=-dy/d,ny=dx/d;
+      poly([[u[0]+nx*w0,u[1]+ny*w0],[v[0]+nx*w1,v[1]+ny*w1],[v[0]-nx*w1,v[1]-ny*w1],[u[0]-nx*w0,u[1]-ny*w0]],color,ink,3);
+      line(u[0]+nx*w0*.4,u[1]+ny*w0*.4,v[0]+nx*w1*.4,v[1]+ny*w1*.4,titan?'#fff0cf':pal.light,1.5);
+    };
+    const trouser=titan?'#e9ddc4':'#30495e',coat=titan?(pal.skin?pal.main:'#fff0d5'):pal.main;
+    ctx.save();ctx.translate(f.x,FLOOR-(f.y||0));ctx.scale(f.facing*s,s);ctx.lineJoin='round';ctx.lineCap='round';
+    if(!mini){ctx.save();ctx.globalAlpha=.24;oval(0,(f.y||0)/s+5,titan?69:60,10,'#241e3a',null);ctx.restore();}
     if(f.superMove||game.simTime<(f.heatUntil||0))drawAura(f,t,spec);
-    if(f.launched){ctx.translate(0,-165);ctx.rotate(-1.15-(f.juggleHits||0)*.18);ctx.translate(0,165);}
-    if(f.down){ctx.translate(0,-24-Math.max(0,1-(game.simTime-f.landAt)/.065)*8);ctx.rotate(-Math.PI/2);ctx.translate(0,155);}
-    if(kind==='lose'){pose.bodyY+=24;pose.lean=.12;}
-    // Breathing moves chest and shoulders only; planted soles never bob.
-    const breath=!a&&!f.moving&&!f.y?Math.sin(t*TAU/.9+idx)*1.5:0;
-    const hipY=-163+pose.bodyY,shoulderY=-272+pose.bodyY+breath;
-    const legColor=titan?'#eee2c9':'#31495c',armColor=titan?(pal.skin?pal.main:'#fff0ce'):pal.main;
-    const legs=[];
-    for(let i=0;i<2;i++){
-      const root=[i?24:-24,hipY],target=pose.feet[i];
-      let chain=jointChain(root,target,86,85,i? -1:1);
-      if(a?.knee&&i===0){const angle=mix(-.43,.70,Math.max(wind*.7,ext)),k=[root[0]+Math.sin(angle)*86,root[1]-Math.cos(angle)*86];chain=[root,k,[k[0]-12,k[1]+Math.sqrt(85*85-12*12)]];}
-      legs.push(chain);limb(chain,legColor,titan?28:23);
-      line(chain[0][0],chain[0][1],chain[1][0],chain[1][1],titan?'#c2b5a7':'#607b8a',3);
-      const foot=chain[2];ctx.save();ctx.translate(...foot);if((a?.limb===4&&i===1)||(a?.launcher&&i===0))ctx.rotate(-.35*ext);
-      poly([[-17,-9],[9,-11],[25,-2],[24,8],[-18,8]],titan?'#83533b':'#465d74');line(-17,8,24,8,'#e8d6b8',4);line(-6,-5,8,-2,'#f9e2ad',2);ctx.restore();
-    }
-    // Torso rotates around the hips as one connected mass.
-    ctx.save();ctx.translate(0,hipY);ctx.rotate(pose.lean);ctx.translate(0,163);
-    const hands=[],armChains=[];
-    for(let i=0;i<2;i++){
-      const root=[i?mix(-36,24,a?.limb===2?ext:0):39,-272+breath],target=[pose.hands[i][0],pose.hands[i][1]+breath];
-      if(f.superMove){const q=f.superMove.age;target[0]+=Math.sin(q*9+i)*34;target[1]-=Math.max(0,Math.sin(q*9))*23;}
-      if(kind==='win'){target[0]=i?-50:65;target[1]=i?-358:-350;}if(kind==='lose'){target[0]=i?-50:60;target[1]=-187;}
-      const chain=jointChain(root,target,63,61,1);armChains.push(chain);hands.push(chain[2]);
-    }
-    limb(armChains[1],armColor,titan?27:21);limb(armChains[1].slice(1),skin,titan?23:17);oval(...hands[1],titan?13:11,titan?15:13,skin);
-    ctx.save();ctx.translate(0,-43+breath);ctx.scale(titan?.76:.79,1.10);
-    // Jacket: broad shoulders and an asymmetric cel shadow, never a stick torso.
-    const bw=titan?65:53;
-    shape(titan?'M-49-219 Q-75-222-79-197 Q-78-180-69-167 Q-87-141-60-120 Q-6-99 51-121 Q82-135 69-159 Q63-179 74-196 Q76-217 49-222 Q1-234-49-219Z':'M-38-220 Q-62-215-57-191 Q-53-176-45-162 L-37-99 Q0-83 40-99 L44-158 Q59-181 57-198 Q53-218 31-222Z',titan?(pal.skin?pal.main:'#fff1dd'):pal.main,ink,5);
-    poly([[bw-27,-208],[bw-3,-192],[bw+2,-140],[bw-11,-96],[bw-33,-96],[bw-17,-154]],titan?(pal.skin?pal.dark:'#c8bfae'):pal.dark,null);
-    poly([[-bw+16,-206],[-bw+4,-190],[-bw+16,-153],[-bw+26,-159]],titan?'#fff8e0':pal.light,null);
-    if(titan){shape('M-58-176 Q-40-145-3-143 Q37-140 57-162 Q56-128 36-123 Q-13-113-48-130Z',pal.skin?pal.light:'#fff9e8',null);shape('M-57-151 Q-22-124 38-133 L46-121 Q-4-106-52-123Z',pal.skin?pal.dark:'#bbb2a3',null);line(-54,-181,-44,-169,'#a99a8b',2);line(42,-182,50,-171,'#a99a8b',2);poly([[-35,-216],[-5,-194],[20,-215],[28,-183],[-8,-170],[-43,-193]],'#f6dfb5');for(const [xx,yy] of [[-16,-171],[-12,-149],[-8,-127],[25,-174],[29,-151]])oval(xx,yy,3,3,'#454255',null);line(-48,-163,-42,-132,'#9c8d87',2);}
-    else {poly([[-27,-215],[0,-183],[28,-214],[19,-169],[-3,-158]],'#27364d');line(-24,-196,-4,-177,'#ffd6a6',3);line(24,-196,4,-177,'#ffd6a6',3);for(let j=0;j<3;j++){oval(-31+j*20,-160+j%2*8,8,4,'#ffe0aa',null);line(-35+j*20,-165+j%2*8,-29+j*20,-176+j%2*8,'#ffe0aa',2);}}
-    for(const [x,y] of (titan?[[-53,-186],[-47,-174],[48,-155]]:[[-34,-192],[-31,-180],[30,-153]])){line(x,y,x+7,y+8,titan?'#b8aa99':pal.dark,2);}
-    // Apron, tied waist and embroidered food insignia.
-    shape(titan?'M-51-123 Q0-107 49-124 L55-76 Q5-52-56-77Z':'M-29-191 L27-191 L34-140 Q33-100 61-66 Q15-42-42-67 Q-24-107-31-139Z',titan?'#d84533':'#192a36',ink,4);
-    if(!titan)poly([[14,-185],[26,-185],[29,-91],[9,-91]],'#17243a',null);
-    if(titan){shape('M-46-113 Q-29-91-6-80 L-49-80Z','#a52d32',null);shape('M36-114 Q30-88 3-63 L48-79Z','#a52d32',null);line(-34,-119,-20,-102,'#f48954',2);line(32,-120,21,-102,'#f48954',2);}else{shape('M-30-115 Q-16-92 3-91 L-33-93Z','#101e28',null);line(27,-131,14,-101,'#52707a',2);}
-    if(titan){line(-43,-109,-47,-83,'#ffb36a',2);line(-40,-80,42,-79,'#ffbe6d',2);}else{line(-25,-182,-35,-97,'#93c9c2',3);line(-33,-104,31,-104,'#7899a5',2);}
-    if(titan){shape('M-25-108 L27-108 L24-83 Q0-73-23-84Z','#c93632',ink,2);taco(0,-89,1.25);}else {oval(0,-146,19,6,'#ffe2ad',null);poly([[-19,-146],[-12,-129],[11,-129],[20,-146]],'#f1d5ab',ink,2);for(let j=0;j<3;j++){line(-10+j*8,-145,-3+j*7,-155,'#eeb55b',2);}line(3,-153,17,-168,'#f5dbad',2);}
-    shape(titan?'M-54-127 Q-1-110 51-127 L49-116 Q-2-101-52-116Z':'M-40-119 Q0-109 44-121 L43-110 Q-1-98-39-108Z',titan?'#ad3030':'#183347',ink,2);poly([[-bw+17,-112],[-bw-23,-96],[-bw-12,-79],[-bw+28,-108]],titan?'#e64a3d':'#244d65',ink,2);
-
-    ctx.restore();
-    if(a?.knee){ctx.save();ctx.translate(0,-hipY);ctx.translate(0,-163);limb(legs[0],legColor,titan?28:23);const foot=legs[0][2];poly([[foot[0]-17,foot[1]-9],[foot[0]+22,foot[1]-7],[foot[0]+24,foot[1]+8],[foot[0]-17,foot[1]+8]],titan?'#83533b':'#465d74');ctx.restore();}
-    limb(armChains[0],armColor,titan?28:21);limb(armChains[0].slice(1),skin,titan?24:17);oval(...hands[0],titan?13:11,titan?15:13,skin);line(hands[0][0]-6,hands[0][1]-6,hands[0][0]+6,hands[0][1]-6,light,2);
-    // Retain the illustrated faces, at a seven-head human scale (chef hat excluded).
-    ctx.save();ctx.translate(0,-130+breath);ctx.scale(.69,.69);
+    if(f.down){ctx.translate(0,-35);ctx.rotate(pose.rotation);ctx.translate(0,143);}
+    else if(f.launched){ctx.translate(0,-155);ctx.rotate(pose.rotation);ctx.translate(0,155);}
+    function leg(i){const c=pose.legs[i];segment(c[0],c[1],titan?19:15,12,trouser);oval(...c[1],12,12,trouser);segment(c[1],c[2],12,8,trouser);
+      const foot=c[2];ctx.save();ctx.translate(...foot);if(a?.limb===4&&i===1)ctx.rotate(-pose.ext*.3);if(a?.launcher&&i===0)ctx.rotate(-pose.ext*.65);
+      poly([[-12,-8],[7,-10],[23,-2],[23,7],[-13,7]],titan?'#80513d':'#435d76');line(-12,7,23,7,'#ead8bb',3);line(-1,-5,9,-2,'#f5dfb8',2);ctx.restore();}
+    function arm(i){const c=pose.arms[i];segment(c[0],c[1],titan?16:13,10,coat);oval(...c[1],10,10,skin);segment(c[1],c[2],10,7,skin);ctx.save();ctx.translate(...c[2]);ctx.rotate(Math.atan2(c[2][1]-c[1][1],c[2][0]-c[1][0]));oval(0,0,12,12,skin);oval(3,-1,4,4,light,null);line(-5,5,-1,8,shade,2);ctx.restore();}
+    leg(1);leg(0);arm(1);
+    const spine=pose.spine,widths=titan?[27,29,36,34]:[22,24,29,29],left=[],right=[];
+    for(let i=0;i<spine.length;i++){const prev=spine[Math.max(0,i-1)],next=spine[Math.min(3,i+1)],dx=next[0]-prev[0],dy=next[1]-prev[1],d=Math.hypot(dx,dy)||1,w=widths[i];left.push([spine[i][0]+dy/d*w,spine[i][1]-dx/d*w]);right.push([spine[i][0]-dy/d*w*.76,spine[i][1]+dx/d*w*.76]);}
+    poly([...left,...right.slice().reverse()],coat,ink,4);
+    // The visible side seam changes width with chest yaw, making counter-turn
+    // readable even in silhouette. It bends through the lumbar and chest joints.
+    poly([spine[0],spine[1],spine[2],right[2],right[1],right[0]],titan?'#bdb5a5':pal.dark,null);
+    line(...left[1],...left[2],titan?'#fff9e7':pal.light,3);
+    const hip=spine[0],chest=spine[2];
+    ctx.save();ctx.translate(...hip);ctx.rotate(pose.hipYaw*.30);poly([[-28,-13],[24,-11],[27,22],[-27,23]],titan?'#c63b32':'#183344');line(-25,-7,23,-5,titan?'#ffac6c':'#6aa1af',3);if(titan)taco(0,14,.65);else bowl(0,12,.65);ctx.restore();
+    ctx.save();ctx.translate(...chest);ctx.rotate(pose.lean+pose.curve*.6);poly([[-20,-14],[3,4],[20,-16],[12,11],[-1,19],[-23,0]],titan?'#efdaba':'#223248');
+    if(titan){for(const x of [-10,14])for(const y of [23,43])oval(x,y,2.5,2.5,'#444052',null);}else {line(-14,16,-16,48,'#e6c9a0',2);bowl(0,36,.75);}ctx.restore();
+    // Head and neck are independently oriented at the final spine joint.
+    ctx.save();ctx.translate(...pose.head);ctx.rotate(pose.headAngle);ctx.scale(.69,.69);ctx.translate(8,250);
     // Thick neck, chili scarf, and a face with a real jaw and fighting expression.
     poly([[-18,-235],[20,-234],[25,-209],[-19,-208]],shade,ink,3);
     const faceW=titan?35:28;
@@ -507,17 +565,12 @@
     shape('M-28-252 Q-35-239-29-237 Q-23-237-28-252Z','#d5f9f2','#40778b',1);line(-28,-245,-29,-240,'#ffffff',1);
 
     ctx.restore();
-    const weaponSide=a?.limb===2?1:0;
-    // The hand actually holds the signature weapon, including grip and reflective facets.
-    ctx.save();ctx.translate(hands[weaponSide][0]+6,hands[weaponSide][1]-4);ctx.scale(f.superMove?.critical?.72:.48,f.superMove?.critical?.72:.48);if(f.superMove?.critical){ctx.shadowColor='#ff8c24';ctx.shadowBlur=25;}if(titan&&game.screen==='title')ctx.scale(.60,.72);ctx.rotate(titan?-.5-(kind==='heavy'?1.6*swing:kind==='light'?.8*swing:0):-.7+Math.sin(t*3)*.03-(attacking?.7*swing:0));
-    if(titan){
-      ctx.save();ctx.globalAlpha=.9;for(let j=0;j<6;j++){const x=58+j*10,h=22+Math.sin(t*5+j*1.9)*9;shape(`M${x-9} -12 Q${x-18} -31 ${x-3} ${-42-h} Q${x-1} -28 ${x+8} ${-45-h*.3} Q${x+20} -24 ${x+9} -8Z`,'#ff932d','#f9c24d',1);shape(`M${x-4} -11 Q${x-10} -27 ${x+2} -40 Q${x+1} -22 ${x+5} -9Z`,'#fff1a6',null);}for(let j=0;j<6;j++)line(45+j*15,-48-j%2*13,43+j*16,-55-j%2*16,'#ffd77c',2);ctx.restore();
-      poly([[2,-5],[52,-6],[53,6],[2,5]],'#744b38',ink,3);oval(84,0,39,30,pal.skin?'#d8a32d':'#24242b',ink,5);oval(85,-2,30,22,pal.skin?'#ffe383':'#3b3434',ink,2);poly([[68,-17],[90,-21],[104,-12],[83,-12]],pal.skin?'#fff2ad':'#877764',null);line(63,9,94,17,pal.skin?'#fff0a1':'#a4b7bd',2);}else{line(0,-3,104,-10,'#24293c',6);line(0,-3,104,-10,'#ffe3ab',3);line(3,8,98,4,'#24293c',6);line(3,8,98,4,'#ffd69b',3);if(kind==='idle'||attacking){ctx.strokeStyle='#ffe3a1';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(97,-6);ctx.bezierCurveTo(125,-25,153+Math.sin(t*4)*8,25,114,31);ctx.bezierCurveTo(91,36,76,9,98,4);ctx.stroke();}}
-    ctx.restore();
-
-    ctx.restore();
-    if(a?.limb===4&&ext>.5){ctx.save();ctx.globalAlpha=.22;limb(legs[1].map(([x,y])=>[x-17,y+18]),pal.light,18);ctx.restore();}
-    if(f.action?.kind==='dash'&&a.ageF>=4&&a.ageF<=8){ctx.save();ctx.globalAlpha=.18;for(const dx of [-26,-48])limb(legs[0].map(([x,y])=>[x+dx,y]),pal.light,20);ctx.restore();}
+    arm(0);
+    // The utensils are costume props, not extensions of either guard hand.
+    // Keeping them out of combat restores a readable fist silhouette.
+    if(f.superMove){const hand=pose.arms[a?.limb===2?1:0][2];ctx.save();ctx.translate(hand[0]+3,hand[1]-3);ctx.scale(.28,.28);ctx.rotate(-.65-pose.ext*.55);
+      if(titan){poly([[0,-5],[52,-6],[53,6],[0,5]],'#744b38');oval(82,0,34,25,'#302a2d',ink,5);oval(82,-2,26,17,'#574840',ink,2);line(66,-13,94,-10,'#ad9571',3);for(let j=0;j<4;j++){const x=66+j*12;shape(`M${x-5} -14 Q${x-12} -29 ${x+1} -45 Q${x+3} -27 ${x+9} -15Z`,'#ffb442',null);}}
+      else {line(0,-4,95,-10,'#ffe1a6',5);line(0,7,92,4,'#e1b777',5);}ctx.restore();}
     ctx.restore();
   }
 
@@ -960,6 +1013,8 @@
     if(!f || f.hp<=0 || f.stun>0 || f.superMove||game.fighters.some(x=>x.superMove)) return false;
     if(opts.ex&&f.meter<1)return false;
     const fromPose=fighterPose(f);
+    // Solved fists include the pelvis translation; transition targets are local.
+    fromPose.hands=fromPose.hands.map(([x,y])=>[x-fromPose.shift,y-fromPose.bodyY]);
     if(f.action&&canCancel(f,kind)){f.action=null;f.buffer=null;}
     if(f.action) {
       const total=f.action.startup+f.action.active+f.action.recovery;
@@ -1103,6 +1158,7 @@
     Crowd.react('ko');
     game.fightEnded=true;if(winner===0&&game.roundPerfect[0])game.perfectRounds++;game.wins[winner]++;game.lastRoundWinner=winner;
     if(game.mode!=='training'&&winner===0){rewardCoins(20,'round win');if(game.roundPerfect[0])rewardCoins(30,'perfect round');}
+    const defeated=game.fighters[1-winner];if(defeated.hp<=0){defeated.launched=true;defeated.down=0;defeated.y=Math.max(12,defeated.y);defeated.vy=440;defeated.koTail=true;defeated.koVx=-defeated.facing*220;}
     game.matchWins=game.wins[0];game.roundStart=Infinity;game.fighters.forEach(f=>{f.action=null;f.superMove=null;f.blocking=false;});
     const completed=game.wins[0]>=2||game.wins[1]>=2||game.round>=3;
     if(completed) {
@@ -1370,6 +1426,7 @@
       const a=game.fighters[0],b=game.fighters[1];
       if(a&&b&&Math.abs(a.x-b.x)<180&&Math.abs(a.y-b.y)<92) {const push=(180-Math.abs(a.x-b.x))*.5;a.x=clamp(a.x-Math.sign(b.x-a.x)*push,MIN_X,MAX_X);b.x=clamp(b.x+Math.sign(b.x-a.x)*push,MIN_X,MAX_X);}
     }
+    if(game.screen==='roundResult')for(const f of game.fighters)if(f.koTail&&f.launched){f.vy-=2100*dt;f.y+=f.vy*dt;f.x=clamp(f.x+f.koVx*dt,MIN_X,MAX_X);if(f.y<=0){f.y=0;f.vy=0;f.launched=false;f.down=1;f.landAt=game.simTime;addBurst(f.x,FLOOR,14,['#d9b78c'],180);}}
     if(game.mode==='training'&&game.screen==='fight'){game.timer=Infinity;const dummy=game.fighters[1];if(dummy&&dummy.hp<=0){dummy.hp=dummy.maxHp;dummy.stun=0;} }
     if(game.screen==='fight'&&game.mode!=='training') {
       if(game.simTime>game.roundStart&&game.timer<60&&game.roundPerfect[0]&&game.roundPerfect[1]) { /* perfect state remains latched until round ends */ }

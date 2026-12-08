@@ -1,0 +1,19 @@
+// Bare unmodified build; snapshot frameNumber changes identify engine frames. No screenshots/readback.
+const fs=require('node:fs'),assert=require('node:assert/strict'),crypto=require('node:crypto'),{execFileSync}=require('node:child_process');
+const {chromium}=require('/opt/hatch/skills/spaces/ts-runtime/dist/node_modules/playwright');
+const hash=s=>crypto.createHash('sha256').update(s).digest('hex');
+(async()=>{const b=await chromium.launch({headless:true,executablePath:'/home/hatch/.cache/ms-playwright/chromium-1169/chrome-linux/chrome',args:['--no-sandbox','--disable-dev-shm-usage']}),rows=[],errors=[];
+ try{for(const [width,height,touch]of [[1024,576,false],[512,288,false],[390,219,false],[844,390,true]]){
+ const p=await b.newPage({viewport:{width,height},hasTouch:touch,isMobile:touch});p.on('pageerror',e=>errors.push({width,message:e.message}));
+ await p.addInitScript(()=>localStorage.setItem('ftf_settings',JSON.stringify({quality:'high'})));
+ await p.goto('http://127.0.0.1:8765');const served=await p.request.get('http://127.0.0.1:8765/game.js');assert.equal(hash(await served.body()),hash(fs.readFileSync('game.js')));
+ await p.keyboard.press('t');await p.waitForTimeout(100);await p.keyboard.press('Enter');await p.waitForTimeout(100);await p.keyboard.press('Enter');await p.waitForTimeout(3500);assert.equal((await p.evaluate(()=>__ftf.snapshot())).screen,'fight');
+ // Exercise real guarded locomotion/jabs during an otherwise uninterrupted bare sample.
+ const sample=p.evaluate(()=>new Promise(resolve=>{const times=[],deltas=[],taskTimes=[];let observer;try{observer=new PerformanceObserver(list=>taskTimes.push(...list.getEntries().map(e=>e.duration)));observer.observe({type:'longtask',buffered:false});}catch{}let start,last,lastFrame=-1,callbacks=0,firstFrame;
+ const tick=now=>{callbacks++;start??=now;const s=__ftf.snapshot();if(s.frameNumber!==lastFrame){if(last!==undefined)times.push(now-last);if(lastFrame>=0)deltas.push(s.frameNumber-lastFrame);firstFrame??=s.frameNumber;last=now;lastFrame=s.frameNumber;}
+ if(now-start<8000)requestAnimationFrame(tick);else{observer?.disconnect();times.sort((a,b)=>a-b);const q=n=>times[Math.min(times.length-1,Math.floor(times.length*n))];resolve({samples:times.length,callbacks,gameFrames:lastFrame-firstFrame,frameDeltas:deltas,p50Ms:q(.5),p95Ms:q(.95),p99Ms:q(.99),medianFPS:1000/q(.5),p95FPS:1000/q(.95),p99FPS:1000/q(.99),over2Median:times.filter(t=>t>2*q(.5)).length,maxMs:times.at(-1),longTasks:taskTimes,screen:s.screen,quality:JSON.parse(localStorage.ftf_settings).quality,canvas:[document.querySelector('canvas').width,document.querySelector('canvas').height],devicePixelRatio});}};requestAnimationFrame(tick);}));
+ await p.keyboard.down('d');await p.waitForTimeout(900);await p.keyboard.up('d');await p.keyboard.press('j');await p.waitForTimeout(1100);await p.keyboard.down('a');await p.waitForTimeout(500);await p.keyboard.up('a');await p.keyboard.press('k');const r=await sample;
+ assert.equal(r.screen,'fight');assert(r.samples>=250);assert(r.gameFrames>=r.samples*.98,'sampling engine frames');assert.equal(r.quality,'high');assert(r.medianFPS>=45,JSON.stringify(r));rows.push({width,height,touch,sourceHash:hash(fs.readFileSync('game.js')),host:execFileSync('uptime',{encoding:'utf8'}).trim(),...r});delete rows.at(-1).frameDeltas;console.log(JSON.stringify(rows.at(-1)));await p.close();
+ }assert.deepEqual(errors,[]);fs.writeFileSync('qa/v10-performance-results.json',JSON.stringify({renderer:'Chromium headless Canvas2D; host viewport benchmark only, not physical-phone/device guarantee',measurement:'8s bare high-quality source, actual game frame admissions read through existing snapshot; 3.5s warmup; no image readback, throttle 1x',rows,errors},null,2));console.log('PASS median FPS >=45 in 4 viewports');
+ }finally{await b.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

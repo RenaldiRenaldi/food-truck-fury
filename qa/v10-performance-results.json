@@ -1,0 +1,129 @@
+{
+  "renderer": "Chromium headless Canvas2D; host viewport benchmark only, not physical-phone/device guarantee",
+  "measurement": "8s bare high-quality source, actual game frame admissions read through existing snapshot; 3.5s warmup; no image readback, throttle 1x",
+  "rows": [
+    {
+      "width": 1024,
+      "height": 576,
+      "touch": false,
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "host": "21:31:57 up 53 min,  0 user,  load average: 2.32, 2.63, 2.28",
+      "samples": 392,
+      "callbacks": 393,
+      "gameFrames": 392,
+      "p50Ms": 16.699999999999818,
+      "p95Ms": 49.899999999999636,
+      "p99Ms": 83.39999999999964,
+      "medianFPS": 59.88023952095874,
+      "p95FPS": 20.040080160320787,
+      "p99FPS": 11.990407673860963,
+      "over2Median": 22,
+      "maxMs": 116.69999999999891,
+      "longTasks": [
+        51,
+        54,
+        63,
+        64,
+        73,
+        90,
+        103,
+        89,
+        76,
+        70,
+        52,
+        66,
+        75,
+        62,
+        73
+      ],
+      "screen": "fight",
+      "quality": "high",
+      "canvas": [
+        1280,
+        720
+      ],
+      "devicePixelRatio": 1
+    },
+    {
+      "width": 512,
+      "height": 288,
+      "touch": false,
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "host": "21:32:09 up 53 min,  0 user,  load average: 2.51, 2.66, 2.30",
+      "samples": 481,
+      "callbacks": 482,
+      "gameFrames": 481,
+      "p50Ms": 16.69999999999891,
+      "p95Ms": 16.799999999999272,
+      "p99Ms": 16.800000000000182,
+      "medianFPS": 59.880239520962,
+      "p95FPS": 59.523809523812105,
+      "p99FPS": 59.52380952380888,
+      "over2Median": 0,
+      "maxMs": 16.80000000000109,
+      "longTasks": [],
+      "screen": "fight",
+      "quality": "high",
+      "canvas": [
+        1280,
+        720
+      ],
+      "devicePixelRatio": 1
+    },
+    {
+      "width": 390,
+      "height": 219,
+      "touch": false,
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "host": "21:32:21 up 53 min,  0 user,  load average: 2.35, 2.63, 2.29",
+      "samples": 481,
+      "callbacks": 482,
+      "gameFrames": 481,
+      "p50Ms": 16.699999999999818,
+      "p95Ms": 16.700000000000728,
+      "p99Ms": 16.80000000000109,
+      "medianFPS": 59.88023952095874,
+      "p95FPS": 59.88023952095548,
+      "p99FPS": 59.52380952380566,
+      "over2Median": 0,
+      "maxMs": 16.80000000000109,
+      "longTasks": [],
+      "screen": "fight",
+      "quality": "high",
+      "canvas": [
+        1280,
+        720
+      ],
+      "devicePixelRatio": 1
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+      "host": "21:32:33 up 54 min,  0 user,  load average: 2.59, 2.67, 2.30",
+      "samples": 470,
+      "callbacks": 471,
+      "gameFrames": 470,
+      "p50Ms": 16.699999999999818,
+      "p95Ms": 16.800000000000182,
+      "p99Ms": 33.399999999999636,
+      "medianFPS": 59.88023952095874,
+      "p95FPS": 59.52380952380888,
+      "p99FPS": 29.94011976047937,
+      "over2Median": 1,
+      "maxMs": 66.80000000000018,
+      "longTasks": [
+        74
+      ],
+      "screen": "fight",
+      "quality": "high",
+      "canvas": [
+        1280,
+        720
+      ],
+      "devicePixelRatio": 1
+    }
+  ],
+  "errors": []
+}

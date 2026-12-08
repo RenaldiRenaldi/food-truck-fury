@@ -1,0 +1,106 @@
+{
+  "started": "2026-12-08T21:22:27.858Z",
+  "base": "624853f",
+  "sourceHash": "0ba1cc898a19f1cd24dc8d1b6687eac759b41091264a93bf89e10b325906b3a8",
+  "steps": [
+    {
+      "label": "syntax game.js",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:22:28.046Z"
+    },
+    {
+      "label": "syntax menu-extras.js",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:22:28.163Z"
+    },
+    {
+      "label": "syntax qa/v10-probes.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:22:28.263Z"
+    },
+    {
+      "label": "syntax qa/v10-live.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:22:28.371Z"
+    },
+    {
+      "label": "syntax qa/v10-performance.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:22:28.462Z"
+    },
+    {
+      "label": "syntax qa/v10-runner.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:22:28.633Z"
+    },
+    {
+      "label": "v7 suites (17)",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:31:14.592Z"
+    },
+    {
+      "label": "v8 negative timing gate",
+      "ok": true,
+      "exit": 1,
+      "at": "2026-12-08T21:31:15.920Z"
+    },
+    {
+      "label": "v8 combat (78 probes)",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:31:17.365Z"
+    },
+    {
+      "label": "v9 regression (41 probes)",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:31:24.435Z"
+    },
+    {
+      "label": "v10 rig negative control",
+      "ok": true,
+      "exit": 1,
+      "at": "2026-12-08T21:31:26.751Z"
+    },
+    {
+      "label": "v10 rig probes",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:31:30.700Z"
+    },
+    {
+      "label": "v10 cold real input live",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:31:43.655Z"
+    },
+    {
+      "label": "v10 bare FPS",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:32:34.108Z"
+    },
+    {
+      "label": "v10 captures",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:35:22.844Z"
+    },
+    {
+      "label": "v10 image gate",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-08T21:35:38.775Z"
+    }
+  ],
+  "complete": true,
+  "current": null,
+  "finished": "2026-12-08T21:35:38.775Z"
+}
