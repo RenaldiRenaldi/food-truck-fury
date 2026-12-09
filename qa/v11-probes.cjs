@@ -47,5 +47,5 @@ rows.push({label:id+' '+name+' sweep',facing,frames:poses.length});
 }
 }
 return {summary:stats,rows:rows.filter(r=>r.label.endsWith('sweep')),assertions:rows.length};},!!process.env.FTF_V10_NEGATIVE);
-assert.deepEqual(errors,[]);fs.writeFileSync('qa/v11-probe-results.json',JSON.stringify({sourceHash:crypto.createHash('sha256').update(fs.readFileSync('game.js')).digest('hex'),...result,errors,limits:'Numerical anatomy checks plus renderer-boundary observation; visual comparisons still required for naturalness and self-overlap.'},null,2));console.log('PASS v10 actual rendered rig sweep',JSON.stringify(result.summary),result.assertions,'assertions, 0 page errors');
+assert.deepEqual(errors,[]);fs.writeFileSync('qa/v11-probe-results.json',JSON.stringify({sourceHash:crypto.createHash('sha256').update(fs.readFileSync('game.js')).digest('hex'),...result,errors,limits:'Numerical anatomy checks plus renderer-boundary observation; visual comparisons still required for naturalness and self-overlap.'},null,2));console.log('PASS v11 actual rendered rig sweep',JSON.stringify(result.summary),result.assertions,'assertions, 0 page errors');
 }finally{await b.close();}})().catch(e=>{console.error(e);process.exitCode=1;});

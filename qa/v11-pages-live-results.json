@@ -1,0 +1,17 @@
+{
+  "status": "unverified",
+  "browser": "Chromium headless",
+  "attempts": [
+    {
+      "transport": "environment proxy",
+      "failure": "net::ERR_TUNNEL_CONNECTION_FAILED"
+    },
+    {
+      "transport": "direct --no-proxy-server",
+      "failure": "net::ERR_SSL_PROTOCOL_ERROR"
+    }
+  ],
+  "remoteBrowserPlayVerified": false,
+  "curlIndexAndGameJsByteIdentical": true,
+  "localProductionInputSmoke": "PASS; qa/v11-live-results.json; exact same game.js bytes"
+}

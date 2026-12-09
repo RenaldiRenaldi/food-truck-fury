@@ -1,7 +1,7 @@
 const fs=require('fs'),assert=require('assert/strict'),crypto=require('crypto');
 const {chromium}=require('/opt/hatch/skills/spaces/ts-runtime/dist/node_modules/playwright');
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
-(async()=>{const b=await chromium.launch({headless:true,executablePath:'/home/hatch/.cache/ms-playwright/chromium-1169/chrome-linux/chrome',args:['--no-sandbox','--disable-dev-shm-usage']}),errors=[],rows=[];
+(async()=>{const b=await chromium.launch({headless:true,executablePath:'/home/hatch/.cache/ms-playwright/chromium-1169/chrome-linux/chrome',args:['--no-sandbox','--disable-dev-shm-usage',...(process.env.FTF_DIRECT?['--no-proxy-server']:[])]}),errors=[],rows=[];
 // Conditions are checked on rendered browser frames; no sleeps or timeout waits.
 const frames=(p,n)=>p.evaluate(n=>new Promise(resolve=>{let i=0;function tick(){if(++i>=n)resolve(__ftf.snapshot());else requestAnimationFrame(tick);}requestAnimationFrame(tick);}),n);
 const screen=async(p,wanted)=>{for(let n=0;n<300;n++){const s=await frames(p,1);if(s.screen===wanted)return s;}throw Error('screen never reached '+wanted);};
