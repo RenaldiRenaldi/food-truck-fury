@@ -1,0 +1,1 @@
+PASS v10 actual rendered rig sweep {"poses":4040,"bones":32320,"minKneeFlex":21.496843673193297,"maxKneeFlex":159.6139484409869,"renderedFrames":1944} 75300 assertions, 0 page errors

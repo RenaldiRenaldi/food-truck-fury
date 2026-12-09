@@ -1,0 +1,5 @@
+page.evaluate: Error: V11 planted straight knee rejected: deliberate straight knee fixed bone leg {}
+    at eval (eval at evaluate (:291:30), <anonymous>:8:174)
+    at UtilityScript.evaluate (<anonymous>:293:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at /home/hatch/workspace/opengame/food-truck-fury/game/qa/v11-probes.cjs:10:22

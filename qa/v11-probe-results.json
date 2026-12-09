@@ -1,0 +1,475 @@
+{
+  "sourceHash": "ad8d3e88cd4491102383ec22c284daed8cd027467aeeb01570c30c665ad60f31",
+  "summary": {
+    "poses": 4040,
+    "bones": 32320,
+    "minKneeFlex": 21.496843673193297,
+    "maxKneeFlex": 159.6139484409869,
+    "renderedFrames": 1944
+  },
+  "rows": [
+    {
+      "label": "titan jab sweep",
+      "facing": -1,
+      "frames": 13
+    },
+    {
+      "label": "titan cross sweep",
+      "facing": -1,
+      "frames": 17
+    },
+    {
+      "label": "titan hook sweep",
+      "facing": -1,
+      "frames": 17
+    },
+    {
+      "label": "titan uppercut sweep",
+      "facing": -1,
+      "frames": 23
+    },
+    {
+      "label": "titan launcher sweep",
+      "facing": -1,
+      "frames": 27
+    },
+    {
+      "label": "titan roundhouse sweep",
+      "facing": -1,
+      "frames": 23
+    },
+    {
+      "label": "titan low sweep",
+      "facing": -1,
+      "frames": 16
+    },
+    {
+      "label": "titan knee sweep",
+      "facing": -1,
+      "frames": 18
+    },
+    {
+      "label": "titan throw sweep",
+      "facing": -1,
+      "frames": 23
+    },
+    {
+      "label": "titan command sweep",
+      "facing": -1,
+      "frames": 30
+    },
+    {
+      "label": "titan lasso sweep",
+      "facing": -1,
+      "frames": 39
+    },
+    {
+      "label": "titan dash sweep",
+      "facing": -1,
+      "frames": 15
+    },
+    {
+      "label": "titan backdash sweep",
+      "facing": -1,
+      "frames": 15
+    },
+    {
+      "label": "titan block sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "titan crouch sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "titan hurt sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "titan crumple sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "titan juggle sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "titan KO sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "titan jump sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "titan win sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "titan lose sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "titan ultimate sweep",
+      "facing": -1,
+      "frames": 178
+    },
+    {
+      "label": "titan jab sweep",
+      "facing": 1,
+      "frames": 13
+    },
+    {
+      "label": "titan cross sweep",
+      "facing": 1,
+      "frames": 17
+    },
+    {
+      "label": "titan hook sweep",
+      "facing": 1,
+      "frames": 17
+    },
+    {
+      "label": "titan uppercut sweep",
+      "facing": 1,
+      "frames": 23
+    },
+    {
+      "label": "titan launcher sweep",
+      "facing": 1,
+      "frames": 27
+    },
+    {
+      "label": "titan roundhouse sweep",
+      "facing": 1,
+      "frames": 23
+    },
+    {
+      "label": "titan low sweep",
+      "facing": 1,
+      "frames": 16
+    },
+    {
+      "label": "titan knee sweep",
+      "facing": 1,
+      "frames": 18
+    },
+    {
+      "label": "titan throw sweep",
+      "facing": 1,
+      "frames": 23
+    },
+    {
+      "label": "titan command sweep",
+      "facing": 1,
+      "frames": 30
+    },
+    {
+      "label": "titan lasso sweep",
+      "facing": 1,
+      "frames": 39
+    },
+    {
+      "label": "titan dash sweep",
+      "facing": 1,
+      "frames": 15
+    },
+    {
+      "label": "titan backdash sweep",
+      "facing": 1,
+      "frames": 15
+    },
+    {
+      "label": "titan block sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "titan crouch sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "titan hurt sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "titan crumple sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "titan juggle sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "titan KO sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "titan jump sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "titan win sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "titan lose sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "titan ultimate sweep",
+      "facing": 1,
+      "frames": 178
+    },
+    {
+      "label": "ronin jab sweep",
+      "facing": -1,
+      "frames": 11
+    },
+    {
+      "label": "ronin cross sweep",
+      "facing": -1,
+      "frames": 15
+    },
+    {
+      "label": "ronin hook sweep",
+      "facing": -1,
+      "frames": 15
+    },
+    {
+      "label": "ronin uppercut sweep",
+      "facing": -1,
+      "frames": 23
+    },
+    {
+      "label": "ronin launcher sweep",
+      "facing": -1,
+      "frames": 25
+    },
+    {
+      "label": "ronin roundhouse sweep",
+      "facing": -1,
+      "frames": 23
+    },
+    {
+      "label": "ronin low sweep",
+      "facing": -1,
+      "frames": 16
+    },
+    {
+      "label": "ronin knee sweep",
+      "facing": -1,
+      "frames": 18
+    },
+    {
+      "label": "ronin throw sweep",
+      "facing": -1,
+      "frames": 23
+    },
+    {
+      "label": "ronin command sweep",
+      "facing": -1,
+      "frames": 30
+    },
+    {
+      "label": "ronin lasso sweep",
+      "facing": -1,
+      "frames": 39
+    },
+    {
+      "label": "ronin dash sweep",
+      "facing": -1,
+      "frames": 15
+    },
+    {
+      "label": "ronin backdash sweep",
+      "facing": -1,
+      "frames": 15
+    },
+    {
+      "label": "ronin block sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "ronin crouch sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "ronin hurt sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "ronin crumple sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "ronin juggle sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "ronin KO sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "ronin jump sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "ronin win sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "ronin lose sweep",
+      "facing": -1,
+      "frames": 2
+    },
+    {
+      "label": "ronin ultimate sweep",
+      "facing": -1,
+      "frames": 214
+    },
+    {
+      "label": "ronin jab sweep",
+      "facing": 1,
+      "frames": 11
+    },
+    {
+      "label": "ronin cross sweep",
+      "facing": 1,
+      "frames": 15
+    },
+    {
+      "label": "ronin hook sweep",
+      "facing": 1,
+      "frames": 15
+    },
+    {
+      "label": "ronin uppercut sweep",
+      "facing": 1,
+      "frames": 23
+    },
+    {
+      "label": "ronin launcher sweep",
+      "facing": 1,
+      "frames": 25
+    },
+    {
+      "label": "ronin roundhouse sweep",
+      "facing": 1,
+      "frames": 23
+    },
+    {
+      "label": "ronin low sweep",
+      "facing": 1,
+      "frames": 16
+    },
+    {
+      "label": "ronin knee sweep",
+      "facing": 1,
+      "frames": 18
+    },
+    {
+      "label": "ronin throw sweep",
+      "facing": 1,
+      "frames": 23
+    },
+    {
+      "label": "ronin command sweep",
+      "facing": 1,
+      "frames": 30
+    },
+    {
+      "label": "ronin lasso sweep",
+      "facing": 1,
+      "frames": 39
+    },
+    {
+      "label": "ronin dash sweep",
+      "facing": 1,
+      "frames": 15
+    },
+    {
+      "label": "ronin backdash sweep",
+      "facing": 1,
+      "frames": 15
+    },
+    {
+      "label": "ronin block sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "ronin crouch sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "ronin hurt sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "ronin crumple sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "ronin juggle sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "ronin KO sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "ronin jump sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "ronin win sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "ronin lose sweep",
+      "facing": 1,
+      "frames": 2
+    },
+    {
+      "label": "ronin ultimate sweep",
+      "facing": 1,
+      "frames": 214
+    }
+  ],
+  "assertions": 75300,
+  "errors": [],
+  "limits": "Numerical anatomy checks plus renderer-boundary observation; visual comparisons still required for naturalness and self-overlap."
+}

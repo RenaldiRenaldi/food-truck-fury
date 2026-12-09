@@ -1,0 +1,52 @@
+{
+  "kind": "unmodified production source; real menu, keyboard and touch events; phone sizes emulated on desktop Chromium",
+  "rows": [
+    {
+      "width": 1024,
+      "height": 576,
+      "touch": false,
+      "sourceHash": "ad8d3e88cd4491102383ec22c284daed8cd027467aeeb01570c30c665ad60f31",
+      "screen": "fight",
+      "mode": "training",
+      "xBefore": 385,
+      "xAfter": 495.6666666666669,
+      "jabDamage": 32,
+      "touchDamage": null,
+      "failedRequests": []
+    },
+    {
+      "width": 512,
+      "height": 288,
+      "touch": false,
+      "sourceHash": "ad8d3e88cd4491102383ec22c284daed8cd027467aeeb01570c30c665ad60f31",
+      "screen": "fight",
+      "mode": "training",
+      "xBefore": 385,
+      "xAfter": 495.6666666666669,
+      "jabDamage": 32,
+      "touchDamage": null,
+      "failedRequests": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "sourceHash": "ad8d3e88cd4491102383ec22c284daed8cd027467aeeb01570c30c665ad60f31",
+      "screen": "fight",
+      "mode": "training",
+      "xBefore": 385,
+      "xAfter": 495.6666666666669,
+      "jabDamage": 32,
+      "touchDamage": 96,
+      "failedRequests": []
+    },
+    {
+      "width": 720,
+      "height": 1600,
+      "touch": true,
+      "portraitLayout": true,
+      "sourceHash": "ad8d3e88cd4491102383ec22c284daed8cd027467aeeb01570c30c665ad60f31"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,7 @@
+{
+  "base": "178d211",
+  "sourceHash": "ad8d3e88cd4491102383ec22c284daed8cd027467aeeb01570c30c665ad60f31",
+  "unchangedBeforePose": true,
+  "unchangedAfterCharacterPainter": true,
+  "scope": "only fighterPose, solveFighterRig, paintCharacter plus adjacent comments; gameplay, controls, modes, shop, audio and menu code byte-identical"
+}
