@@ -1,0 +1,43 @@
+V10 acceptance 2026-12-09T00:25:37.966Z
+Source sha256 6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592
+
+=== syntax game.js: PASS ===
+
+
+=== syntax menu-extras.js: PASS ===
+
+
+=== syntax qa/v10fix-probes.cjs: PASS ===
+
+
+=== syntax qa/v10fix-captures.cjs: PASS ===
+
+
+=== syntax qa/v10fix-live.cjs: PASS ===
+
+
+=== syntax qa/v10fix-performance.cjs: PASS ===
+
+
+=== syntax qa/v10fix-runner.cjs: PASS ===
+
+
+=== v7 suites (17): FAIL ===
+input-check PASS
+v7-gameplay PASS
+browser-check PASS
+mode-check PASS
+menu-storage PASS
+review-check PASS
+local-touch PASS
+v6-ui-check PASS
+audio-performance PASS
+v4-crowd-audio FAIL
+v4-audio-diagnostic PASS
+played-matches PASS
+local-match PASS
+final-captures PASS
+v4-captures PASS
+v4-previews PASS
+visual-previews PASS
+{ failed: [ 'v4-crowd-audio' ] }

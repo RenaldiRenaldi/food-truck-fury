@@ -1,0 +1,58 @@
+{
+  "started": "2026-12-09T00:25:37.966Z",
+  "base": "137967b",
+  "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+  "steps": [
+    {
+      "label": "syntax game.js",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:25:38.291Z"
+    },
+    {
+      "label": "syntax menu-extras.js",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:25:38.502Z"
+    },
+    {
+      "label": "syntax qa/v10fix-probes.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:25:38.777Z"
+    },
+    {
+      "label": "syntax qa/v10fix-captures.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:25:39.073Z"
+    },
+    {
+      "label": "syntax qa/v10fix-live.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:25:39.285Z"
+    },
+    {
+      "label": "syntax qa/v10fix-performance.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:25:39.493Z"
+    },
+    {
+      "label": "syntax qa/v10fix-runner.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:25:39.681Z"
+    },
+    {
+      "label": "v7 suites (17)",
+      "ok": false,
+      "exit": 1,
+      "at": "2026-12-09T00:37:04.706Z"
+    }
+  ],
+  "complete": false,
+  "current": "v7 suites (17)",
+  "failure": "v7 suites (17) failed"
+}

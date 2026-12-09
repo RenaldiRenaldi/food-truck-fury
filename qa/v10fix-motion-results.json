@@ -1,0 +1,1867 @@
+{
+  "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+  "kind": "sequential sampled pose phases, not continuous human-play recording",
+  "errors": [],
+  "rows": [
+    {
+      "id": "titan",
+      "kind": "walk",
+      "frame": 0,
+      "file": "shots/motion-titan-walk-0-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "phase 0.00",
+      "feet": [
+        [
+          68,
+          -35
+        ],
+        [
+          -43.999999999999986,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          11.973792922037507,
+          -146.20370781521373
+        ],
+        [
+          -11.973792922037507,
+          -144.64603444597915
+        ]
+      ],
+      "hipYaw": -0.4,
+      "chestYaw": 0.64,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "walk",
+      "frame": 1,
+      "file": "shots/motion-titan-walk-1-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "phase 0.17",
+      "feet": [
+        [
+          100.90896534380866,
+          -21.5
+        ],
+        [
+          -74.60472677066802,
+          -12.421968663008983
+        ]
+      ],
+      "hip": [
+        [
+          28.146715069729495,
+          -162.44180705049897
+        ],
+        [
+          3.030199466510295,
+          -161.40793521069386
+        ]
+      ],
+      "hipYaw": -0.26143593539448984,
+      "chestYaw": 0.527416697508023,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "walk",
+      "frame": 2,
+      "file": "shots/motion-titan-walk-2-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "phase 0.33",
+      "feet": [
+        [
+          99.74808434681519,
+          -10.464032630531875
+        ],
+        [
+          -76.90896534380869,
+          -21.49999999999997
+        ]
+      ],
+      "hip": [
+        [
+          28.146715069729495,
+          -162.441807050499
+        ],
+        [
+          3.0301994665102967,
+          -161.4079352106939
+        ]
+      ],
+      "hipYaw": -0.26143593539448984,
+      "chestYaw": 0.527416697508023,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "walk",
+      "frame": 3,
+      "file": "shots/motion-titan-walk-3-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "phase 0.50",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44.00000000000001,
+          -35
+        ]
+      ],
+      "hip": [
+        [
+          11.973792922037509,
+          -146.20370781521373
+        ],
+        [
+          -11.973792922037505,
+          -144.64603444597915
+        ]
+      ],
+      "hipYaw": -0.4,
+      "chestYaw": 0.64,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "walk",
+      "frame": 4,
+      "file": "shots/motion-titan-walk-4-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "phase 0.67",
+      "feet": [
+        [
+          35.09103465619134,
+          -8
+        ],
+        [
+          -11.09103465619134,
+          -21.50000000000003
+        ]
+      ],
+      "hip": [
+        [
+          -4.428658450172685,
+          -162.95067882613947
+        ],
+        [
+          -26.748256086067094,
+          -160.89906343505336
+        ]
+      ],
+      "hipYaw": -0.5385640646055102,
+      "chestYaw": 0.752583302491977,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "walk",
+      "frame": 5,
+      "file": "shots/motion-titan-walk-5-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "phase 0.83",
+      "feet": [
+        [
+          35.09103465619133,
+          -21.5
+        ],
+        [
+          -11.091034656191347,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          -4.428658450172689,
+          -162.9506788261395
+        ],
+        [
+          -26.7482560860671,
+          -160.8990634350534
+        ]
+      ],
+      "hipYaw": -0.5385640646055102,
+      "chestYaw": 0.752583302491977,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "jab",
+      "frame": 0,
+      "file": "shots/motion-titan-jab-0-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 0",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          11.973792922037507,
+          -157.20370781521373
+        ],
+        [
+          -11.973792922037507,
+          -155.64603444597915
+        ]
+      ],
+      "hipYaw": -0.4,
+      "chestYaw": 0.64,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "jab",
+      "frame": 1,
+      "file": "shots/motion-titan-jab-1-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 2",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          -0.5466943566062916,
+          -157.9587704459745
+        ],
+        [
+          -17.231083421171487,
+          -154.8909718152184
+        ]
+      ],
+      "hipYaw": -0.874074074074074,
+      "chestYaw": 1.0251851851851852,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "jab",
+      "frame": 2,
+      "file": "shots/motion-titan-jab-2-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 3",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          14.880336408514275,
+          -157.03498840348334
+        ],
+        [
+          -9.880336408514275,
+          -155.81475385770955
+        ]
+      ],
+      "hipYaw": -0.31000000000000005,
+      "chestYaw": 0.46,
+      "ext": 0.5
+    },
+    {
+      "id": "titan",
+      "kind": "jab",
+      "frame": 3,
+      "file": "shots/motion-titan-jab-3-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 3",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          14.880336408514275,
+          -157.03498840348334
+        ],
+        [
+          -9.880336408514275,
+          -155.81475385770955
+        ]
+      ],
+      "hipYaw": -0.31000000000000005,
+      "chestYaw": 0.46,
+      "ext": 0.5
+    },
+    {
+      "id": "titan",
+      "kind": "jab",
+      "frame": 4,
+      "file": "shots/motion-titan-jab-4-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 4",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          28.870156224060008,
+          -155.6093502244773
+        ],
+        [
+          5.129843775939992,
+          -157.24039203671558
+        ]
+      ],
+      "hipYaw": 0.41999999999999993,
+      "chestYaw": -0.24,
+      "ext": 1
+    },
+    {
+      "id": "titan",
+      "kind": "jab",
+      "frame": 5,
+      "file": "shots/motion-titan-jab-5-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 5",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          28.870156224060008,
+          -155.6093502244773
+        ],
+        [
+          5.129843775939992,
+          -157.24039203671558
+        ]
+      ],
+      "hipYaw": 0.41999999999999993,
+      "chestYaw": -0.24,
+      "ext": 1
+    },
+    {
+      "id": "titan",
+      "kind": "cross",
+      "frame": 0,
+      "file": "shots/motion-titan-cross-0-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 0",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          11.973792922037507,
+          -157.20370781521373
+        ],
+        [
+          -11.973792922037507,
+          -155.64603444597915
+        ]
+      ],
+      "hipYaw": -0.4,
+      "chestYaw": 0.64,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "cross",
+      "frame": 1,
+      "file": "shots/motion-titan-cross-1-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 3",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          5.222591615830812,
+          -156.3954321937536
+        ],
+        [
+          -20.77459161583081,
+          -156.45431006743928
+        ]
+      ],
+      "hipYaw": 0.01472000000000001,
+      "chestYaw": 0.30304,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "cross",
+      "frame": 2,
+      "file": "shots/motion-titan-cross-2-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 4",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          2.052960340567269,
+          -156.07972762467398
+        ],
+        [
+          -23.556960340567272,
+          -156.7700146365189
+        ]
+      ],
+      "hipYaw": 0.17344000000000004,
+      "chestYaw": 0.17407999999999996,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "cross",
+      "frame": 3,
+      "file": "shots/motion-titan-cross-3-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 5",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          13.970327161931579,
+          -157.36612290693876
+        ],
+        [
+          -8.970327161931579,
+          -155.48361935425413
+        ]
+      ],
+      "hipYaw": -0.49,
+      "chestYaw": 0.8200000000000001,
+      "ext": 0.5
+    },
+    {
+      "id": "titan",
+      "kind": "cross",
+      "frame": 4,
+      "file": "shots/motion-titan-cross-4-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 6",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          21.467394702108614,
+          -158.30306984323457
+        ],
+        [
+          12.532605297891388,
+          -154.54667241795832
+        ]
+      ],
+      "hipYaw": -1.22,
+      "chestYaw": 1.52,
+      "ext": 1
+    },
+    {
+      "id": "titan",
+      "kind": "cross",
+      "frame": 5,
+      "file": "shots/motion-titan-cross-5-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 9",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          21.467394702108614,
+          -158.30306984323457
+        ],
+        [
+          12.532605297891388,
+          -154.54667241795832
+        ]
+      ],
+      "hipYaw": -1.22,
+      "chestYaw": 1.52,
+      "ext": 1
+    },
+    {
+      "id": "titan",
+      "kind": "launcher",
+      "frame": 0,
+      "file": "shots/motion-titan-launcher-0-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 0",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          11.973792922037507,
+          -157.20370781521373
+        ],
+        [
+          -11.973792922037507,
+          -155.64603444597915
+        ]
+      ],
+      "hipYaw": -0.4,
+      "chestYaw": 0.64,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "launcher",
+      "frame": 1,
+      "file": "shots/motion-titan-launcher-1-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 4",
+      "feet": [
+        [
+          36.86663632225763,
+          -119.56121984524351
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          3.773474478831636,
+          -135.74364047453938
+        ],
+        [
+          -15.773474478831636,
+          -133.1061017866535
+        ]
+      ],
+      "hipYaw": -0.72,
+      "chestYaw": 0.9,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "launcher",
+      "frame": 2,
+      "file": "shots/motion-titan-launcher-2-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 7",
+      "feet": [
+        [
+          32,
+          -137
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          -4.597729235245241,
+          -116.01181382797296
+        ],
+        [
+          -18.37102076475476,
+          -112.6191784332199
+        ]
+      ],
+      "hipYaw": -1.0125000000000002,
+      "chestYaw": 1.13765625,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "launcher",
+      "frame": 3,
+      "file": "shots/motion-titan-launcher-3-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 8",
+      "feet": [
+        [
+          63.5,
+          -206
+        ],
+        [
+          -34.5,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          9.370156224060008,
+          -142.24039203671558
+        ],
+        [
+          -14.370156224060008,
+          -140.6093502244773
+        ]
+      ],
+      "hipYaw": -0.42000000000000004,
+      "chestYaw": 0.63,
+      "ext": 0.5
+    },
+    {
+      "id": "titan",
+      "kind": "launcher",
+      "frame": 4,
+      "file": "shots/motion-titan-launcher-4-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 10",
+      "feet": [
+        [
+          95,
+          -275
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          19.740865511936143,
+          -170.02753246900633
+        ],
+        [
+          -5.740865511936141,
+          -170.82220979218656
+        ]
+      ],
+      "hipYaw": 0.19999999999999993,
+      "chestYaw": 0.10000000000000003,
+      "ext": 1
+    },
+    {
+      "id": "titan",
+      "kind": "launcher",
+      "frame": 5,
+      "file": "shots/motion-titan-launcher-5-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 14",
+      "feet": [
+        [
+          95,
+          -275
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          19.740865511936143,
+          -170.02753246900633
+        ],
+        [
+          -5.740865511936141,
+          -170.82220979218656
+        ]
+      ],
+      "hipYaw": 0.19999999999999993,
+      "chestYaw": 0.10000000000000003,
+      "ext": 1
+    },
+    {
+      "id": "titan",
+      "kind": "roundhouse",
+      "frame": 0,
+      "file": "shots/motion-titan-roundhouse-0-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 0",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          -44,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          11.973792922037507,
+          -157.20370781521373
+        ],
+        [
+          -11.973792922037507,
+          -155.64603444597915
+        ]
+      ],
+      "hipYaw": -0.4,
+      "chestYaw": 0.64,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "roundhouse",
+      "frame": 1,
+      "file": "shots/motion-titan-roundhouse-1-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 4",
+      "feet": [
+        [
+          68,
+          -8
+        ],
+        [
+          44.292145000272036,
+          -111.64730065249326
+        ]
+      ],
+      "hip": [
+        [
+          1.0702059702744826,
+          -149.05452284061627
+        ],
+        [
+          -20.47545378368556,
+          -146.81562758384192
+        ]
+      ],
+      "hipYaw": -0.5940524781341108,
+      "chestYaw": 0.5672303206997085,
+      "ext": 0
+    },
+    {
+      "id": "titan",
+      "kind": "roundhouse",
+      "frame": 2,
+      "file": "shots/motion-titan-roundhouse-2-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 6",
+      "feet": [
+        [
+          55,
+          -8
+        ],
+        [
+          133.47197744825547,
+          -136.39517632030527
+        ]
+      ],
+      "hip": [
+        [
+          13.942342479582337,
+          -142.334899824664
+        ],
+        [
+          -12.056045103489044,
+          -142.2903526406105
+        ]
+      ],
+      "hipYaw": -0.011137026239067094,
+      "chestYaw": 0.76332361516035,
+      "ext": 0.5
+    },
+    {
+      "id": "titan",
+      "kind": "roundhouse",
+      "frame": 3,
+      "file": "shots/motion-titan-roundhouse-3-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 7",
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          174.89155465623793,
+          -142.68245717863337
+        ]
+      ],
+      "hip": [
+        [
+          27.108445343762064,
+          -140.16728508255952
+        ],
+        [
+          6.891554656237936,
+          -142.68245717863337
+        ]
+      ],
+      "hipYaw": 0.68,
+      "chestYaw": 1,
+      "ext": 1
+    },
+    {
+      "id": "titan",
+      "kind": "roundhouse",
+      "frame": 4,
+      "file": "shots/motion-titan-roundhouse-4-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 8",
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          174.89155465623793,
+          -142.68245717863337
+        ]
+      ],
+      "hip": [
+        [
+          27.108445343762064,
+          -140.16728508255952
+        ],
+        [
+          6.891554656237936,
+          -142.68245717863337
+        ]
+      ],
+      "hipYaw": 0.68,
+      "chestYaw": 1,
+      "ext": 1
+    },
+    {
+      "id": "titan",
+      "kind": "roundhouse",
+      "frame": 5,
+      "file": "shots/motion-titan-roundhouse-5-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 13",
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          174.89155465623793,
+          -142.68245717863337
+        ]
+      ],
+      "hip": [
+        [
+          27.108445343762064,
+          -140.16728508255952
+        ],
+        [
+          6.891554656237936,
+          -142.68245717863337
+        ]
+      ],
+      "hipYaw": 0.68,
+      "chestYaw": 1,
+      "ext": 1
+    },
+    {
+      "id": "ronin",
+      "kind": "walk",
+      "frame": 0,
+      "file": "shots/motion-ronin-walk-0-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "phase 0.00",
+      "feet": [
+        [
+          58,
+          -35
+        ],
+        [
+          -37.99999999999999,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          11.973792922037507,
+          -140.20370781521373
+        ],
+        [
+          -11.973792922037507,
+          -138.64603444597915
+        ]
+      ],
+      "hipYaw": -0.4,
+      "chestYaw": 0.64,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "walk",
+      "frame": 1,
+      "file": "shots/motion-ronin-walk-1-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "phase 0.17",
+      "feet": [
+        [
+          90.90896534380866,
+          -21.5
+        ],
+        [
+          -70.90896534380866,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          28.146715069729495,
+          -156.44180705049897
+        ],
+        [
+          3.030199466510295,
+          -155.40793521069386
+        ]
+      ],
+      "hipYaw": -0.26143593539448984,
+      "chestYaw": 0.527416697508023,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "walk",
+      "frame": 2,
+      "file": "shots/motion-ronin-walk-2-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "phase 0.33",
+      "feet": [
+        [
+          90.90896534380867,
+          -8
+        ],
+        [
+          -70.90896534380869,
+          -21.49999999999997
+        ]
+      ],
+      "hip": [
+        [
+          28.146715069729495,
+          -156.441807050499
+        ],
+        [
+          3.0301994665102967,
+          -155.4079352106939
+        ]
+      ],
+      "hipYaw": -0.26143593539448984,
+      "chestYaw": 0.527416697508023,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "walk",
+      "frame": 3,
+      "file": "shots/motion-ronin-walk-3-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "phase 0.50",
+      "feet": [
+        [
+          58.00000000000001,
+          -8
+        ],
+        [
+          -38.00000000000001,
+          -35
+        ]
+      ],
+      "hip": [
+        [
+          11.973792922037509,
+          -140.20370781521373
+        ],
+        [
+          -11.973792922037505,
+          -138.64603444597915
+        ]
+      ],
+      "hipYaw": -0.4,
+      "chestYaw": 0.64,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "walk",
+      "frame": 4,
+      "file": "shots/motion-ronin-walk-4-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "phase 0.67",
+      "feet": [
+        [
+          25.09103465619134,
+          -8
+        ],
+        [
+          -5.09103465619134,
+          -21.50000000000003
+        ]
+      ],
+      "hip": [
+        [
+          -4.428658450172685,
+          -156.95067882613947
+        ],
+        [
+          -26.748256086067094,
+          -154.89906343505336
+        ]
+      ],
+      "hipYaw": -0.5385640646055102,
+      "chestYaw": 0.752583302491977,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "walk",
+      "frame": 5,
+      "file": "shots/motion-ronin-walk-5-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "phase 0.83",
+      "feet": [
+        [
+          25.091034656191333,
+          -21.5
+        ],
+        [
+          -5.091034656191347,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          -4.428658450172689,
+          -156.9506788261395
+        ],
+        [
+          -26.7482560860671,
+          -154.8990634350534
+        ]
+      ],
+      "hipYaw": -0.5385640646055102,
+      "chestYaw": 0.752583302491977,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "jab",
+      "frame": 0,
+      "file": "shots/motion-ronin-jab-0-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 0",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          11.973792922037507,
+          -151.20370781521373
+        ],
+        [
+          -11.973792922037507,
+          -149.64603444597915
+        ]
+      ],
+      "hipYaw": -0.4,
+      "chestYaw": 0.64,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "jab",
+      "frame": 1,
+      "file": "shots/motion-ronin-jab-1-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 2",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          -0.5466943566062916,
+          -151.9587704459745
+        ],
+        [
+          -17.231083421171487,
+          -148.8909718152184
+        ]
+      ],
+      "hipYaw": -0.874074074074074,
+      "chestYaw": 1.0251851851851852,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "jab",
+      "frame": 2,
+      "file": "shots/motion-ronin-jab-2-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 3",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          14.880336408514275,
+          -151.03498840348334
+        ],
+        [
+          -9.880336408514275,
+          -149.81475385770955
+        ]
+      ],
+      "hipYaw": -0.31000000000000005,
+      "chestYaw": 0.46,
+      "ext": 0.5
+    },
+    {
+      "id": "ronin",
+      "kind": "jab",
+      "frame": 3,
+      "file": "shots/motion-ronin-jab-3-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 3",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          14.880336408514275,
+          -151.03498840348334
+        ],
+        [
+          -9.880336408514275,
+          -149.81475385770955
+        ]
+      ],
+      "hipYaw": -0.31000000000000005,
+      "chestYaw": 0.46,
+      "ext": 0.5
+    },
+    {
+      "id": "ronin",
+      "kind": "jab",
+      "frame": 4,
+      "file": "shots/motion-ronin-jab-4-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 4",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          28.870156224060008,
+          -149.6093502244773
+        ],
+        [
+          5.129843775939992,
+          -151.24039203671558
+        ]
+      ],
+      "hipYaw": 0.41999999999999993,
+      "chestYaw": -0.24,
+      "ext": 1
+    },
+    {
+      "id": "ronin",
+      "kind": "jab",
+      "frame": 5,
+      "file": "shots/motion-ronin-jab-5-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 5",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          28.870156224060008,
+          -149.6093502244773
+        ],
+        [
+          5.129843775939992,
+          -151.24039203671558
+        ]
+      ],
+      "hipYaw": 0.41999999999999993,
+      "chestYaw": -0.24,
+      "ext": 1
+    },
+    {
+      "id": "ronin",
+      "kind": "cross",
+      "frame": 0,
+      "file": "shots/motion-ronin-cross-0-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 0",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          11.973792922037507,
+          -151.20370781521373
+        ],
+        [
+          -11.973792922037507,
+          -149.64603444597915
+        ]
+      ],
+      "hipYaw": -0.4,
+      "chestYaw": 0.64,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "cross",
+      "frame": 1,
+      "file": "shots/motion-ronin-cross-1-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 3",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          5.222591615830812,
+          -150.3954321937536
+        ],
+        [
+          -20.77459161583081,
+          -150.45431006743928
+        ]
+      ],
+      "hipYaw": 0.01472000000000001,
+      "chestYaw": 0.30304,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "cross",
+      "frame": 2,
+      "file": "shots/motion-ronin-cross-2-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 4",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          2.052960340567269,
+          -150.07972762467398
+        ],
+        [
+          -23.556960340567272,
+          -150.7700146365189
+        ]
+      ],
+      "hipYaw": 0.17344000000000004,
+      "chestYaw": 0.17407999999999996,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "cross",
+      "frame": 3,
+      "file": "shots/motion-ronin-cross-3-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 5",
+      "feet": [
+        [
+          58.00000000000001,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          13.970327161931579,
+          -151.36612290693876
+        ],
+        [
+          -8.970327161931579,
+          -149.48361935425413
+        ]
+      ],
+      "hipYaw": -0.49,
+      "chestYaw": 0.8200000000000001,
+      "ext": 0.5
+    },
+    {
+      "id": "ronin",
+      "kind": "cross",
+      "frame": 4,
+      "file": "shots/motion-ronin-cross-4-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 6",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          21.467394702108614,
+          -152.30306984323457
+        ],
+        [
+          12.532605297891388,
+          -148.54667241795832
+        ]
+      ],
+      "hipYaw": -1.22,
+      "chestYaw": 1.52,
+      "ext": 1
+    },
+    {
+      "id": "ronin",
+      "kind": "cross",
+      "frame": 5,
+      "file": "shots/motion-ronin-cross-5-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 9",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          21.467394702108614,
+          -152.30306984323457
+        ],
+        [
+          12.532605297891388,
+          -148.54667241795832
+        ]
+      ],
+      "hipYaw": -1.22,
+      "chestYaw": 1.52,
+      "ext": 1
+    },
+    {
+      "id": "ronin",
+      "kind": "launcher",
+      "frame": 0,
+      "file": "shots/motion-ronin-launcher-0-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 0",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          11.973792922037507,
+          -151.20370781521373
+        ],
+        [
+          -11.973792922037507,
+          -149.64603444597915
+        ]
+      ],
+      "hipYaw": -0.4,
+      "chestYaw": 0.64,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "launcher",
+      "frame": 1,
+      "file": "shots/motion-ronin-launcher-1-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 4",
+      "feet": [
+        [
+          35.514792899408285,
+          -119.56121984524351
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          3.773474478831636,
+          -129.74364047453938
+        ],
+        [
+          -15.773474478831636,
+          -127.1061017866535
+        ]
+      ],
+      "hipYaw": -0.72,
+      "chestYaw": 0.9,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "launcher",
+      "frame": 2,
+      "file": "shots/motion-ronin-launcher-2-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 7",
+      "feet": [
+        [
+          32,
+          -137
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          -4.597729235245241,
+          -110.01181382797296
+        ],
+        [
+          -18.37102076475476,
+          -106.6191784332199
+        ]
+      ],
+      "hipYaw": -1.0125000000000002,
+      "chestYaw": 1.13765625,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "launcher",
+      "frame": 3,
+      "file": "shots/motion-ronin-launcher-3-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 8",
+      "feet": [
+        [
+          63.5,
+          -206
+        ],
+        [
+          -31.5,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          9.370156224060008,
+          -136.24039203671558
+        ],
+        [
+          -14.370156224060008,
+          -134.6093502244773
+        ]
+      ],
+      "hipYaw": -0.42000000000000004,
+      "chestYaw": 0.63,
+      "ext": 0.5
+    },
+    {
+      "id": "ronin",
+      "kind": "launcher",
+      "frame": 4,
+      "file": "shots/motion-ronin-launcher-4-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 10",
+      "feet": [
+        [
+          95,
+          -275
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          19.740865511936143,
+          -164.02753246900633
+        ],
+        [
+          -5.740865511936141,
+          -164.82220979218656
+        ]
+      ],
+      "hipYaw": 0.19999999999999993,
+      "chestYaw": 0.10000000000000003,
+      "ext": 1
+    },
+    {
+      "id": "ronin",
+      "kind": "launcher",
+      "frame": 5,
+      "file": "shots/motion-ronin-launcher-5-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 14",
+      "feet": [
+        [
+          95,
+          -275
+        ],
+        [
+          -25,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          19.740865511936143,
+          -164.02753246900633
+        ],
+        [
+          -5.740865511936141,
+          -164.82220979218656
+        ]
+      ],
+      "hipYaw": 0.19999999999999993,
+      "chestYaw": 0.10000000000000003,
+      "ext": 1
+    },
+    {
+      "id": "ronin",
+      "kind": "roundhouse",
+      "frame": 0,
+      "file": "shots/motion-ronin-roundhouse-0-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 0",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          -38,
+          -8
+        ]
+      ],
+      "hip": [
+        [
+          11.973792922037507,
+          -151.20370781521373
+        ],
+        [
+          -11.973792922037507,
+          -149.64603444597915
+        ]
+      ],
+      "hipYaw": -0.4,
+      "chestYaw": 0.64,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "roundhouse",
+      "frame": 1,
+      "file": "shots/motion-ronin-roundhouse-1-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 4",
+      "feet": [
+        [
+          58,
+          -8
+        ],
+        [
+          44.533961630689085,
+          -111.64730065249326
+        ]
+      ],
+      "hip": [
+        [
+          1.0702059702744826,
+          -143.05452284061627
+        ],
+        [
+          -20.47545378368556,
+          -140.81562758384192
+        ]
+      ],
+      "hipYaw": -0.5940524781341108,
+      "chestYaw": 0.5672303206997085,
+      "ext": 0
+    },
+    {
+      "id": "ronin",
+      "kind": "roundhouse",
+      "frame": 2,
+      "file": "shots/motion-ronin-roundhouse-2-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 6",
+      "feet": [
+        [
+          50,
+          -8
+        ],
+        [
+          133.47197744825547,
+          -133.39517632030527
+        ]
+      ],
+      "hip": [
+        [
+          13.942342479582337,
+          -136.334899824664
+        ],
+        [
+          -12.056045103489044,
+          -136.2903526406105
+        ]
+      ],
+      "hipYaw": -0.011137026239067094,
+      "chestYaw": 0.76332361516035,
+      "ext": 0.5
+    },
+    {
+      "id": "ronin",
+      "kind": "roundhouse",
+      "frame": 3,
+      "file": "shots/motion-ronin-roundhouse-3-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 7",
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          174.89155465623793,
+          -136.68245717863337
+        ]
+      ],
+      "hip": [
+        [
+          27.108445343762064,
+          -134.16728508255952
+        ],
+        [
+          6.891554656237936,
+          -136.68245717863337
+        ]
+      ],
+      "hipYaw": 0.68,
+      "chestYaw": 1,
+      "ext": 1
+    },
+    {
+      "id": "ronin",
+      "kind": "roundhouse",
+      "frame": 4,
+      "file": "shots/motion-ronin-roundhouse-4-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 8",
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          174.89155465623793,
+          -136.68245717863337
+        ]
+      ],
+      "hip": [
+        [
+          27.108445343762064,
+          -134.16728508255952
+        ],
+        [
+          6.891554656237936,
+          -136.68245717863337
+        ]
+      ],
+      "hipYaw": 0.68,
+      "chestYaw": 1,
+      "ext": 1
+    },
+    {
+      "id": "ronin",
+      "kind": "roundhouse",
+      "frame": 5,
+      "file": "shots/motion-ronin-roundhouse-5-v10fix.png",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "label": "frame 13",
+      "feet": [
+        [
+          42,
+          -8
+        ],
+        [
+          174.89155465623793,
+          -136.68245717863337
+        ]
+      ],
+      "hip": [
+        [
+          27.108445343762064,
+          -134.16728508255952
+        ],
+        [
+          6.891554656237936,
+          -136.68245717863337
+        ]
+      ],
+      "hipYaw": 0.68,
+      "chestYaw": 1,
+      "ext": 1
+    }
+  ]
+}

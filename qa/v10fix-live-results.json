@@ -1,0 +1,62 @@
+{
+  "kind": "cold unmodified production source, real menu and inputs; viewport smoke, not a physical phone test",
+  "rows": [
+    {
+      "width": 1024,
+      "height": 576,
+      "touch": false,
+      "screen": "fight",
+      "mode": "training",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "coldToFightMs": 2555,
+      "playToCaptureMs": 1200,
+      "xBefore": 385,
+      "xAfter": 486.81333333333356,
+      "gameFrames": 44,
+      "failedRequests": []
+    },
+    {
+      "width": 512,
+      "height": 288,
+      "touch": false,
+      "screen": "fight",
+      "mode": "training",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "coldToFightMs": 2072,
+      "playToCaptureMs": 1200,
+      "xBefore": 385,
+      "xAfter": 491.24000000000024,
+      "gameFrames": 44,
+      "failedRequests": []
+    },
+    {
+      "width": 390,
+      "height": 219,
+      "touch": false,
+      "screen": "fight",
+      "mode": "training",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "coldToFightMs": 2276,
+      "playToCaptureMs": 1200,
+      "xBefore": 385,
+      "xAfter": 486.81333333333356,
+      "gameFrames": 36,
+      "failedRequests": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "touch": true,
+      "screen": "fight",
+      "mode": "training",
+      "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+      "coldToFightMs": 2066,
+      "playToCaptureMs": 1200,
+      "xBefore": 385,
+      "xAfter": 495.6666666666669,
+      "gameFrames": 43,
+      "failedRequests": []
+    }
+  ],
+  "errors": []
+}

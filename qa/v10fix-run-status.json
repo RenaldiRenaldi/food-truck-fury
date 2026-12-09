@@ -1,0 +1,112 @@
+{
+  "started": "2026-12-09T00:57:48.911Z",
+  "base": "137967b",
+  "sourceHash": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+  "steps": [
+    {
+      "label": "syntax game.js",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:57:49.023Z"
+    },
+    {
+      "label": "syntax menu-extras.js",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:57:49.142Z"
+    },
+    {
+      "label": "syntax qa/v10fix-probes.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:57:49.265Z"
+    },
+    {
+      "label": "syntax qa/v10fix-captures.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:57:49.371Z"
+    },
+    {
+      "label": "syntax qa/v10fix-live.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:57:49.457Z"
+    },
+    {
+      "label": "syntax qa/v10fix-performance.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:57:49.547Z"
+    },
+    {
+      "label": "syntax qa/v10fix-runner.cjs",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T00:57:49.640Z"
+    },
+    {
+      "label": "v7 suites (17)",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T01:06:44.245Z"
+    },
+    {
+      "label": "v8 negative timing gate",
+      "ok": true,
+      "exit": 1,
+      "at": "2026-12-09T01:06:45.560Z"
+    },
+    {
+      "label": "v8 combat (78 probes)",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T01:06:47.348Z"
+    },
+    {
+      "label": "v9 regression (41 probes)",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T01:06:54.207Z"
+    },
+    {
+      "label": "v10fix rig negative control",
+      "ok": true,
+      "exit": 1,
+      "at": "2026-12-09T01:06:55.977Z"
+    },
+    {
+      "label": "v10fix rig probes",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T01:07:00.185Z"
+    },
+    {
+      "label": "v10fix cold real input live",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T01:07:14.868Z"
+    },
+    {
+      "label": "v10fix bare FPS",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T01:08:05.778Z"
+    },
+    {
+      "label": "v10fix captures",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T01:11:05.777Z"
+    },
+    {
+      "label": "v10fix image gate",
+      "ok": true,
+      "exit": 0,
+      "at": "2026-12-09T01:11:25.634Z"
+    }
+  ],
+  "complete": true,
+  "current": null,
+  "finished": "2026-12-09T01:11:25.634Z"
+}
