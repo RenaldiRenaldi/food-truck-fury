@@ -1,0 +1,10 @@
+{
+  "commit": "433a070",
+  "verified_at_wib": "2026-12-09 ~09:22",
+  "game_js_http": 200,
+  "game_js_sha256_local": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+  "game_js_sha256_remote": "6895eb7db75491d65f881d74d92f8c67f4204834e2402c10aece55bad2612592",
+  "match": true,
+  "pages_url": "https://renaldirenaldi.github.io/food-truck-fury/",
+  "note": "Coordinator verified with own eyes: title posture + roundhouse improved; walk/coil/launcher/KO still below Tekken reference per builder verdict. No OpenGame deploy/submit."
+}
